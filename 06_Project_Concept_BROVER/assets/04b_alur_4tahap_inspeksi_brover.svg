@@ -133,9 +133,9 @@
 <text x="91" y="448" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">di dok &amp; saat rover keliling</text>
     <circle cx="75" cy="498" r="8" fill="#0D9488" opacity="0.14"/>
 <path d="M71.5 498 l2.3 2.4 4.2-4.6" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="91" y="502" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Putaran Foto Feses 3×/Hari</text>
-<text x="91" y="521" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">Pagi, siang, sore; notifikasi</text>
-<text x="91" y="538" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">ke HP ABK saat jadwal tiba</text>
+<text x="91" y="502" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Putaran Foto Feses Terjadwal</text>
+<text x="91" y="521" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">Jadwal diatur peternak;</text>
+<text x="91" y="538" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">notifikasi ke HP ABK</text>
     <rect x="52" y="634" width="308" height="32" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.4"/>
     <text x="206.0" y="654" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="700" fill="#0F766E">Rem Darurat 500 ms  |  Tetap Jalan Offline</text>
     

@@ -36,7 +36,7 @@
      - posisi depan sekitar 0 sampai 15 derajat untuk tampilan FPV saat operator menyetir, dan kelak untuk CV navigasi;
      - posisi bawah sekitar 45 derajat untuk foto feses.
    - **Dua peran foto HP:** cadangan saat rover tidak bisa masuk pada paket BROVER Kandang, dan jalur utama pada paket BROVER Saku.
-8. **Rover beroperasi setiap hari dari hari ke-7 sampai panen**, dinaikkan bertahap dengan kriteria berhenti. Jadwalnya 3 putaran foto feses per hari, yaitu pagi, siang, dan sore, dengan jam yang diatur peternak dan notifikasi ke HP ABK. Rover tidak berkeliling terus-menerus.
+8. **Jadwal putaran diatur peternak**, dengan jadwal bawaan dari tim dan kriteria berhenti. Bawaannya 3 putaran foto feses per hari, yaitu pagi, siang, dan sore, setelah masa *brooding*, dengan notifikasi ke HP ABK. Nilai bawaan dan dasarnya ada di concept Fitur 1. Rover tidak berkeliling terus-menerus.
 9. **Kamera termal** hanya untuk riset lanjutan.
 10. **Kasus Hari Farm**, yang merupakan peternakan ayam petelur, diganti dengan sumber broiler.
 11. **Sinkronisasi dokumen dikerjakan pada 28 November 2026.**
@@ -48,12 +48,12 @@
     - Tagihan per siklus dipilih karena RHPP kemitraan terbit 3 sampai 7 hari setelah panen.
     - Rincian dan titik impasnya ada di concept Bab 9.2.
 13. **Jalur inferensi:**
-    - BROVER Kandang memproses foto di Orange Pi.
+    - BROVER Kandang memproses foto di komputer *edge* ber-NPU.
     - BROVER Saku memproses foto HP di server pusat. Foto diantre saat *offline*.
     - Jalur Saku dibangun setelah inferensi rover berjalan.
     - Inferensi langsung di HP menjadi riset lanjutan.
 14. **Model yang sama untuk rover dan HP, rover dulu:**
-    - Detektor Apache-2.0 diekspor ke RKNN INT8 dan ONNX FP32.
+    - Detektor Apache-2.0 diekspor ke INT8 untuk NPU dan ONNX FP32.
     - Data uji lokal memuat foto rover dan foto HP berpasangan.
     - BROVER Saku baru dijual setelah akurasi pada foto HP diukur dan model disesuaikan.
 15. **Otomatisasi rover tetap riset lanjutan P2.** Prototipe dikendalikan manual.
@@ -66,13 +66,13 @@
 | :--- | :--- | :--- | :--- |
 | F1 Rover Inspeksi dan Foto HP | Foto feses yang seragam di titik zona yang sama setiap hari | Rover dengan kamera IMX291 pada servo DS3218 dua posisi, lampu LED, dan dok di dalam kandang. Aplikasi web untuk unggah foto HP, yang menjadi jalur utama paket BROVER Saku. | Platform |
 | F2 Sensor Mikroklimat di Rover | Cekaman panas dan faktor pemicu penyakit pernapasan, yaitu amonia dan kelembapan | SHT31 dan SEN0567 di rover, mencatat 24 jam, termasuk saat parkir di dok | Aturan standar umur Cobb dan Ross |
-| F3 CV Feses | Skrining tanda penyakit pencernaan pada feses | Orange Pi 3B dengan detektor INT8 | **AI** |
+| F3 CV Feses | Skrining tanda penyakit pencernaan pada feses | Komputer *edge* ber-NPU dengan detektor INT8 | **AI** |
 | F4 Dasbor | Menyatukan semua data menjadi daftar tindakan dan laporan ke dokter hewan | Aplikasi web dan server cloud | Aturan dan tampilan |
 
 **Alur kerja harian:**
 1. **Di luar jam putaran,** rover parkir di dok di dalam kandang dan mencatat suhu, kelembapan, dan tren amonia setiap menit. Pada hari ke-0 sampai 6, rover hanya berada di dok.
 2. **Pagi, siang, dan sore,** operator menerima notifikasi lalu menjalankan rover ke titik zona tetap. Di setiap titik, rover berhenti, menyalakan lampu, lalu memotret feses; sensor tetap mencatat sepanjang jalan. Saat rover tidak bisa masuk, ABK memotret dengan HP.
-3. **Orange Pi** menjalankan CV feses. Pada paket BROVER Saku, foto HP diproses di server pusat dengan model yang sama. Feses yang tampak abnormal masuk daftar triase.
+3. **Komputer *edge* ber-NPU** menjalankan CV feses. Pada paket BROVER Saku, foto HP diproses di server pusat dengan model yang sama. Feses yang tampak abnormal masuk daftar triase.
 4. **ABK mengisi catatan harian:** ayam mati dan afkir, pakan terpakai, angka meteran air, dan ceklis gejala pernapasan seperti ngorok atau bersin.
 5. **Dasbor** menampilkan status per parameter, tren harian, dan daftar triase dengan 3 tombol: *Akan Saya Cek*, *Terlihat Normal*, dan *Laporkan ke Dokter Hewan*.
 6. **Laporan 1-klik** mengirim bukti foto, grafik lingkungan, dan catatan harian ke dokter hewan. Diagnosis tetap dilakukan dokter hewan.
@@ -86,13 +86,13 @@
 - **Masalah yang dijawab:** model CV butuh foto feses yang seragam. Foto acak dari HP berbeda sudut, jarak, dan cahaya. Rover memberi titik zona, sudut, dan lampu yang sama setiap hari.
 - **Fungsi:** membawa kamera menyusuri lorong kandang untuk memotret feses di titik zona tetap.
 - **Cara kerja:**
-  1. Setiap hari ada 3 putaran, yaitu pagi, siang, dan sore, dengan jam yang diatur peternak. Operator menyetir rover lewat halaman web di HP. *Dead-man switch* 500 ms menghentikan motor bila sinyal putus.
+  1. Rover berkeliling sesuai jadwal yang diatur peternak, dengan bawaan 3 putaran per hari, yaitu pagi, siang, dan sore. Operator menyetir rover lewat halaman web di HP. *Dead-man switch* 500 ms menghentikan motor bila sinyal putus.
   2. Di setiap titik zona, rover berhenti, mencatat mikroklimat zona untuk F2, dan menyalakan LED 5000K. Lalu servo memiringkan kamera ke posisi bawah sekitar 45 derajat untuk memotret sekam. Selama berjalan, kamera berada di posisi depan sekitar 0 sampai 15 derajat untuk tampilan FPV operator.
-  3. Foto langsung diproses F3 di Orange Pi.
+  3. Foto langsung diproses F3 di komputer *edge*.
   4. Selesai putaran, rover kembali ke dok di dalam kandang untuk diisi daya sambil sensor tetap mencatat.
-  5. Bila rover tidak bisa masuk, ABK mengunggah foto HP lewat aplikasi web yang sama. Foto itu dikirim lewat Wi-Fi lokal ke Orange Pi. Pada paket BROVER Saku, foto HP adalah jalur utama dan diproses di server pusat.
+  5. Bila rover tidak bisa masuk, ABK mengunggah foto HP lewat aplikasi web yang sama. Foto itu dikirim lewat Wi-Fi lokal ke komputer *edge*. Pada paket BROVER Saku, foto HP adalah jalur utama dan diproses di server pusat.
 - **Alat dan harga eceran dari BOM concept:**
-  - Orange Pi 3B, Rp1.950.000;
+  - komputer *edge* ber-NPU dengan acuan harga Orange Pi 3B, Rp1.950.000;
   - kamera IMX291, Rp550.000;
   - servo tahan air DS3218, Rp215.000;
   - LED 5000K, Rp50.000;
@@ -100,7 +100,7 @@
   - dok pengisian di dalam kandang, yang sudah ada di BOM sebagai *Cleaning Dock* Rp200.000, ditambah stopkontak di dalam kandang;
   - motor, roda, sasis, baterai LiFePO4 yang tahan 3 sampai 4 jam, dan kelistrikan.
 - **Data dan model:** tidak ada model. Rover adalah platform.
-- **Batas operasi:** setiap hari dari hari ke-7 sampai panen, dinaikkan bertahap. Alasannya ada di Lampiran 6.1.
+- **Batas operasi:** sesuai jadwal yang diatur peternak; jadwal bawaan dimulai setelah masa *brooding* dan dinaikkan bertahap. Alasannya ada di Lampiran 6.1.
 - **Kenapa rover tidak berkeliling terus-menerus:**
   1. Setiap kali lewat, robot membuat ayam di zona itu menyingkir. Robot [Marin dkk. 2024](https://doi.org/10.1016/j.psj.2024.103710) hanya bergerak 2 jam per hari, dan penulisnya menyebut belum ada data untuk paparan yang lebih lama. Robot [Dennis dkk. 2020](https://doi.org/10.1080/00071668.2020.1759785) berjalan 3 kali sehari.
   2. Robot yang memantau 24 jam, yaitu [ChickenBoy](https://cdn.bigdutchman.com/fileadmin/content/poultry/products/en/Poultry-growing-ChickenBoy-Big-Dutchman-en.pdf), berjalan di rel di atas ayam, bukan di lantai.
@@ -214,8 +214,8 @@
 - **Masalah yang dijawab:** menurut panduan Cobb 2021, *perubahan mendadak tampilan feses* adalah salah satu tanda penyakit yang harus dikenali pekerja kandang. Grafik klinis broiler Medion yang dikutip concept menempatkan koksidiosis di peringkat tiga.
 - **Fungsi:** menandai feses yang tampak abnormal sebagai kandidat untuk dicek. Keluarannya berbunyi *pola feses mirip koksidiosis, perlu konfirmasi dokter hewan*, bukan *ayam terkena koksidiosis*.
 - **Cara kerja:**
-  1. Pada paket BROVER Kandang, foto rover dan foto HP cadangan masuk ke Orange Pi lewat Wi-Fi lokal. Pada paket BROVER Saku, foto HP diantre di aplikasi saat *offline*, lalu diproses di server pusat dengan ONNX Runtime CPU.
-  2. Detektor menandai area feses beserta kelas dan tingkat keyakinannya. Model dilatih untuk foto rover terlebih dahulu, lalu diekspor ke RKNN INT8 untuk Orange Pi dan ONNX FP32 untuk server.
+  1. Pada paket BROVER Kandang, foto rover dan foto HP cadangan masuk ke komputer *edge* lewat Wi-Fi lokal. Pada paket BROVER Saku, foto HP diantre di aplikasi saat *offline*, lalu diproses di server pusat dengan ONNX Runtime CPU.
+  2. Detektor menandai area feses beserta kelas dan tingkat keyakinannya. Model dilatih untuk foto rover terlebih dahulu, lalu diekspor ke INT8 untuk NPU komputer *edge* dan ONNX FP32 untuk server.
   3. Temuan masuk daftar triase F4.
   4. ABK memilih satu dari tiga tombol. Pilihan *Terlihat Normal* menjadi data latih perbaikan.
 
@@ -230,7 +230,7 @@
 | :--- | :--- | :--- | :--- |
 | [YOLOX](https://github.com/Megvii-BaseDetection/YOLOX) atau [RT-DETR](https://github.com/lyuwenyu/RT-DETR) | Deteksi area feses abnormal | Apache-2.0 | Disarankan, karena produk bisa dijual tanpa wajib membuka kode, dan sejalan dengan TA |
 | [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) | Sama | AGPL-3.0 | Paling mudah dipakai, tetapi lisensinya mewajibkan kode dibuka bila dipakai dalam layanan |
-| [rknn_model_zoo](https://github.com/airockchip/rknn_model_zoo) | Konversi INT8 untuk NPU 0,8 TOPS di [Orange Pi 3B](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-3B.html) | Apache-2.0 | Lisensi [rknn-toolkit2](https://github.com/airockchip/rknn-toolkit2) tidak jelas, jadi baca dulu syaratnya |
+| [rknn_model_zoo](https://github.com/airockchip/rknn_model_zoo) | Konversi INT8 untuk NPU Rockchip, misalnya kandidat saat ini [Orange Pi 3B](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-3B.html) | Apache-2.0 | Lisensi [rknn-toolkit2](https://github.com/airockchip/rknn-toolkit2) tidak jelas, jadi baca dulu syaratnya |
 
 | Jurnal Rujukan | Isi | Status |
 | :--- | :--- | :-: |
@@ -381,10 +381,10 @@
 
 ## 6. Lampiran Ringkas
 
-### 6.1 Batas Operasi Rover Hari ke-7 sampai Panen
+### 6.1 Dasar Jadwal Bawaan Rover
 
 - **Batas lama** hari ke-5 sampai 23 berasal dari [FAQ Octopus XO](https://www.octopusbiosafety.com/en/faq/xo-en/), robot penggaru sekam selebar 80 cm, tanpa alasan tertulis.
-- **Studi robot kecil:** Dennis 2020 hari 3 sampai 37, Marin 2024 hari 7 sampai 42. Gangguan terbesar ada pada minggu pertama, sehingga awal yang dipilih adalah hari ke-7.
+- **Studi robot kecil:** Dennis 2020 hari 3 sampai 37, Marin 2024 hari 7 sampai 42. Gangguan terbesar ada pada minggu pertama, sehingga jadwal bawaan dimulai setelah masa *brooding*. Peternak dapat mengubahnya sesuai kondisi kandang.
 - **Umur panen closed house Indonesia:**
   - 27,06 dan 31,03 hari menurut [Candra dkk. 2025](https://jurnal.polinela.ac.id/index.php/peterpan/article/download/4496/2539/18005);
   - 34 hari menurut [Junita dkk. 2025](https://journals.unpad.ac.id/jptt/article/download/54863/25957);
@@ -421,7 +421,7 @@
 | No | Tindakan | Berkas atau Area | Prioritas | Kriteria Selesai |
 | :-: | :--- | :--- | :-: | :--- |
 | 1 | Hapus Model #2 CV fisik termasuk kata *carcass*, hapus Fitur 4 audio, dan ubah kategori Panel 2 menjadi CV feses dan ceklis ABK | Concept Bab 4, 5, dan 6 | P0 | Tidak ada lagi klaim AI audio, CV fisik, atau bangkai |
-| 2 | Pertahankan SHT31 dan SEN0567 di rover yang mencatat 24 jam. Tambahkan dok di dalam kandang dan jadwal 3 putaran foto feses per hari, pagi, siang, dan sore. Hapus mikrofon dari BOM. Servo DS3218 tetap dipakai untuk dua posisi kamera. | Concept Bab 4.1, 6, 7, dan 8.2 | P0 | Fitur 1, Fitur 2, dan BOM sesuai desain baru |
+| 2 | Pertahankan SHT31 dan SEN0567 di rover yang mencatat 24 jam. Tambahkan dok di dalam kandang dan jadwal putaran foto feses yang diatur peternak, dengan bawaan pagi, siang, dan sore. Hapus mikrofon dari BOM. Servo DS3218 tetap dipakai untuk dua posisi kamera. | Concept Bab 4.1, 6, 7, dan 8.2 | P0 | Fitur 1, Fitur 2, dan BOM sesuai desain baru |
 | 3 | Ganti kasus Hari Farm dengan Hartady 2026 dan Sunandar 2024 | Concept Bab 3.1 | P0 | Semua kasus latar belakang berasal dari broiler |
 | 4 | Tulis kalimat pembuka Ringkasan dari Bab 5 dokumen ini | Concept Ringkasan dan Bab 4 | P0 | Hubungan dengan penyakit pernapasan terlihat sejak kalimat pertama |
 | 5 | Koreksi tabel dataset: Zenodo 5801834 tanpa label YOLO, serta hapus dataset audio, fisik, dan bangkai | Concept Bab 11A, panduan IoT Tahap 2 dan 3 | P0 | Setiap dataset sesuai fitur yang tersisa |
@@ -429,7 +429,7 @@
 | 7 | Pasang dudukan sensor, uji kelengkapan data 24 jam, dan kalibrasi SEN0567 saat pilot | Prototipe | P1 | Ambang 10 dan 25 ppm bisa dipakai |
 | 8 | Kumpulkan data uji lokal feses broiler di atas sekam | Model #1 | P1 | Ada data uji dengan label yang divalidasi dokter hewan |
 | 9 | Panel tren deplesi, pakan, dan air, ceklis gejala pernapasan, dan catatan vaksin | Dasbor | P1 | Peringatan teruji |
-| 10 | Bumper lunak, aturan sensor jarak, dan uji rover bertahap mulai hari ke-7 | Rover | P1 | Data sentuhan dan waktu putaran tercatat |
+| 10 | Bumper lunak, aturan sensor jarak, dan uji rover bertahap setelah masa *brooding* | Rover | P1 | Data sentuhan dan waktu putaran tercatat |
 | 11 | Validasi tabel Ross 308 terhadap dokumen resmi Aviagen | Concept Bab 4.2 | P1 | Setiap angka bertanda halaman sumber |
 | 12 | Modul CO2 untuk kandang berpemanas gas | Riset lanjutan | P2 | Uji pada masa *brooding* |
 | 13 | Riset mikrofon tetap, termasuk kolaborasi data dengan penulis UGM | Riset lanjutan | P2 | Rekaman berlabel dokter hewan |

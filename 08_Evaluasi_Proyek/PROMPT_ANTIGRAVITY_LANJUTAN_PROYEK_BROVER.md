@@ -38,7 +38,7 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
   - **F2, mikroklimat:** SHT31 dan SEN0567 di rover mencatat 24 jam, termasuk saat parkir di dok. Posisi sensor tidak ditulis di dokumen.
   - **F3, CV feses sebagai satu-satunya AI:**
     - detektor Apache-2.0, YOLOX atau RT-DETR;
-    - berjalan sebagai RKNN INT8 di Orange Pi 3B dan ONNX di server;
+    - berjalan sebagai INT8 di NPU komputer *edge* dan ONNX di server;
     - Raspberry Pi 4 untuk PoC.
   - **F4, dasbor Next.js PWA:**
     - tanpa skor 0 sampai 100;
@@ -49,7 +49,7 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
     - cuaca BMKG dan Open-Meteo.
 - **Operasi:**
   - Sensor mencatat 24 jam sejak hari 0.
-  - Hari ke-7 sampai panen: 3 putaran foto feses per hari, pagi, siang, dan sore, dengan jam diatur peternak dan notifikasi ke HP ABK. Jam tidak ditulis di dokumen.
+  - Jadwal putaran diatur peternak. Bawaan dari tim adalah 3 putaran foto feses per hari, pagi, siang, dan sore, setelah masa *brooding*, dengan notifikasi ke HP ABK. Jam tidak ditulis di dokumen.
 - **Paket:**
   - **BROVER Saku:** Rp75 ribu per siklus, memakai foto HP.
   - **BROVER Kandang:** Rp750 ribu per siklus, minimal 6 siklus, satu unit untuk satu kandang.
@@ -64,7 +64,7 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
   - Dasbor web versi awal sudah ada.
   - Model CV belum dilatih.
   - TKT sistem utuh 3. Target TKT 6 pada Februari 2027 dan TKT 7 pada Agustus 2027.
-- **Rencana pilot:** komunikasi awal dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan broiler milik keluarga salah satu anggota sudah dilakukan. Izin foto Januari 2027, kesepakatan tertulis Februari 2027, LoI April 2027.
+- **Rencana pilot:** komunikasi awal dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan broiler milik keluarga salah satu anggota sudah dilakukan. Izin foto Desember 2026, kesepakatan tertulis Januari 2027, LoI April 2027.
 
 ## 3. Yang Sudah Selesai, Jangan Diulang
 - **Concept:** 13 bab, sudah mencakup semua bagian template, dengan 96 rujukan Vancouver di Bab 12. Pembaruan 29 November 2026: bahasa alami, label sumber singkat, Tabel Dasar Asumsi, titik impas lewat FCR, dasar harga Pembelian Unit, proyeksi adopsi 3 tahun, dan rancangan evaluasi efek pilot.
@@ -127,10 +127,10 @@ Urutan kerja:
 2. **Layanan edge di Raspberry Pi 4:** FastAPI, pengambilan foto saat berhenti di titik zona, inferensi ONNX atau NCNN, SQLite WAL, dan halaman kendali FPV lewat MediaMTX.
 3. **ML feses:**
    - Bersihkan Zenodo 4628934. Temuan audit: 3 berkas kosong, 3 kotak cacat, dan 357 kotak `class_id` 1.
-   - Latih YOLOX, lalu ekspor ke ONNX. Setelah itu buat RKNN INT8 untuk Orange Pi 3B.
+   - Latih YOLOX, lalu ekspor ke ONNX. Setelah itu buat model INT8 untuk NPU komputer *edge*; nama papan tidak ditulis di proposal.
    - Laporkan akurasi terpisah untuk foto rover dan foto HP.
    - Jangan memakai Ultralytics, karena lisensinya AGPL.
-4. **Protokol data uji lokal** bersama Dr. drh. Atin: foto rover dan HP berpasangan, label yang divalidasi dokter hewan, dan persetujuan peternak.
+4. **Protokol data uji lokal** bersama Bu Atin: foto rover dan HP berpasangan, label yang divalidasi dokter hewan, dan persetujuan peternak.
 5. **Backend Golang + PostgreSQL** dan **dasbor Next.js PWA** dengan panel standar umur, tren harian, triase, dan laporan 1-klik.
 6. **Milestone:**
    - M1 akhir Desember;

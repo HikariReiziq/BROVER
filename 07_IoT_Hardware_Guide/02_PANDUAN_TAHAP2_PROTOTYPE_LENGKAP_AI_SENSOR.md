@@ -3,7 +3,7 @@
 > **Posisi dalam Seri Panduan 3 Tahap `BROVER`:**  
 > 1. **Prasyarat Wajib — [Tahap 1](./01_PANDUAN_TAHAP1_ROVER_KONTROL_WEB.md):** Mobil 4WD (`DOIT ESP32 DEVKIT V1 30-Pin` + `1× TB6612FNG` + `2× 18650` + `2× Breadboard 830`) **wajib sudah lulus** tes jalan pelan `0,07–0,1 m/s`, kontrol website HP, dan rem darurat `500 ms`.  
 > 2. **Dokumen Ini (`Tahap 2`):** Memasang **`Raspberry Pi 4 Model B`**, Webcam USB pada **`Servo Tilt`** dua posisi, `LED 5V`, **`SHT31`** dan **`DFRobot SEN0567`** pada dudukan sensor, dan **`HC-SR04`** agar **CV feses + sensor mikroklimat terintegrasi penuh ke Website Dashboard** (target **M1, akhir Desember 2026**).  
-> 3. **Lanjut ke [Tahap 3 (Final)](./03_PANDUAN_IOT_FINAL_FIELD_READY.md):** *Upgrade* mekanik, baterai `LiFePO₄`, `Orange Pi 3B`, & casing `IP65` siap kandang broiler nyata (`TKT 5–6+`).
+> 3. **Lanjut ke [Tahap 3 (Final)](./03_PANDUAN_IOT_FINAL_FIELD_READY.md):** *Upgrade* mekanik, baterai `LiFePO₄`, komputer *edge* ber-NPU, & casing `IP65` siap kandang broiler nyata (`TKT 5–6+`).
 >
 > **Catatan:** Dokumen ini **tidak mencantumkan harga** (cek manual di e-commerce lokal RI) dan **belum memuat kode program** — fokus 100% pada alasan objektif pemilihan komponen, anti-*overclaim*, daftar komponen tambahan berfoto `.jpg`, dan panduan wiring warna kabel pin-ke-pin.
 

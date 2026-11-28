@@ -25,8 +25,8 @@
 
 Kombinasi 4 mahasiswa Teknologi Informasi **ITS** dan 1 Doktor Dokter Hewan **UNJ** menjawab langsung **Rubrik #5 (*Kapasitas & Relevansi Tim* — bobot 10%: *hardware, software, domain expert, business*)**:
 - **Software Engineering & Sistem Informasi:** Pengembangan aplikasi web/PWA (`Next.js`), *backend API* hemat sumber daya (`Golang`), integrasi protokol Wi-Fi lokal & MQTT/HTTPS.
-- ***Computer Vision* Feses (satu-satunya AI):** Satu detektor berlisensi Apache-2.0 (`YOLOX`/`RT-DETR`) untuk feses abnormal, dikuantisasi `RKNN INT8` di `Orange Pi 3B` dan diekspor `ONNX` untuk server BROVER Saku; akurasi dilaporkan terpisah untuk foto rover dan foto HP. Audio AI tidak lagi masuk lingkup.
-- **IoT & *Embedded Systems*:** Integrasi mikrokontroler `ESP32`, komputer *Edge* (`Raspberry Pi 4` PoC → `Orange Pi 3B` Final), servo kamera dua posisi, sensor mikroklimat (`SHT31`) dan indikator tren `NH₃` (`DFRobot SEN0567`) di rover yang mencatat 24 jam, dok, dan sistem keamanan *Dead-Man's Switch*.
+- ***Computer Vision* Feses (satu-satunya AI):** Satu detektor berlisensi Apache-2.0 (`YOLOX`/`RT-DETR`) untuk feses abnormal, dikuantisasi INT8 untuk NPU komputer *edge* dan diekspor `ONNX` untuk server BROVER Saku; akurasi dilaporkan terpisah untuk foto rover dan foto HP. Audio AI tidak lagi masuk lingkup.
+- **IoT & *Embedded Systems*:** Integrasi mikrokontroler `ESP32`, komputer *Edge* (`Raspberry Pi 4` PoC → komputer *edge* ber-NPU Final), servo kamera dua posisi, sensor mikroklimat (`SHT31`) dan indikator tren `NH₃` (`DFRobot SEN0567`) di rover yang mencatat 24 jam, dok, dan sistem keamanan *Dead-Man's Switch*.
 - **Domain Kesehatan Hewan & Fisiologi Unggas (`Dr. drh. Atin Supiyani, M.Si.`):** Validasi klinis gejala penyakit broiler (CRD, Colibacillosis, Coccidiosis, ND, IB, AI), kesesuaian fisiologi mikroklimat per fase umur (`Cobb 500`), verifikasi Kamus Gejala Penyakit, serta pendampingan etika & uji lapangan kandang.
 
 ---

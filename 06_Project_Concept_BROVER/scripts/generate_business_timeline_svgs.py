@@ -228,7 +228,7 @@ def build_svg_4c() -> str:
     nodes = "\n".join([
         uf_node(cx[0], y_l1, nw, nh, "1", "Setup Awal Siklus",
                 "Pilih paket, bibit Cobb/Ross,", "& tanggal DOC masuk (1×)", *green),
-        uf_node(cx[1], y_l1, nw, nh, "2", "Foto Feses 3×/Hari",
+        uf_node(cx[1], y_l1, nw, nh, "2", "Foto Feses Terjadwal",
                 "Kandang: notifikasi, setir rover", "Saku: foto feses dari HP", *green),
         uf_node(cx[2], y_l1, nw, nh, "3", "Isi Catatan Harian",
                 "Deplesi, pakan, air, vaksin", "& ceklis gejala pernapasan", *green),
@@ -238,7 +238,7 @@ def build_svg_4c() -> str:
         uf_node(cx[5], y_l1, nw, nh, "7", "Selesai & Sanitasi",
                 "Kandang: rover ke dok lalu", "sikat, disinfeksi, keringkan", *green),
         uf_node(cx[1], y_l2, nw, nh, "4", "Skrining Feses (CV)",
-                "Kandang: di Orange Pi, offline", "Saku: antre, lalu ke server",
+                "Kandang: di edge, offline", "Saku: antre, lalu ke server",
                 "#0D9488", "#0F766E", "#FFFFFF"),
         uf_node(cx[2], y_l2, nw, nh, "5", "Evaluasi & Bukti",
                 "Udara 24 jam vs standar umur,", "cuaca BMKG & catatan ABK", *blue),
@@ -293,7 +293,7 @@ def build_svg_4c() -> str:
         lane(l1_y, l1_h, "#ECFDF5", "#6EE7B7", "#059669", ic_farmer(cxr, l1_y + 66, "#047857"),
              "PETERNAK / ABK", "Operator & Penentu", "Tindakan di Kandang", "#D1FAE5", 66)
         + lane(l2_y, l2_h, "#EFF6FF", "#93C5FD", "#2563EB", ic_rover_web(cxr, l2_y + 66, "#1D4ED8"),
-               "SISTEM BROVER", "Kandang: Orange Pi", "Saku: Server Pusat", "#DBEAFE", 66)
+               "SISTEM BROVER", "Kandang: Komputer Edge", "Saku: Server Pusat", "#DBEAFE", 66)
         + lane(l3_y, l3_h, "#FFF1F2", "#FDA4AF", "#E11D48", ic_vet(cxr, l3_y + 58, "#BE123C"),
                "DOKTER HEWAN", "Pemeriksaan Klinis &", "Keputusan Pengobatan", "#FFE4E6", 58)
     )
@@ -386,7 +386,7 @@ def build_svg_06() -> str:
             "bullets": [
                 "Servo kamera, sensor 24 jam & dok",
                 "Uji bak sekam & baterai ≥3 jam",
-                "Model CV feses RKNN INT8 + data uji lokal",
+                "Model CV feses INT8 + data uji lokal",
             ],
             "proof": "Purwarupa siap demo & kesepakatan mitra",
         },
@@ -404,7 +404,7 @@ def build_svg_06() -> str:
             "meaning_1": "Demonstrasi sistem di kandang sebenarnya",
             "meaning_2": "(Permenristekdikti No. 42 Tahun 2016)",
             "bullets": [
-                "Pilot 1–2 siklus mulai hari ke-7",
+                "Pilot 1–2 siklus di kandang mitra",
                 "Validasi skrining bersama dokter hewan",
                 "Kalibrasi SEN0567 & SOP sanitasi roda",
             ],
@@ -628,7 +628,7 @@ def build_svg_07() -> str:
 
         bmc_block(xs[2], top_y, col_w, top_h, "2 · Value Propositions", "Mengapa peternak memilih BROVER?", [
             ("Udara Terpantau 24 Jam", "Dibanding standar umur Cobb/Ross"),
-            ("Feses Dicek 3× Sehari", "Foto seragam, ditandai AI"),
+            ("Feses Dicek Terjadwal", "Foto seragam, ditandai AI"),
             ("Bukti Rapi ke Dokter Hewan", "Laporan 1 klik: foto & grafik"),
             ("Tetap Jalan Tanpa Internet", "Data tersimpan di rover"),
             ("Bayar Setelah Panen", "Rp75 rb atau Rp750 rb/siklus"),
@@ -720,22 +720,21 @@ def build_svg_08() -> str:
         (2, 8, "2027"),
     ]
 
-    # 14 one-line tasks (start_week, end_week in [0..40], end exclusive); Dec-Feb rows match Bab 9.7
+    # 13 one-line tasks in staircase order (start_week, end_week in [0..40], end exclusive); Dec-Feb rows match Bab 9.7
     tasks = [
         ("1", "Proposal, BMC & Video Purwarupa Tahap 1", 0, 3, "#0D9488", "Berkas & video purwarupa"),
         ("2", "Seleksi Administrasi & Substansi", 2, 4, "#0F766E", "Lolos tahap finalis"),
-        ("3", "Bootcamp 4 Modul & Mentoring 3 Pilar", 4, 16, "#2563EB", "Validasi bisnis & teknologi"),
-        ("4", "Rover Tahap 2–3: Servo, Sensor, Dok", 4, 14, "#1D4ED8", "Unit fisik siap uji"),
-        ("5", "Model CV Feses Apache-2.0 → RKNN INT8", 4, 14, "#3B82F6", "Model ONNX & RKNN INT8"),
-        ("6", "Data Uji Lokal Foto Rover & HP Berpasangan", 7, 14, "#0369A1", "Data berlabel dokter hewan"),
-        ("7", "Dasbor Web, Catatan ABK & Laporan 1-Klik", 4, 14, "#0284C7", "Dasbor siap uji"),
-        ("8", "Uji Bak Sekam & Kalibrasi SEN0567", 11, 15, "#1E40AF", "Traksi & sensor teruji"),
-        ("9", "Jalur Server BROVER Saku & Integrasi KPI", 13, 16, "#1E3A8A", "Purwarupa siap demo"),
-        ("10", "Kesepakatan Uji Coba Tertulis dengan Mitra", 12, 16, "#1E40AF", "Surat bertanda tangan"),
-        ("11", "Pitch Deck, Demo Alat & Demo Day", 14, 20, "#D97706", "Demonstrasi di depan juri"),
-        ("12", "Business Matching, LoI & Pendampingan HKI", 20, 24, "#7C3AED", "LoI adopsi"),
-        ("13", "Pilot Mulai Hari ke-7 di Kandang Mitra", 24, 40, "#059669", "Data 1–2 siklus penuh"),
-        ("14", "Pendaftaran HKI & Laporan Akhir", 28, 40, "#047857", "Draf HKI & laporan pilot"),
+        ("3", "Rover Tahap 2 & Pengadaan Tahap 3", 4, 7, "#1D4ED8", "Unit Tahap 2 berjalan"),
+        ("4", "Model CV Feses Apache-2.0 → INT8 di NPU", 4, 12, "#3B82F6", "Model ONNX & INT8"),
+        ("5", "Dasbor Web, Catatan ABK & Laporan 1-Klik", 6, 13, "#0284C7", "Dasbor siap uji"),
+        ("6", "Data Uji Lokal Foto Rover & HP Berpasangan", 7, 11, "#0369A1", "Data berlabel dokter hewan"),
+        ("7", "Rakit Tahap 3 & Uji Bak Sekam", 7, 12, "#1E40AF", "Traksi teruji"),
+        ("8", "Kesepakatan Uji Coba Tertulis dengan Mitra", 9, 12, "#7C3AED", "Surat bertanda tangan"),
+        ("9", "Jalur Server BROVER Saku & Integrasi KPI", 12, 16, "#1E3A8A", "Purwarupa siap demo"),
+        ("10", "Pitch Deck, Demo Alat & Demo Day", 14, 20, "#D97706", "Demonstrasi di depan juri"),
+        ("11", "Business Matching, LoI & Pendampingan HKI", 20, 24, "#7C3AED", "LoI adopsi"),
+        ("12", "Pilot Siklus Penuh di Kandang Mitra", 24, 40, "#059669", "Data 1–2 siklus penuh"),
+        ("13", "Pendaftaran HKI & Laporan Akhir", 28, 40, "#047857", "Draf HKI & laporan pilot"),
     ]
 
     hdr_h1 = 30  # Phase row
@@ -895,28 +894,29 @@ def build_svg_08b() -> str:
     INK, INK2 = "#0F172A", "#334155"
 
     # (no, task, person in charge, first week, last week inclusive, workstream colour); mirrors Bab 9.7
+    # staircase order (sorted by start week); ongoing mentoring and project management are not plotted
     tasks = [
-        ("1", "Pendampingan: 4 modul bootcamp & mentoring 3 pilar", "Seluruh tim", 1, 12, MENTOR),
-        ("2", "Rover Tahap 2: Raspberry Pi 4, servo kamera dua posisi, LED, dudukan sensor", "Ahmad, Hikari", 1, 3, HW),
-        ("3", "Firmware: sensor jarak, pencatatan sensor 24 jam, pengingat putaran", "Ahmad", 2, 6, HW),
-        ("4", "CV feses: bersihkan data, latih detektor Apache-2.0, ekspor ONNX, uji RPi 4", "Arya", 1, 6, AI),
-        ("5", "Dasbor: standar umur, catatan ABK, ceklis, vaksin, triase, laporan 1-klik", "Ahmad, Aditya", 1, 10, SW),
-        ("6", "Mekanik Tahap 3: motor, driver, baterai, ban, casing, carrier PCB", "Ahmad, Hikari", 3, 8, HW),
-        ("7", "Data uji lokal: foto rover & HP berpasangan, validasi label dokter hewan", "Arya, Dr. drh. Atin", 4, 10, AI),
-        ("8", "Migrasi Orange Pi 3B & RKNN INT8", "Arya", 7, 10, AI),
-        ("9", "Uji bak sekam lembap", "Ahmad, Hikari", 8, 9, HW),
-        ("10", "Dok, pencatatan 24 jam & uji baterai ≥3 jam", "Ahmad", 9, 10, HW),
-        ("11", "Kalibrasi SEN0567 terhadap alat acuan", "Ahmad, Dr. drh. Atin", 9, 11, HW),
-        ("12", "Jalur server BROVER Saku (setelah inferensi rover berjalan)", "Arya, Ahmad", 10, 12, SW),
-        ("13", "Integrasi, uji KPI & sesi pendek di kandang mitra", "Seluruh tim", 10, 12, SW),
-        ("14", "Pitch deck, BMC final, video demo & persiapan Demo Day", "Hikari, Aditya", 11, 12, SW),
-        ("15", "Kesepakatan uji coba tertulis dengan Dinas & peternakan mitra", "Hikari, Dr. drh. Atin", 9, 12, PARTNER),
-        ("16", "Manajemen proyek & administrasi: rapat mingguan, laporan, berkas lomba", "Hikari", 1, 12, PM),
-        ("17", "Wawancara kesediaan membayar sekitar 10 peternak", "Hikari, Aditya", 2, 8, PM),
+        ("1", "Rover Tahap 2: Raspberry Pi 4, servo kamera, LED, dudukan sensor", "Reza", 1, 2, HW),
+        ("2", "Pengadaan komponen Tahap 3 dan desain casing", "Hikari, Daffan", 1, 3, HW),
+        ("3", "Model baseline CV feses dari data publik, uji di Raspberry Pi 4", "Arya", 1, 4, AI),
+        ("4", "Izin foto dari peternakan mitra", "Hikari", 2, 3, PARTNER),
+        ("5", "Firmware: sensor jarak, pencatatan 24 jam, pengingat putaran", "Reza", 2, 5, HW),
+        ("6", "Dasbor tahap 1: standar umur, catatan ABK, notifikasi", "Reza, Daffan", 3, 6, SW),
+        ("7", "Rakit Tahap 3: motor, driver, baterai, ban, casing, carrier PCB", "Hikari", 4, 6, HW),
+        ("8", "Data uji lokal: foto rover dan HP berpasangan, validasi label", "Arya, Bu Atin", 4, 7, AI),
+        ("9", "Wawancara kesediaan membayar sekitar 10 peternak", "Daffan", 5, 7, PARTNER),
+        ("10", "Kesepakatan uji coba tertulis dengan Dinas dan peternakan mitra", "Hikari, Bu Atin", 6, 8, PARTNER),
+        ("11", "Migrasi model INT8 ke komputer edge ber-NPU", "Arya", 6, 8, AI),
+        ("12", "Uji bak sekam lembap", "Hikari, Reza", 7, 8, HW),
+        ("13", "Dasbor tahap 2: triase 3 tombol dan laporan 1-klik", "Reza, Daffan", 7, 9, SW),
+        ("14", "Dok, uji baterai minimal 3 jam, dan kalibrasi SEN0567", "Hikari, Bu Atin", 9, 10, HW),
+        ("15", "Jalur server BROVER Saku", "Arya", 9, 11, SW),
+        ("16", "Integrasi, uji KPI, dan sesi pendek di kandang mitra", "Seluruh tim", 10, 12, SW),
+        ("17", "Pitch deck, BMC final, video demo", "Daffan, Hikari", 11, 12, SW),
     ]
-    month_targets = [(0, "Rover Tahap 2 & model awal berjalan"),
-                     (4, "Lolos uji sekam; model di Orange Pi; wawancara harga"),
-                     (8, "Purwarupa siap demo; kesepakatan mitra")]
+    month_targets = [(0, "Rover Tahap 2 & model jalan; izin foto"),
+                     (4, "Lolos uji sekam; model di edge; kesepakatan"),
+                     (8, "Purwarupa siap demo; KPI terukur")]
     table_h = hdr_tot + len(tasks) * row_h + ms_h
     ms_y = ty + hdr_tot + len(tasks) * row_h
 
@@ -959,9 +959,8 @@ def build_svg_08b() -> str:
                   f'<text x="{mx + 2 * ww:.1f}" y="{ms_y + ms_h / 2 + 4.4:.1f}" text-anchor="middle" font-family="\'Open Sans\', sans-serif" font-size="11.8" font-weight="700" fill="#065F46">{escape(lab)}</text>')
 
     leg_y = ty + table_h + 18
-    items = [(MENTOR, "Pendampingan bootcamp"), (HW, "Rover, sensor & firmware"),
-             (AI, "Model CV feses & data uji"), (SW, "Dasbor, server, integrasi & demo"),
-             (PARTNER, "Kesepakatan mitra"), (PM, "Manajemen & bisnis")]
+    items = [(HW, "Rover, sensor & perangkat keras"), (AI, "Model CV feses & data uji"),
+             (SW, "Dasbor, server, integrasi & demo"), (PARTNER, "Mitra & bisnis")]
     widths = [len(txt) * 7.4 + 60 for _, txt in items]
     lx = (w - sum(widths) + 36) / 2
     leg = []

@@ -20,6 +20,50 @@
 
 ---
 
+## [2026-11-29 09:00 WIB] — `docs(brover): farmer-set rover schedule, generic edge computer, staircase Gantt, urgent research questions, and indented proposal`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026 setelah membaca proposal dan Gantt 08b:
+  - paragraf proposal menjorok tanpa label di awal paragraf;
+  - jadwal rover diatur peternak, sedangkan tim hanya menyiapkan jadwal bawaan;
+  - rumusan masalah harus menunjukkan urgensi;
+  - Gantt 3 bulan dibuat dengan pola tangga;
+  - nama panggilan Reza, Daffan, dan Bu Atin;
+  - nama papan komputer tidak ditulis di narasi.
+- **Ringkasan Perubahan:**
+  - **Concept:**
+    - Ringkasan tanpa label;
+    - 3.3 berisi empat rumusan masalah baru, masing-masing dengan sumber;
+    - Fitur 1 Jadwal Putaran yang Diatur Peternak dengan tabel Pengaturan Bawaan;
+    - komputer *edge* ber-NPU ditulis generik, kriteria minimal di 8.1, dan `Orange Pi 3B` hanya acuan harga BOM;
+    - milestone M1 sampai M3, matriks 9.5 E dengan panggilan, izin foto Desember 2026, dan kesepakatan uji coba Januari 2027 di 9.6;
+    - Gantt 9.7 pola tangga 17 kegiatan;
+    - 9.8 dan risiko diperbarui.
+  - **Diagram:**
+    - 08b disusun ulang dari satu sumber jadwal, dengan target akhir bulan yang cocok dengan batang;
+    - 08 dengan 13 baris bertangga;
+    - 03, 04a, 04b, 04c, 06, dan 07 memakai jadwal yang diatur peternak dan komputer *edge* generik;
+    - 05 memberi label acuan harga.
+  - **Proposal:**
+    - sumber MD ditulis ulang tanpa label di awal paragraf, dengan keterangan Tabel 1 sampai 11, rumusan masalah baru, jadwal bawaan, papan generik, kesepakatan Januari 2027, Gantt pola tangga, dan matriks berpanggilan;
+    - sitasi papan dilepas;
+    - `build_docx.py` memberi indentasi baris pertama 1,25 cm dan menaruh keterangan tabel di atas tabel.
+  - **Konsistensi:** MEMORY, aturan agent, konteks tim, panduan IoT 02 dan 03 dengan catatan kandidat papan, peta fitur, prompt Antigravity, evaluasi ulang dengan Pembaruan ketiga, dan README.
+- **File Terdampak:**
+  - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`
+  - `06_Project_Concept_BROVER/scripts/generate_*.py` dan aset 03, 04a, 04b, 04c, 05, 06, 07, 08, 08b
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/sumber/refs.py`, `09_Proposal/sumber/build_docx.py`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`
+  - `MEMORY.md`, `.agent/rules/hackathon-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
+  - `07_IoT_Hardware_Guide/02_PANDUAN_TAHAP2_PROTOTYPE_LENGKAP_AI_SENSOR.md`, `07_IoT_Hardware_Guide/03_PANDUAN_IOT_FINAL_FIELD_READY.md`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `08_Evaluasi_Proyek/PETA_FITUR_DAN_BUKTI_BROVER.md`, `08_Evaluasi_Proyek/PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`
+- **Alasan / Keputusan Penting:**
+  - Kondisi *brooding* berbeda antara kandang tirai dan kandang tertutup menurut panduan Cobb 2021, sehingga hari mulai yang kaku tidak cocok untuk semua kandang. Nilai bawaan ditulis di satu tabel agar mudah diubah setelah pilot.
+  - Kesepakatan uji coba dipindah ke Januari 2027 agar sesi kandang Februari punya dasar tertulis.
+  - Papan ditulis generik agar tim bisa pindah ke papan yang lebih baik tanpa mengubah dokumen, sementara HPP tetap punya acuan harga.
+- **Verifikasi:**
+  - Proposal: Executive Summary 496 kata, Bab 2 996 kata, dan 4.2 249 kata. `check_style` pada narasi proposal 0. Validator docx lolos, dan PDF 14 halaman sudah dilihat.
+  - Gantt: urutan mulai bertangga dan paling banyak 2 kegiatan bersamaan per orang, dicek otomatis.
+  - `check_style` evaluasi ulang dan peta fitur 0. Tidak ada tautan baru.
+  - Grep berkas aktif, SVG, dan proposal: `Orange Pi` hanya tersisa sebagai acuan harga, kandidat di panduan Tahap 3, rujukan, dan catatan verifikasi tautan. `hari ke-7` hanya tersisa di tabel bobot standar Cobb dan fungsi gambar lama yang tidak dipanggil.
+
 ## [2026-11-29 07:00 WIB] — `docs(brover): new team roles, project management matrix, two-package evaluation, drop OPG and RH-tropis rule`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Keputusan user 29 November 2026 tentang peran tim:
   - Hikari: perancangan produk dan konsep produk IoT, kemitraan, *pitching*, manajemen tim dan proyek, administrasi;

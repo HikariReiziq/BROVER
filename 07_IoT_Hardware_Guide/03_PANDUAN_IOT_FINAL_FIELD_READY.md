@@ -5,6 +5,8 @@
 > 2. **[Tahap 2](./02_PANDUAN_TAHAP2_PROTOTYPE_LENGKAP_AI_SENSOR.md):** Prototype lengkap CV feses + sensor (`Raspberry Pi 4 Model B` + webcam pada servo dua posisi + `SHT31`/`SEN0567` yang mencatat 24 jam + `HC-SR04`) terintegrasi ke Website Dashboard.  
 > 3. **Dokumen Ini (`Tahap 3 — Final Field-Ready`):** *Upgrade* perangkat keras saat Bootcamp (Des 2026 – Feb 2027) agar lolos uji lapangan **kandang broiler asli Indonesia** (sekam basah `5–10 cm`, kadar air hingga `46,42%`, suhu `30–36°C`, kelembapan `80–96%`, amonia hingga `20 ppm`, debu bulu, dan koridor panjang `60–120 m`).
 >
+> **Catatan Papan:** proposal dan concept menulis komputer *edge* ber-NPU secara generik dengan kriteria minimal NPU untuk INT8, RAM 4 GB, eMMC, Wi-Fi, dan dukungan ONNX. `Orange Pi 3B` di panduan ini adalah **kandidat saat ini** dan acuan harga BOM. Langkah `RKNN` berlaku untuk NPU Rockchip; bila papan diganti, langkah konversi model mengikuti *toolkit* NPU papan pengganti.
+>
 > **Catatan:** Daftar komponen **tidak mencantumkan harga** (cek manual di e-commerce & distributor lokal RI, 100% dalam negeri) dan **belum memuat kode program** — fokus pada alasan objektif anti-*overclaim*, komponen *reuse* dari Prototype, daftar berfoto `.jpg`, serta wiring warna kabel pin-ke-pin.
 
 ---

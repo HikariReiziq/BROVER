@@ -80,8 +80,8 @@
       <circle cx="54" cy="44" r="3.2" fill="#94A3B8"/>
     </g>
   <text x="160" y="216" font-family="'Montserrat', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Rover Inspeksi (Kandang)</text>
-  <text x="160" y="236" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">Foto feses 3×/hari: pagi, siang,</text>
-  <text x="160" y="253" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">sore; lalu parkir di dok</text>
+  <text x="160" y="236" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">Foto feses sesuai jadwal peternak;</text>
+  <text x="160" y="253" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">lalu parkir di dok</text>
   <rect x="160" y="260" width="168" height="17" rx="8.5" fill="#F0FDFA" stroke="#99F6E4" stroke-width="0.9"/>
   <text x="244" y="272" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="9.6" font-weight="600" fill="#0F766E">1 unit = 1 kandang</text>
 
@@ -163,9 +163,9 @@
 
   <!-- Zone 1 Tech Pills -->
   <text x="52" y="786" font-family="'Open Sans', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.4" fill="#0F766E">PERANGKAT INTI:</text>
-  <rect x="52.0" y="798.0" width="137.6" height="23.0" rx="11.5" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/><text x="120.8" y="812.9" text-anchor="middle" font-family="'Source Code Pro', 'Liberation Mono', monospace" font-size="9.8" font-weight="600" fill="#0F766E">RPi 4 / Orange Pi 3B</text>
-<rect x="195.6" y="798.0" width="47.9" height="23.0" rx="11.5" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/><text x="219.5" y="812.9" text-anchor="middle" font-family="'Source Code Pro', 'Liberation Mono', monospace" font-size="9.8" font-weight="600" fill="#0F766E">ESP32</text>
-<rect x="249.4" y="798.0" width="107.7" height="23.0" rx="11.5" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/><text x="303.3" y="812.9" text-anchor="middle" font-family="'Source Code Pro', 'Liberation Mono', monospace" font-size="9.8" font-weight="600" fill="#0F766E">SHT31 &amp; SEN0567</text>
+  <rect x="52.0" y="798.0" width="143.5" height="23.0" rx="11.5" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/><text x="123.8" y="812.9" text-anchor="middle" font-family="'Source Code Pro', 'Liberation Mono', monospace" font-size="9.8" font-weight="600" fill="#0F766E">RPi 4 / Komputer Edge</text>
+<rect x="201.5" y="798.0" width="47.9" height="23.0" rx="11.5" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/><text x="225.5" y="812.9" text-anchor="middle" font-family="'Source Code Pro', 'Liberation Mono', monospace" font-size="9.8" font-weight="600" fill="#0F766E">ESP32</text>
+<rect x="255.4" y="798.0" width="107.7" height="23.0" rx="11.5" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/><text x="309.3" y="812.9" text-anchor="middle" font-family="'Source Code Pro', 'Liberation Mono', monospace" font-size="9.8" font-weight="600" fill="#0F766E">SHT31 &amp; SEN0567</text>
 
   <!-- ================= ZONE 2: KONEKSI & SERVER ================= -->
   <g filter="url(#zoneShadow)">
@@ -192,7 +192,7 @@
   <text x="562" y="243" font-family="'Montserrat', sans-serif" font-size="14" font-weight="700" fill="#0F766E">Nirkabel</text>
   <text x="510" y="276" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Jalur langsung Rover ke HP/Laptop:</text>
   <circle cx="517" cy="301" r="6.5" fill="#0D9488" opacity="0.14"/><path d="M514.3 301 l1.9 2 3.5-3.8" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="531" y="305" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.6" fill="#334155">Kendali rover &amp; video FPV</text><text x="531" y="321" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.6" fill="#334155">tanpa kabel di lantai kandang</text>
-  <circle cx="517" cy="350" r="6.5" fill="#0D9488" opacity="0.14"/><path d="M514.3 350 l1.9 2 3.5-3.8" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="531" y="354" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.6" fill="#334155">Foto HP cadangan langsung</text><text x="531" y="370" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.6" fill="#334155">masuk Orange Pi tanpa internet</text>
+  <circle cx="517" cy="350" r="6.5" fill="#0D9488" opacity="0.14"/><path d="M514.3 350 l1.9 2 3.5-3.8" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="531" y="354" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.6" fill="#334155">Foto HP cadangan langsung</text><text x="531" y="370" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.6" fill="#334155">masuk komputer edge tanpa internet</text>
   <circle cx="517" cy="399" r="6.5" fill="#0D9488" opacity="0.14"/><path d="M514.3 399 l1.9 2 3.5-3.8" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="531" y="403" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.6" fill="#334155">Simpan data di rover (SQLite)</text><text x="531" y="419" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.6" fill="#334155">lalu sinkron saat internet ada</text>
 
   <!-- Bridge indicator between 2A and 2B -->
@@ -313,7 +313,7 @@
       <circle cx="11" cy="8.8" r="2.2"/>
     </g>
         <text x="944" y="690" font-family="'Montserrat', 'Open Sans', sans-serif" font-size="12.8" font-weight="700" fill="#0F172A">4. Jadwal &amp; Notifikasi</text>
-        <text x="944" y="712" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.5" fill="#475569">Putaran pagi, siang, sore (Kandang)</text>
+        <text x="944" y="712" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.5" fill="#475569">Jadwal putaran diatur peternak</text>
         <text x="944" y="730" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.5" fill="#475569">&amp; Laporan 1-Klik dokter hewan</text>
         
 

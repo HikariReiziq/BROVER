@@ -223,7 +223,7 @@ def build_svg_4a() -> str:
   <rect x="486" y="16" width="308" height="24" rx="12" fill="#CCFBF1"/>
   <text x="640" y="32" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#0F766E">DENAH OPERASI KANDANG BROILER</text>
   <text x="640" y="69" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="25" font-weight="800" fill="#0F172A">Pola Jalur Inspeksi Rover di Kandang Broiler</text>
-  <text x="640" y="95" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.5" fill="#475569">Rover memotret feses di titik zona tetap 3 kali sehari, pagi, siang, dan sore; sensor udara mencatat 24 jam, juga saat rover parkir di dok</text>
+  <text x="640" y="95" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.5" fill="#475569">Rover memotret feses di titik zona tetap sesuai jadwal peternak; sensor udara mencatat 24 jam, juga saat rover parkir di dok</text>
 
   <!-- ================= BARN FLOORPLAN ================= -->
   <rect x="{bx}" y="{by}" width="{bw}" height="{bh}" rx="22" fill="#FFFBEB" stroke="#B45309" stroke-width="2.6" filter="url(#softShadow)"/>
@@ -275,8 +275,8 @@ def build_svg_4a() -> str:
   <rect x="{lx + 16}" y="186" width="{lw - 32}" height="74" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
   <line x1="{lx + 28}" y1="223" x2="{lx + 68}" y2="223" stroke="#0D9488" stroke-width="3.5" stroke-dasharray="7,4" marker-end="url(#pathArrow)"/>
   <text x="{lx + 84}" y="213" font-family="'Montserrat', sans-serif" font-size="12.2" font-weight="700" fill="#0F172A">Jalur Putaran (Huruf U)</text>
-  <text x="{lx + 84}" y="232" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">0,07–0,1 m/s, 3 putaran/hari:</text>
-  <text x="{lx + 84}" y="247" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">pagi, siang, sore (jam diatur)</text>
+  <text x="{lx + 84}" y="232" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">0,07–0,1 m/s, jadwal diatur</text>
+  <text x="{lx + 84}" y="247" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">peternak (bawaan 3×/hari)</text>
 
   <!-- Legend Item 2: Nipple & Pan Feeder -->
   <rect x="{lx + 16}" y="274" width="{lw - 32}" height="80" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
@@ -461,7 +461,7 @@ def build_svg_4b() -> str:
     <rect x="{s1_x}" y="{py_in}" width="{s1_w}" height="{ph_in}" rx="14" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
     {bullet_item(s1_x + 14, py_in + 36, "Setup 1× Saat Chick-In", "Pilih bibit Cobb 500 / Ross 308", "untuk hitung umur otomatis", "#0D9488")}
     {bullet_item(s1_x + 14, py_in + 126, "Sensor Udara 24 Jam", "Suhu, RH, tren NH₃ dicatat", "di dok & saat rover keliling", "#0D9488")}
-    {bullet_item(s1_x + 14, py_in + 216, "Putaran Foto Feses 3×/Hari", "Pagi, siang, sore; notifikasi", "ke HP ABK saat jadwal tiba", "#0D9488")}
+    {bullet_item(s1_x + 14, py_in + 216, "Putaran Foto Feses Terjadwal", "Jadwal diatur peternak;", "notifikasi ke HP ABK", "#0D9488")}
     <rect x="{s1_x}" y="{cy_top + 506}" width="{s1_w}" height="32" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.4"/>
     <text x="{xs[0] + cw / 2}" y="{cy_top + 526}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="700" fill="#0F766E">Rem Darurat 500 ms  |  Tetap Jalan Offline</text>
     """

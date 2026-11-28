@@ -329,12 +329,12 @@ def make_fig5_hardware_power():
     boards = [
         ("Raspberry Pi 4\nModel B", "Broadcom BCM2711\n4× Cortex-A72, 1,8 GHz", "Tidak ada NPU",
          "1/2/3/4/8 GB\nLPDDR4", "PoC: inferensi CPU\n(NCNN/ONNX), sudah dimiliki"),
-        ("Orange Pi 3B\n(dipilih)", "Rockchip RK3566\n4× Cortex-A55, hingga 1,8 GHz", "0,8 TOPS",
-         "2/4/8 GB\nLPDDR4/4X", "Final: RKNN INT8, varian\n4 GB + modul eMMC"),
+        ("Orange Pi 3B\n(acuan harga)", "Rockchip RK3566\n4× Cortex-A55, hingga 1,8 GHz", "0,8 TOPS",
+         "2/4/8 GB\nLPDDR4/4X", "Acuan harga BOM: varian\n4 GB + modul eMMC"),
         ("Orange Pi 5", "Rockchip RK3588S\n4× A76 + 4× A55, hingga 2,4 GHz", "6 TOPS\n(INT4/INT8/INT16)",
-         "4/8/16 GB\nLPDDR4/4X", "Tidak dipilih: melebihi\nkebutuhan model CV feses"),
+         "4/8/16 GB\nLPDDR4/4X", "Bukan acuan: melebihi\nkebutuhan model CV feses"),
         ("Luckfox Pico\nUltra", "Rockchip RV1106G3\n1× Cortex-A7", "1 TOPS (INT8)",
-         "256 MB\nDDR3L", "Tidak dipilih: RAM 256 MB\nberisiko kehabisan memori"),
+         "256 MB\nDDR3L", "Bukan acuan: RAM 256 MB\nberisiko kehabisan memori"),
     ]
     y_end_a = draw_table(0.03, 0.80, [0.095, 0.148, 0.095, 0.08, 0.142],
                          ["Papan", "SoC & CPU", "NPU", "RAM", "Peran di BROVER"],
@@ -342,9 +342,9 @@ def make_fig5_hardware_power():
     ax.add_patch(FancyBboxPatch((0.03, y_end_a - 0.155), 0.56, 0.115,
                                 boxstyle="round,pad=0.004,rounding_size=0.008", fc="#F0FDFA", ec=TEAL, lw=1.0))
     ax.text(0.042, y_end_a - 0.097,
-            "BROVER menjalankan detektor feses hanya saat rover berhenti di titik zona. Orange Pi 3B (NPU 0,8 TOPS,\n"
-            "RAM 4 GB, slot eMMC) cukup untuk beban ini. Kecepatan INT8 di Orange Pi 3B diukur sendiri oleh tim; pengukuran\n"
-            "FP32 vs INT8 di ONNX Runtime CPU dan RKNN NPU menjadi bagian TA Ketua Tim.",
+            "Kriteria minimal komputer edge: NPU untuk model INT8, RAM 4 GB, penyimpanan eMMC, Wi-Fi, dan dukungan ONNX.\n"
+            "Papan lain yang memenuhi kriteria dapat dipakai; Orange Pi 3B hanya acuan harga BOM. Kecepatan INT8 diukur\n"
+            "sendiri oleh tim; pengukuran FP32 vs INT8 di ONNX Runtime CPU dan NPU menjadi bagian TA Ketua Tim.",
             ha="left", va="center", fontsize=7.8, color=SLATE, linespacing=1.4)
 
     # ---- Panel B: power, PoC (stage 1, owned) vs final (stage 3)
