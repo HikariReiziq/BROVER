@@ -22,11 +22,11 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
 ## 2. Ringkasan Proyek
 - **Judul:** BROVER: Sistem Inspeksi Multisensor Berbasis AI dan Edge-Cloud untuk Skrining Gejala Penyakit serta Pemantauan Mikroklimat Kandang Ayam Broiler. Pakai kata *skrining*. Jangan pakai *deteksi dini*, *multi-modal*, atau *prediksi*.
 - **Tim:**
-  - **M. Hikari Reiziq Rakhmadinta**, Ketua dan *Hustler*;
-  - **Ahmad Syauqi Reza**, *Hacker* embedded dan backend;
-  - **Arya Bisma Putra Refman**, *Hacker* AI;
-  - **Aditya Reza Daffansyah**, *Hipster* UI/UX;
-  - **Dr. drh. Atin Supiyani, M.Si.**, pakar veteriner dari Biologi UNJ.
+  - **M. Hikari Reiziq Rakhmadinta**, Ketua dan *Hustler*: perancangan produk dan konsep produk IoT, kemitraan, *pitching*, manajemen tim dan proyek, administrasi;
+  - **Ahmad Syauqi Reza**, *Hacker*: arsitektur, IoT, website, *backend*;
+  - **Arya Bisma Putra Refman**, *Hacker*: *deep learning* dan *computer vision* feses;
+  - **Aditya Reza Daffansyah**, *Hipster*: desain, BMC, proposal;
+  - **Dr. drh. Atin Supiyani, M.Si.**, pakar veteriner dari Biologi UNJ: validasi biologi, kamus gejala, ambang THI dan amonia, etika uji lapangan. OPG dan aturan RH tropis tidak dipakai.
 
   Institusinya ITS dan UNJ.
 - **Empat fitur:**
@@ -130,7 +130,7 @@ Urutan kerja:
    - Latih YOLOX, lalu ekspor ke ONNX. Setelah itu buat RKNN INT8 untuk Orange Pi 3B.
    - Laporkan akurasi terpisah untuk foto rover dan foto HP.
    - Jangan memakai Ultralytics, karena lisensinya AGPL.
-4. **Protokol data uji lokal** bersama Dr. drh. Atin: foto rover dan HP berpasangan, label dokter hewan, hitungan OPG, dan persetujuan peternak.
+4. **Protokol data uji lokal** bersama Dr. drh. Atin: foto rover dan HP berpasangan, label yang divalidasi dokter hewan, dan persetujuan peternak.
 5. **Backend Golang + PostgreSQL** dan **dasbor Next.js PWA** dengan panel standar umur, tren harian, triase, dan laporan 1-klik.
 6. **Milestone:**
    - M1 akhir Desember;
@@ -143,7 +143,7 @@ Urutan kerja:
 1. *Pitch deck*.
 2. Metrik pilot sesuai Bab 9.6.
 3. Uji kalibrasi SEN0567 terhadap alat acuan.
-4. Aturan RH tropis bersama dokter hewan.
+4. Validasi ambang THI dan amonia bersama dokter hewan, serta wawancara kesediaan membayar sekitar 10 peternak sebelum Demo Day.
 
 ## 5. Aturan dan Larangan
 - **Batasan proyek:**

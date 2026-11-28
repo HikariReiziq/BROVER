@@ -159,7 +159,7 @@
 | :--- | :--- | :--- |
 | Suhu dan RH per umur | Tabel standar umur | [Panduan Cobb 2021](https://www.cobbgenetics.com/assets/Cobb-Files/Broiler-Guide_English-2021-min.pdf), tabel Ross di concept Bab 4.2 |
 | THI sore | Waspada bila suhu di atas 32,8 derajat atau THI di atas 79 | Mohammadi dkk. 2026 |
-| RH | Di bawah 65 persen. Tabel RH Cobb berhenti di 70 persen, sehingga aturan untuk RH tropis yang lebih tinggi perlu dibuat bersama dokter hewan. | Panduan Cobb 2021 |
+| RH | Di bawah 65 persen. Tabel RH Cobb berhenti di 70 persen, sehingga RH di atas 70 persen dinilai lewat THI. | Panduan Cobb 2021 |
 | NH3 | Target di bawah 10 ppm. Waspada sekitar 10 sampai 15 ppm. Bahaya sekitar 25 ppm atau lebih. | Cobb 2021, Barbosa 2024, Zhou 2020, Quarles dan Kling 1974, Bist 2022 |
 
 **Dasar ilmiah hubungan amonia dengan penyakit pernapasan:**
@@ -207,7 +207,7 @@
   - lapisi papan sirkuit agar tahan disinfektan, belajar dari pengalaman SmartEars;
   - tentukan lama berhenti per zona dan kalibrasi SEN0567 saat pilot;
   - buat logika tren amonia per zona dan per jam;
-  - tetapkan ambang dan aturan RH bersama Dr. drh. Atin Supiyani, M.Si.
+  - validasi ambang THI dan amonia bersama Dr. drh. Atin Supiyani, M.Si.
 
 ### F3. CV Feses, Model #1, Satu-satunya AI
 
@@ -224,7 +224,7 @@
 | [Zenodo 4628934](https://zenodo.org/records/4628934) | 6.812 citra dengan label YOLO dan segmentasi. Audit TA menemukan berkas kosong dan kotak cacat. | Petelur, persilangan, dan ayam lokal di Tanzania | CC BY 4.0 | Data latih utama setelah label dibersihkan |
 | [Zenodo 5801834](https://zenodo.org/records/5801834) | 1.255 citra berlabel PCR, untuk klasifikasi saja, tanpa label YOLO | Sama dengan di atas | CC BY 4.0 | Uji klasifikasi berlabel laboratorium |
 | [Mendeley 8pnbzpt2k9](https://data.mendeley.com/datasets/8pnbzpt2k9/1) | 14.618 citra 100 x 100 piksel, sehat atau tidak sehat | **Broiler dan petelur**, Nigeria | CC BY 4.0 | Tambahan data sehat dan tidak sehat |
-| Data uji lokal BROVER | Foto feses broiler di atas sekam, berlabel dokter hewan dan hitungan OPG untuk koksidiosis | Broiler Indonesia | Milik tim | **Wajib** untuk klaim akurasi. Cukup data uji kecil, bukan dataset penuh. |
+| Data uji lokal BROVER | Foto feses broiler di atas sekam, dengan label yang divalidasi dokter hewan | Broiler Indonesia | Milik tim | **Wajib** untuk klaim akurasi. Cukup data uji kecil, bukan dataset penuh. |
 
 | Model | Tugas | Lisensi | Catatan |
 | :--- | :--- | :--- | :--- |
@@ -427,7 +427,7 @@
 | 5 | Koreksi tabel dataset: Zenodo 5801834 tanpa label YOLO, serta hapus dataset audio, fisik, dan bangkai | Concept Bab 11A, panduan IoT Tahap 2 dan 3 | P0 | Setiap dataset sesuai fitur yang tersisa |
 | 6 | Tambah unggah foto HP ke Fitur 1 dan tech stack, sebagai cadangan paket BROVER Kandang dan jalur utama paket BROVER Saku | Concept Bab 4.1 dan 5 | P0 | Kedua peran foto HP dan jalur server Saku tertulis |
 | 7 | Pasang dudukan sensor, uji kelengkapan data 24 jam, dan kalibrasi SEN0567 saat pilot | Prototipe | P1 | Ambang 10 dan 25 ppm bisa dipakai |
-| 8 | Kumpulkan data uji lokal feses broiler di atas sekam | Model #1 | P1 | Ada data uji berlabel dokter hewan dan OPG |
+| 8 | Kumpulkan data uji lokal feses broiler di atas sekam | Model #1 | P1 | Ada data uji dengan label yang divalidasi dokter hewan |
 | 9 | Panel tren deplesi, pakan, dan air, ceklis gejala pernapasan, dan catatan vaksin | Dasbor | P1 | Peringatan teruji |
 | 10 | Bumper lunak, aturan sensor jarak, dan uji rover bertahap mulai hari ke-7 | Rover | P1 | Data sentuhan dan waktu putaran tercatat |
 | 11 | Validasi tabel Ross 308 terhadap dokumen resmi Aviagen | Concept Bab 4.2 | P1 | Setiap angka bertanda halaman sumber |

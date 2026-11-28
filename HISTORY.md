@@ -20,6 +20,44 @@
 
 ---
 
+## [2026-11-29 07:00 WIB] — `docs(brover): new team roles, project management matrix, two-package evaluation, drop OPG and RH-tropis rule`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Keputusan user 29 November 2026 tentang peran tim:
+  - Hikari: perancangan produk dan konsep produk IoT, kemitraan, *pitching*, manajemen tim dan proyek, administrasi;
+  - Ahmad: arsitektur, IoT, website, *backend*;
+  - Arya: *deep learning* dan *computer vision*;
+  - Aditya: desain, BMC, proposal;
+  - Ibu Atin: validasi biologi, tanpa menghitung OPG.
+
+  Aturan RH tropis dihapus, karena RH di atas 70 persen dinilai lewat THI dengan ambang Mohammadi 2026.
+- **Ringkasan Perubahan:**
+  - **Concept:**
+    - tabel tim Bab 1 dan peran 9.5 D diperbarui;
+    - subbagian 9.5 E Manajemen Proyek & Matriks Tanggung Jawab ditambah;
+    - Gantt 9.7 diperbarui dengan penanggung jawab baru, baris 16 manajemen proyek, dan baris 17 wawancara kesediaan membayar;
+    - subbagian 9.2 I Evaluasi Strategi Dua Paket ditambah, dengan sumber Sumiati 2025, Shapiro dan Varian 1998, Sutanto 2025, dan Rogers 2003, kelemahannya, rencana uji *Price Sensitivity Meter*, dan putusan;
+    - OPG dan aturan RH tropis dihapus, dan konfirmasi laboratorium menjadi *Future Work*;
+    - Bab 12 entri 99 sampai 101.
+  - **Diagram 08b:** penanggung jawab baru, baris 16 dan 17, serta legenda Manajemen dan bisnis.
+  - **Proposal:** Profil Tim dengan peran baru, ritme manajemen proyek, dan matriks tanggung jawab; Gantt 4.1; 2.4 ditambah alasan dua paket; OPG dihapus. `build_docx.py` kini menulis matriks setelah tabel tim. Docx dan PDF dibangun ulang menjadi 14 halaman.
+  - **Konsistensi:** README, MEMORY, aturan agent, konteks tim, peta fitur, prompt Antigravity, dan evaluasi ulang, termasuk evaluasi dua paket, baris Tim, dan risiko RH yang ditutup.
+- **File Terdampak:**
+  - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`, `06_Project_Concept_BROVER/scripts/generate_business_timeline_svgs.py`, dan aset `08b_*`
+  - `09_Proposal/*` dan `09_Proposal/sumber/*`
+  - `MEMORY.md`, `HISTORY.md`, `.agent/rules/hackathon-context.md`, dan `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `PETA_FITUR_DAN_BUKTI_BROVER.md`, `PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`, dan `tools/notes.py`
+- **Alasan / Keputusan Penting:** dua paket dipertahankan. BROVER Kandang menjadi produk inti untuk pilot, dan BROVER Saku menjadi versi masuk setelah syarat akurasi foto HP terpenuhi. Bukti terkuat adalah struktur pasar, struktur biaya, dan riset adopsi; bukti kesediaan membayar diuji lewat wawancara sekitar 10 peternak sebelum Demo Day.
+- **Verifikasi:**
+  - grep OPG dan aturan RH tropis bersih, kecuali catatan larangan dan *Future Work*;
+  - Gantt identik di concept, proposal, dan 08b;
+  - PNG 08b dan halaman Profil Tim di PDF dilihat;
+  - validator docx lolos;
+  - batas kata proposal: Bab 2 951 dan 2.4 233 kata;
+  - `check_style` 0;
+  - 50 tautan evaluasi ulang diuji dua kali dengan hasil sama; tautan ESOMAR yang tidak merespons dilepas;
+  - README 0 tautan rusak.
+
+---
+
 ## [2026-11-29 06:00 WIB] — `docs(brover): three daily rounds, 24-hour sensors, concise BMC, rubric fixes, and proposal docx`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: putaran rover 3 kali sehari, yaitu pagi, siang, dan sore, tanpa menulis jam; sensor memantau 24 jam dan putaran hanya untuk feses; posisi sensor tidak disebut karena panduan perakitan belum punya angka; BMC terlalu banyak teks; penilaian ulang tanpa *overclaim*; proposal dari template resmi.
 - **Ringkasan Perubahan:**

@@ -13,11 +13,11 @@
   > **`BROVER: Sistem Inspeksi Multisensor Berbasis AI dan Edge-Cloud untuk Skrining Gejala Penyakit serta Pemantauan Mikroklimat Kandang Ayam Broiler`**
   > Kepanjangan merek `BROVER` = *Broiler Inspection & Health Rover*, hanya ditulis di bagian filosofi. Kata kunci produk adalah **skrining**; kata *deteksi dini*, *multi-modal*, dan *prediksi* tidak dipakai.
 - **Nama Tim:** **Asprak** (`5/5` anggota: 4 mahasiswa Teknologi Informasi **ITS** + 1 dosen aktif Biologi **UNJ**; syarat minimal 1 dosen aktif UNJ **TERPENUHI**). Institusi di sampul proposal: **ITS dan UNJ**.
-  1. **M. Hikari Reiziq Rakhmadinta**, **Ketua Tim**, *Hustler* (TI ITS): strategi produk, riset harga paket, kemitraan Dinas dan peternak mitra, BMC, *pitching*.
-  2. **Ahmad Syauqi Reza**, *Hacker* (TI ITS): firmware `ESP32`, sensor 24 jam dan dok, pengingat putaran, *carrier PCB*, Wi-Fi lokal, *backend* `Golang`.
-  3. **Arya Bisma Putra Refman**, *Hacker* (TI ITS): pelatihan dan kuantisasi detektor feses Apache-2.0, data uji lokal, evaluasi akurasi per sumber foto, layanan inferensi BROVER Saku.
-  4. **Aditya Reza Daffansyah**, *Hipster* (TI ITS): UI/UX dasbor `Next.js` PWA, halaman kendali rover, alur unggah foto HP, desain casing.
-  5. **Dr. drh. Atin Supiyani, M.Si.**, Pakar Domain Veteriner (Dosen Biologi UNJ, Fisiologi & Kesehatan Hewan): label data uji lokal dan hitungan OPG, kamus gejala, aturan RH tropis dan ambang amonia, etika uji lapangan.
+  1. **M. Hikari Reiziq Rakhmadinta**, **Ketua Tim**, *Hustler* (TI ITS): perancangan produk dan konsep produk IoT, kemitraan, *pitching*, manajemen tim dan proyek, administrasi.
+  2. **Ahmad Syauqi Reza**, *Hacker* (TI ITS): arsitektur sistem, IoT dan firmware `ESP32`, website `Next.js` PWA, *backend* `Golang`.
+  3. **Arya Bisma Putra Refman**, *Hacker* (TI ITS): *deep learning* dan *computer vision* feses: data, pelatihan, kuantisasi, evaluasi per sumber foto, inferensi BROVER Saku.
+  4. **Aditya Reza Daffansyah**, *Hipster* (TI ITS): desain UI/UX dasbor dan casing, BMC, proposal.
+  5. **Dr. drh. Atin Supiyani, M.Si.**, Pakar Domain Veteriner (Dosen Biologi UNJ, Fisiologi & Kesehatan Hewan): validasi biologi: validasi label data uji lokal, kamus gejala, validasi ambang THI dan amonia, validasi klinis, etika uji lapangan. OPG dan aturan RH tropis tidak dipakai (keputusan 29 Nov 2026); RH di atas 70 persen dinilai lewat THI.
 - **Data pribadi** (NIM/NIP/NIK, nomor HP, email, isi portofolio) **tidak disimpan di repositori**; diisi langsung di berkas docx proposal.
 - **Filosofi Produk (`BROVER` = *Broiler* + *Rover*):** terinspirasi *NASA Planetary Rover*, kendaraan beroda pembawa instrumen yang masuk ke lingkungan kotor agar manusia tidak terlalu sering masuk. Sebutan utama: **`Rover Inspeksi`**.
 

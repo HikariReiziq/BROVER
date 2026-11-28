@@ -13,11 +13,11 @@
 
 | No | Nama Anggota | Peran dalam Tim | Latar Belakang & Keahlian Utama |
 | :-: | :--- | :--- | :--- |
-| 1 | **M. Hikari Reiziq Rakhmadinta** | **Ketua Tim**, **Hustler** *(Strategi, Bisnis, Mitra & Pitching)* | Mahasiswa Teknologi Informasi **ITS** — riset pengguna dan harga paket, kemitraan Dinas Pangan dan Pertanian Kota Cimahi dan peternak mitra, BMC, hilirisasi, & komunikasi produk. |
-| 2 | **Ahmad Syauqi Reza** | **Hacker** *(Embedded/IoT, Edge, & Backend)* | Mahasiswa Teknologi Informasi **ITS** — pengembangan firmware *embedded/IoT*, *edge*, *backend*, & konektivitas perangkat. |
-| 3 | **Arya Bisma Putra Refman** | **Hacker** *(Software, AI/ML, & Sistem)* | Mahasiswa Teknologi Informasi **ITS** — pelatihan dan kuantisasi detektor CV feses Apache-2.0, data uji lokal bersama dokter hewan, evaluasi akurasi per sumber foto, layanan inferensi BROVER Saku, & integrasi sistem. |
-| 4 | **Aditya Reza Daffansyah** | **Hipster** *(UI/UX, Dashboard, & Visual Produk)* | Mahasiswa Teknologi Informasi **ITS** — desain antarmuka *dashboard* web/PWA, alur interaksi peternak/Dokter Hewan, & desain produk. |
-| 5 | **Dr. drh. Atin Supiyani, M.Si.** | **Anggota Tim — Pakar Domain Veteriner** | **Dosen Aktif Biologi UNJ (Dokter Hewan)** — bidang **Fisiologi & Kesehatan Hewan**. Memenuhi syarat wajib legal-administratif `[Pedoman, Hal. 3]` sekaligus menjadi validator ilmiah gejala klinis penyakit unggas, *Disease Triage Dictionary*, & protokol kesehatan kandang. |
+| 1 | **M. Hikari Reiziq Rakhmadinta** | **Ketua Tim**, **Hustler** *(Produk, Kemitraan, Pitching & Manajemen)* | Mahasiswa Teknologi Informasi **ITS** — perancangan produk dan konsep produk IoT, kemitraan Dinas Pangan dan Pertanian Kota Cimahi, peternak mitra, PT Zara, dan PT Edura, *pitching*, manajemen tim dan proyek, & administrasi. |
+| 2 | **Ahmad Syauqi Reza** | **Hacker** *(Arsitektur, IoT, Website, & Backend)* | Mahasiswa Teknologi Informasi **ITS** — arsitektur sistem, IoT dan firmware `ESP32`, website `Next.js` PWA, & *backend* `Golang`. |
+| 3 | **Arya Bisma Putra Refman** | **Hacker** *(Deep Learning & Computer Vision)* | Mahasiswa Teknologi Informasi **ITS** — *deep learning* dan *computer vision* feses: data, pelatihan, kuantisasi INT8, evaluasi per sumber foto, & inferensi BROVER Saku. |
+| 4 | **Aditya Reza Daffansyah** | **Hipster** *(Desain, BMC, & Proposal)* | Mahasiswa Teknologi Informasi **ITS** — desain UI/UX dasbor dan casing, *Business Model Canvas*, & penyusunan proposal. |
+| 5 | **Dr. drh. Atin Supiyani, M.Si.** | **Anggota Tim — Pakar Domain Veteriner** | **Dosen Aktif Biologi UNJ (Dokter Hewan)** — bidang **Fisiologi & Kesehatan Hewan**. Memenuhi syarat wajib legal-administratif `[Pedoman, Hal. 3]` sekaligus menjadi validator biologi: validasi label data uji lokal, kamus gejala, ambang THI dan amonia, validasi klinis, & pengawalan etika uji lapangan. |
 
 ---
 

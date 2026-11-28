@@ -15,11 +15,11 @@
 
 | No | Nama Anggota | Program Studi / Keahlian | Peran dalam Tim |
 | :-: | :--- | :--- | :--- |
-| 1 | **M. Hikari Reiziq Rakhmadinta** *(Ketua Tim)* | Teknologi Informasi ITS; strategi produk, riset pengguna, model bisnis | **Hustler**: validasi mitra dan Dinas, BMC, harga paket, *pitching* |
-| 2 | **Ahmad Syauqi Reza** | Teknologi Informasi ITS; *embedded system*, IoT, *edge*, *backend* | **Hacker**: firmware `ESP32`, sensor 24 jam, dok, pengingat putaran, Wi-Fi lokal, *backend* `Golang` |
-| 3 | **Arya Bisma Putra Refman** | Teknologi Informasi ITS; rekayasa perangkat lunak, AI/ML | **Hacker**: CV feses dengan detektor Apache-2.0, kuantisasi INT8, layanan inferensi BROVER Saku |
-| 4 | **Aditya Reza Daffansyah** | Teknologi Informasi ITS; UI/UX dan desain produk | **Hipster**: dasbor `Next.js` PWA, alur pengguna BROVER Saku dan BROVER Kandang, desain casing |
-| 5 | **Dr. drh. Atin Supiyani, M.Si.** | Biologi UNJ; fisiologi dan kesehatan hewan (dokter hewan) | **Pakar Domain Veteriner**: label data uji lokal, kamus gejala, aturan RH tropis, validasi klinis |
+| 1 | **M. Hikari Reiziq Rakhmadinta** *(Ketua Tim)* | Teknologi Informasi ITS; perancangan produk, konsep produk IoT, manajemen proyek | **Hustler**: perancangan produk dan konsep produk IoT, kemitraan, *pitching*, manajemen tim, administrasi |
+| 2 | **Ahmad Syauqi Reza** | Teknologi Informasi ITS; arsitektur sistem, IoT, website, *backend* | **Hacker**: arsitektur sistem, IoT dan firmware `ESP32`, website, *backend* `Golang` |
+| 3 | **Arya Bisma Putra Refman** | Teknologi Informasi ITS; *deep learning*, *computer vision* | **Hacker**: CV feses dengan detektor Apache-2.0: data, pelatihan, kuantisasi INT8, evaluasi, inferensi |
+| 4 | **Aditya Reza Daffansyah** | Teknologi Informasi ITS; desain produk, UI/UX | **Hipster**: desain UI/UX dasbor dan casing, BMC, proposal |
+| 5 | **Dr. drh. Atin Supiyani, M.Si.** | Biologi UNJ; fisiologi dan kesehatan hewan (dokter hewan) | **Pakar Domain Veteriner**: validasi biologi, yaitu validasi label data uji lokal, kamus gejala, ambang THI dan amonia, validasi klinis, dan etika uji lapangan |
 
 - *Catatan Data Pribadi:* NIM/NIP/NIK, nomor HP, email, dan portofolio anggota tidak dicantumkan di dokumen ini karena `README.md` bersifat publik. Data tersebut diisi langsung di berkas proposal (lihat Bab 13).
 - **Ruang Lingkup Proyek (*Hard Constraints*):**
@@ -78,7 +78,7 @@ Berdasarkan riset sistematis dan triangulasi 35 artikel jurnal *peer-reviewed* I
 *Sumber: PT Medion, gambar asli. Grafik 1: Ranking Penyakit Ayam Pedaging (Broiler) 2023–Nov 2025, disalin utuh dari [PT Medion TEC (Januari 2026)](https://www.medion.co.id/en/info-medion/overview-of-poultry-disease-analysis-2025-disease-projection-2026/), dengan CRD (>31%), Colibacillosis (~17%), dan Coccidiosis (~12%) di tiga teratas.*
 
 3. **Lemahnya Biosekuriti & Literasi Pekerja Kandang:** Studi longitudinal 19 farm broiler kecil–menengah (153 siklus, 2019–2023) di Jawa Barat mencatat skor rata-rata **biosekuriti eksternal hanya `0,28`** (rentang 0–0,67), **pergerakan & pembelian `0,48`**, serta **karyawan & peralatan `0,50`** pada skala 0–1. Empat farm dengan skor rendah di semua kategori termasuk farm yang keluar dari studi karena **berhenti beternak atau berganti manajemen** (Anwar Sani *et al.*, *Poultry Science* Q1, 2025). Survei 200 pekerja kandang unggas Indonesia juga menunjukkan **`58%`** pekerja berada pada tingkat pengetahuan *Avian Influenza* kategori *Low–Moderate* (Rehman *et al.*, *PeerJ* Q1, 2023).
-4. **Koinfeksi & Keputusan Pengobatan Tanpa Dokter Hewan:** Penyakit di kandang Indonesia kerap muncul sebagai koinfeksi multifaktorial. Studi kasus 11.000 broiler di Majalengka mencatat **koinfeksi AI H5 + AI H9 + IB + *M. gallisepticum* + koksidiosis (4.400 OPG)** di bawah tekanan amonia **20 ppm**, yang hanya dapat dipilah lewat HI, ELISA, PCR, dan flotasi feses (Hartady *et al.*, *Vet. Sci.* Q1, 2026). Di 19 peternakan broiler mandiri di Kabupaten Bogor, keputusan memberi antibiotik datang dari PPL (**47,4%**), *technical service* (**36,8%**), dan pemilik (**15,8%**); hanya satu orang pengambil keputusan yang berlatar dokter hewan (Sunandar *et al.*, *Acta Vet. Indones.*, 2024). Pola pemakaian antibiotik untuk *flushing* juga tinggi (**`75,0%`**, hanya `8,3%` terapi terarah; Efendi *et al.*, *Vet. World* Q1, 2022). Artinya, bukti klinis yang rapi perlu sampai ke dokter hewan sebelum keputusan pengobatan diambil.
+4. **Koinfeksi & Keputusan Pengobatan Tanpa Dokter Hewan:** Penyakit di kandang Indonesia kerap muncul sebagai koinfeksi multifaktorial. Studi kasus 11.000 broiler di Majalengka mencatat **koinfeksi AI H5 + AI H9 + IB + *M. gallisepticum* + koksidiosis (4.400 ookista per gram feses)** di bawah tekanan amonia **20 ppm**, yang hanya dapat dipilah lewat HI, ELISA, PCR, dan flotasi feses (Hartady *et al.*, *Vet. Sci.* Q1, 2026). Di 19 peternakan broiler mandiri di Kabupaten Bogor, keputusan memberi antibiotik datang dari PPL (**47,4%**), *technical service* (**36,8%**), dan pemilik (**15,8%**); hanya satu orang pengambil keputusan yang berlatar dokter hewan (Sunandar *et al.*, *Acta Vet. Indones.*, 2024). Pola pemakaian antibiotik untuk *flushing* juga tinggi (**`75,0%`**, hanya `8,3%` terapi terarah; Efendi *et al.*, *Vet. World* Q1, 2022). Artinya, bukti klinis yang rapi perlu sampai ke dokter hewan sebelum keputusan pengobatan diambil.
 
 ### 3.2. Masalah Pendukung (#2): Cekaman Panas (*Heat Stress*), Gas Amonia, & Ketimpangan Mikroklimat per Umur
 
@@ -94,7 +94,7 @@ Berdasarkan riset sistematis dan triangulasi 35 artikel jurnal *peer-reviewed* I
 *Sumber: rancangan Tim Asprak.*
 
 1. Bagaimana membantu ABK broiler di kandang terbuka maupun tertutup memeriksa feses dan kondisi udara setiap hari secara tercatat, sehingga feses yang tampak abnormal dan udara di luar standar umur dapat diteruskan ke dokter hewan tanpa mengklaim diagnosis?
-2. Seberapa akurat skrining feses broiler di atas sekam bila dinilai terhadap label dokter hewan dan hitungan OPG koksidiosis, dan apakah akurasinya berbeda antara foto rover dan foto HP?
+2. Seberapa akurat skrining feses broiler di atas sekam bila dinilai terhadap label yang divalidasi dokter hewan, dan apakah akurasinya berbeda antara foto rover dan foto HP?
 3. Apakah pencatatan suhu, kelembapan, dan tren amonia selama 24 jam di dok dan per zona dapat berjalan tanpa internet dengan biaya yang tertutup oleh penyelamatan beberapa puluh ekor ayam per siklus?
 
 ### 3.4. Calon Pengguna (*End-User*)
@@ -137,7 +137,7 @@ Berdasarkan riset sistematis dan triangulasi 35 artikel jurnal *peer-reviewed* I
 #### Fitur 2: Sensor Mikroklimat di Rover (Suhu, Kelembapan, & Tren Amonia) yang Mencatat 24 Jam
 - **Sensor:** **`SHT31`** (probe tahan air `FS304-SHT31` pada versi final) dan **`DFRobot SEN0567`** dipasang di rover.
 - **Pencatatan 24 Jam:** sensor mencatat suhu, RH, dan amonia **setiap menit tanpa henti**, sejak hari ke-0 sampai panen. Saat rover parkir di **dok di dalam kandang**, yaitu malam hari, saat diisi daya, di antara putaran, dan pada **hari ke-0 sampai 6**, data menjadi garis dasar dok (**mode stasiun**). Saat rover berkeliling, sensor tetap mencatat dan bacaannya ditandai per zona. Putaran hanya diperlukan untuk foto feses. Dok ditempatkan di area *brooding* atau tengah kandang dan **membutuhkan stopkontak** di dalam kandang.
-- **Evaluasi Standar Umur:** bacaan dibandingkan dengan tabel suhu–RH **`Cobb 500`** atau **`Ross 308`** sesuai umur (Bab 4.2), lalu **THI** dihitung. Peringatan cekaman panas memakai ambang suhu `>32,8°C` atau `THI >79` yang diukur pada sore hari (Mohammadi *et al.*, 2026), dan dikirim kapan saja selama 24 jam. Tabel RH Cobb berhenti di 70%, sehingga aturan untuk RH tropis yang lebih tinggi disusun bersama **Dr. drh. Atin Supiyani, M.Si.**
+- **Evaluasi Standar Umur:** bacaan dibandingkan dengan tabel suhu–RH **`Cobb 500`** atau **`Ross 308`** sesuai umur (Bab 4.2), lalu **THI** dihitung. Peringatan cekaman panas memakai ambang suhu `>32,8°C` atau `THI >79` yang diukur pada sore hari (Mohammadi *et al.*, 2026), dan dikirim kapan saja selama 24 jam. Tabel suhu–RH Cobb hanya sampai RH 70%, sehingga kelembapan di atas 70% dinilai lewat THI; ambang THI dan amonia divalidasi secara biologis oleh **Dr. drh. Atin Supiyani, M.Si.**
 - **Tren Amonia, Bukan ppm Lab:** `SEN0567` menurut [wiki resminya](https://wiki.dfrobot.com/sen0567/) bersifat **kualitatif** dan bekerja pada RH 15–90% tanpa embun, padahal RH kandang Jawa Barat bisa mencapai 96% (Wilcox *et al.*, 2025). Karena itu amonia ditampilkan sebagai **tren per zona pada putaran yang sama** dibanding hari-hari sebelumnya, ditambah **tren 24 jam di dok** terhadap garis dasarnya. Saat pilot, `SEN0567` **dikalibrasi terhadap alat acuan** pinjaman. Ambang **target `<10 ppm`**, **waspada `~10–15 ppm`**, dan **bahaya `≥25 ppm`** baru dipakai setelah kalibrasi lolos. Sensor gas murah memang perlu dikalibrasi terhadap instrumen acuan sebelum angkanya dipakai (da Rocha Balthazar *et al.*, 2025; von Jasmund *et al.*, 2022).
 - **Cuaca Luar Kandang:** server menggabungkan **API BMKG tingkat desa/kelurahan (`adm4`)** dengan **Open-Meteo** sebagai cadangan otomatis, di-*cache* tiap 3–6 jam. Pemetaan zona di dalam kandang **100% dari sensor fisik rover**, bukan dari API cuaca.
 - **Tidak Mengukur CO₂ di MVP:** CO₂ 3.000–6.000 ppm tidak menurunkan bobot (Reece & Lott, 1980), dan saat ventilasi ditahan rendah yang naik justru amonia, debu, dan kelembapan. CO₂ dijadikan modul opsional untuk kandang berpemanas gas (riset lanjutan).
@@ -147,7 +147,7 @@ Berdasarkan riset sistematis dan triangulasi 35 artikel jurnal *peer-reviewed* I
 - **Model:** detektor berlisensi **Apache-2.0**, yaitu **`YOLOX`** atau **`RT-DETR`**, sejalan dengan Tugas Akhir (TA) Ketua Tim tentang deteksi objek feses ayam di perangkat *edge*. Hasil TA belum tersedia, sehingga angka akurasi belum boleh diklaim.
 - **Model yang Sama untuk Rover dan HP, Rover Dulu:** arsitektur dan *pipeline* yang sama dilatih dari data publik ditambah foto rover lokal, lalu diekspor ke dua format: **RKNN INT8** untuk NPU `Orange Pi 3B` (BROVER Kandang) dan **ONNX FP32** untuk server (BROVER Saku). Pada PoC, model berjalan di `Raspberry Pi 4` lewat **NCNN atau ONNX Runtime**, dan kecepatannya diukur sendiri oleh tim.
 - **Syarat Sebelum BROVER Saku Dirilis:** kamera rover dipasang tetap pada sudut dan cahaya yang sama, sedangkan foto HP beragam sudut, jarak, warna, dan cahaya. Model yang dilatih untuk rover bisa turun akurasinya pada foto HP, seperti penurunan lintas domain pada Henomaly (98,5–99,6% menjadi 74,6–78,2%) dan Chidziwisano *et al.* (2025, 0,91 menjadi 0,69). Karena itu data uji lokal memuat **foto rover dan foto HP berpasangan** dari titik feses yang sama. BROVER Saku baru dijual setelah akurasi pada foto HP diukur, aplikasi diberi panduan foto, dan model di-*fine-tune* dengan foto HP. Varian bobot khusus HP dibuat hanya bila selisihnya tetap besar.
-- **Data:** `Zenodo 4628934` (label YOLO, dibersihkan sesuai audit TA) untuk latih; `Zenodo 5801834` (label PCR, klasifikasi saja, tanpa label YOLO) untuk uji tingkat citra; `Mendeley 8pnbzpt2k9` (broiler dan petelur, Nigeria) sebagai tambahan; dan **data uji lokal BROVER** (feses broiler di atas sekam, berlabel dokter hewan dan hitungan OPG untuk koksidiosis) yang **wajib** untuk klaim akurasi. Rincian di Bab 11.
+- **Data:** `Zenodo 4628934` (label YOLO, dibersihkan sesuai audit TA) untuk latih; `Zenodo 5801834` (label PCR, klasifikasi saja, tanpa label YOLO) untuk uji tingkat citra; `Mendeley 8pnbzpt2k9` (broiler dan petelur, Nigeria) sebagai tambahan; dan **data uji lokal BROVER** (feses broiler di atas sekam, dengan label yang divalidasi dokter hewan) yang **wajib** untuk klaim akurasi. Rincian di Bab 11.
 - **Batasan:** feses tidak menunjukkan penyakit pernapasan; satu tampilan feses bisa berasal dari sebab berbeda; feses salmonela dan sehat mudah tertukar karena sama-sama putih (Machuve *et al.*, 2022); dan koinfeksi hanya bisa dipilah lewat laboratorium.
 
 #### Fitur 4: Dashboard Website Berbasis Standar Umur Resmi (`Cobb 500` & `Ross 308`), Tren Harian, Triase, & Laporan Dokter Hewan
@@ -193,9 +193,9 @@ Dashboard **`BROVER`** (`Next.js` PWA) **tidak memakai skor kesehatan 0–100**.
 | **Umur 0 hari (DOC / *Brooding*)** | `34°C` | `33°C` | `32°C` | `31°C` | `30°C` | Rentang ideal *brooding* DOC: `30–34°C` (sistem termoregulasi DOC belum matang). |
 | **Umur 7 hari** | `32°C` | `31°C` | `30°C` | `29°C` | `28°C` | Penurunan bertahap `2–3°C` per minggu sesuai pertumbuhan bulu. |
 | **Umur 14 hari** | `29°C` | `28°C` | `27°C` | `26°C` | `25°C` | Transisi dari *brooding* menuju fase *grower*. |
-| **Fase Besar (`28 kg/m²` / *Finisher*)** | `25°C` | `24°C` | `23°C` | `22°C` | `21°C` | Aktifkan peringatan cekaman panas sore (`>32,8°C` / `THI >79`, Mohammadi *et al.*, 2026) & pantau RH tropis tinggi (Wilcox *et al.*, 2025). |
+| **Fase Besar (`28 kg/m²` / *Finisher*)** | `25°C` | `24°C` | `23°C` | `22°C` | `21°C` | Aktifkan peringatan cekaman panas sore (`>32,8°C` / `THI >79`, Mohammadi *et al.*, 2026) & pantau THI saat RH tinggi (Wilcox *et al.*, 2025). |
 
-*Catatan: tabel Cobb berhenti di RH 70%, sedangkan RH kandang Jawa Barat rata-rata 81,9%. Aturan untuk RH di atas 70% disusun bersama Dr. drh. Atin Supiyani, M.Si. dengan mempertimbangkan THI.*
+*Catatan: tabel Cobb berhenti di RH 70%, sedangkan RH kandang Jawa Barat rata-rata 81,9%. Untuk RH di atas 70%, status dinilai lewat THI dengan ambang Mohammadi et al. (2026).*
 
 #### B. Acuan Suhu & Target Bobot Resmi: `Ross 308` ([*Ross Broiler Management Handbook* 2025](https://aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-Handbook-EN.pdf), Tabel 2.4; [*Ross 308 Broiler Performance Objectives* 2022](https://aviagen.com/assets/Tech_Center/Ross_Broiler/RossxRoss308-BroilerPerformanceObjectives2022-EN.pdf), kolom *as-hatched*)
 
@@ -209,7 +209,7 @@ Dashboard **`BROVER`** (`Next.js` PWA) **tidak memakai skor kesehatan 0–100**.
 | **Hari 28** | `1.616 g` | `20°C` (bobot >1.530 g) | `20°C` | Setelah umur 27 hari, suhu tetap 20°C atau disesuaikan perilaku ayam. |
 | **Hari 35** | `2.296 g` | `20°C` | `20°C` | Pantau ambang mortalitas sore `>32,8°C` / `THI >79` (Mohammadi *et al.*, 2026) & RH tinggi (Wilcox *et al.*, 2025). |
 
-*Catatan: Handbook 2025 menyusun suhu menurut bobot badan, bukan umur; kolom umur di atas dipetakan dari target bobot PO 2022. Target RH 50–60% setelah hari ke-3 yang tertulis di versi lama dokumen ini tidak dikutip langsung dari Aviagen, sehingga aturan RH tropis disusun bersama dokter hewan. Rujukan iklim tropis pendukung: Quintana-Ospina et al. (2023).*
+*Catatan: Handbook 2025 menyusun suhu menurut bobot badan, bukan umur; kolom umur di atas dipetakan dari target bobot PO 2022. Target RH 50–60% setelah hari ke-3 yang tertulis di versi lama dokumen ini tidak dikutip langsung dari Aviagen, sehingga dihapus; RH tinggi dinilai lewat THI. Rujukan iklim tropis pendukung: Quintana-Ospina et al. (2023).*
 
 #### C. Acuan Fase Pakan & Target Pertumbuhan Bobot `Cobb 500` (*Cobb500 Male Performance & Nutrition Supplement*, 2017 & 2020; wawancara *online* [Edufarmers × PecahTelur](https://www.youtube.com/watch?v=FKCNKnTRif0))
 
@@ -263,9 +263,9 @@ Menjawab peringatan **Anti-*Fake Innovation*** dari mitra PT Zara Propertifarm I
 **Pernyataan Kebaruan:** Kebaruan `BROVER` adalah **integrasi dan konteks**, bukan satu algoritma baru:
 1. Foto feses dengan sudut, jarak, dan cahaya seragam di titik zona yang sama setiap hari, sehingga tren feses per zona bisa dibandingkan antarhari.
 2. Udara kandang dicatat 24 jam di dok dan per zona saat rover berkeliling, dan amonia ditampilkan sebagai tren pada putaran yang sama.
-3. Evaluasi otomatis terhadap standar umur `Cobb 500`/`Ross 308` untuk kondisi tropis Indonesia, dengan aturan RH tinggi disusun bersama dokter hewan.
+3. Evaluasi otomatis terhadap standar umur `Cobb 500`/`Ross 308` untuk kondisi tropis Indonesia; kelembapan di atas 70% dinilai lewat THI.
 4. Alur verifikasi manusia dan laporan dokter hewan, sejalan dengan fakta bahwa keputusan antibiotik di peternakan mandiri jarang diambil dokter hewan.
-5. Data uji lokal feses broiler di atas sekam berlabel dokter hewan dan OPG. Data feses publik yang ada berasal dari ayam petelur, persilangan, dan ayam lokal (Machuve *et al.*, 2022), sehingga data broiler di atas sekam belum tersedia.
+5. Data uji lokal feses broiler di atas sekam dengan label yang divalidasi dokter hewan. Data feses publik yang ada berasal dari ayam petelur, persilangan, dan ayam lokal (Machuve *et al.*, 2022), sehingga data broiler di atas sekam belum tersedia.
 
 #### B. Indikator Keberhasilan Terukur (*Key Performance Indicators* / KPI, Rubrik Kelayakan Teknis 20%)
 
@@ -698,6 +698,28 @@ Proyeksi ini tidak memakai tebakan persentase pasar. Angka tahun 2027 dan 2028 b
 - **BROVER Saku:** biaya server Rp224.000 per siklus sudah tertutup oleh 3 pengguna. Pendapatan Saku tidak dimasukkan ke tabel karena jumlah peternak binaan Dinas belum ada datanya.
 - **Modal:** tahun 2028 membutuhkan 6–9 unit baru, atau Rp49,1–73,6 juta pada HPP eceran, bila mitra memilih langganan. Bila mitra memilih Pembelian Unit, kebutuhan modal itu berubah menjadi pendapatan di muka.
 
+#### I. Evaluasi Strategi Dua Paket
+
+Bagian ini menilai apakah dua paket, BROVER Saku dan BROVER Kandang, layak dipertahankan.
+
+| Alasan | Bukti | Sumber |
+| :--- | :--- | :--- |
+| Segmen nyata berbeda | Sekitar 40% pasokan berasal dari lebih dari 1 juta peternak kecil–menengah yang umumnya memakai kandang terbuka; sisanya industri kandang tertutup. Kemampuan modal dan kebutuhan datanya berbeda. | Sumiati *et al.* (2025) |
+| Satu inti, dua versi | Model CV dan dasbor sama; versi dibedakan oleh kelengkapan data, yaitu foto rover dan sensor 24 jam. Strategi *versioning* menjual inti informasi yang sama dalam beberapa versi untuk segmen dengan nilai berbeda. | Shapiro & Varian (1998) |
+| Biaya tambahan Saku kecil | Server Rp224.000 per siklus sudah tertutup oleh 3 pengguna Saku. | Bab 9.2 H |
+| Jalur coba menurunkan hambatan adopsi | Survei 100 peternak broiler di Malang Raya: pengetahuan tentang IoT paling berpengaruh pada kesiapan adopsi (koefisien 0,400; p = 0,036), sedangkan kendala ekonomi tidak signifikan. *Trialability* dan *observability* mempercepat adopsi. Saku menjadi cara mencoba tanpa perangkat yang sekaligus membangun pengetahuan. | Sutanto *et al.* (2025); Rogers (2003) |
+| Titik impas rendah | Saku setara 0,9–2,5% kematian normal; Kandang 4,2–13,7%. | Bab 9.2 D |
+
+**Kelemahan yang ditulis apa adanya:**
+1. **Kesediaan membayar belum diuji.** Harga Rp75 ribu dan Rp750 ribu berasal dari hitungan biaya dan titik impas, bukan survei.
+2. **Saku bergantung pada akurasi foto HP.** Saku baru dirilis setelah akurasi foto HP terukur (Bab 4.1 Fitur 3).
+3. **Dua paket menambah beban tim.** Jalur server Saku dibangun setelah inferensi rover berjalan dan bukan syarat wajib M3.
+4. **Keputusan pembelian di pola kemitraan.** Pada pola inti–plasma, keputusan sarana produksi bisa berada di perusahaan inti, sehingga kanal penjualan juga lewat inti dan TSO. Angka nasional porsi peternak plasma tidak ditemukan, sehingga tidak ditulis.
+
+**Rencana pembuktian:** wawancara sekitar 10 peternak lewat Dinas dan peternakan mitra pada Desember 2026 – Januari 2027 (Gantt Bab 9.7 baris 17), memakai empat pertanyaan *Price Sensitivity Meter* (Van Westendorp, 1976), yaitu harga yang terlalu murah sampai diragukan, harga yang murah, harga yang mulai mahal, dan harga yang terlalu mahal, ditambah pilihan paket. **Aturan keputusan:** bila rentang harga yang dapat diterima mencakup Rp75 ribu dan Rp750 ribu, harga dipertahankan; bila tidak, harga atau isi paket disesuaikan sebelum Demo Day.
+
+**Putusan:** dua paket dipertahankan. **BROVER Kandang** menjadi produk inti untuk pilot, dan **BROVER Saku** menjadi versi masuk setelah syarat akurasi foto HP terpenuhi. Bukti terkuat saat ini adalah struktur pasar, struktur biaya, dan riset adopsi; yang masih kurang adalah bukti kesediaan membayar.
+
 ### 9.3. Tata Kelola AI, Privasi Data, Keamanan Sistem, & Etika Veteriner
 
 *Sumber: rancangan tata kelola Tim Asprak berdasarkan Pedoman dan rujukan yang dikutip.*
@@ -776,14 +798,32 @@ Definisi tingkat mengikuti materi pengukuran TKT Kemenristekdikti ([LPPM Undip](
    - **Kamera termal** untuk *heatmap* suhu permukaan kelompok ayam, bukan suhu tubuh per ekor.
    - **Riset mikrofon tetap per kandang**, dengan peluang kolaborasi data bersama penulis UGM (Rosyida *et al.*, 2026) dan pembelajaran dari SmartEars (Qiao *et al.*, 2026).
    - **Aplikasi mobile native** (`Flutter` / `React Native`) dan modul rel gantung untuk kandang yang lantainya terlalu padat di akhir siklus.
+   - **Konfirmasi laboratorium** untuk sebagian sampel feses, misalnya hitungan ookista koksidia, bila ada laboratorium mitra.
 2. **Pembagian Peran Tim `Asprak` (5/5 Lengkap):**
-   - **M. Hikari Reiziq Rakhmadinta (Ketua Tim, `Hustler`, TI ITS):** strategi produk, riset harga paket, kemitraan Dinas Pangan dan Pertanian Kota Cimahi dan peternak mitra, BMC, *pitching*, dan sinergi dengan TA.
-   - **Ahmad Syauqi Reza (`Hacker`, TI ITS):** firmware `ESP32` (rem 500 ms, perlambatan sensor jarak, pencatatan sensor 24 jam), pengingat jadwal putaran, sensor dan dok, *carrier PCB*, Wi-Fi lokal, dan *backend* `Golang`.
-   - **Arya Bisma Putra Refman (`Hacker`, TI ITS):** pelatihan dan kuantisasi detektor feses Apache-2.0, data uji lokal bersama dokter hewan, evaluasi akurasi per sumber foto, dan layanan inferensi BROVER Saku.
-   - **Aditya Reza Daffansyah (`Hipster`, TI ITS):** UI/UX dasbor `Next.js` PWA (panel standar umur, tren harian, triase, laporan 1-klik), halaman kendali rover, alur unggah foto HP, dan desain casing.
-   - **Dr. drh. Atin Supiyani, M.Si. (Pakar Domain Veteriner, Biologi UNJ):** label data uji lokal dan hitungan OPG, kamus gejala berbasis Manual Kementan RI, aturan RH tropis dan ambang amonia, validasi tabel standar umur, dan pengawalan etika uji lapangan.
+   - **M. Hikari Reiziq Rakhmadinta (Ketua Tim, `Hustler`, TI ITS):** perancangan produk dan konsep produk IoT (kebutuhan pengguna, spesifikasi, dan paket), kemitraan dengan Dinas Pangan dan Pertanian Kota Cimahi, peternak mitra, PT Zara, dan PT Edura, *pitching*, manajemen tim dan proyek, administrasi lomba, serta sinergi dengan TA.
+   - **Ahmad Syauqi Reza (`Hacker`, TI ITS):** arsitektur sistem *edge-cloud*, IoT dan firmware `ESP32` (rem 500 ms, perlambatan sensor jarak, pencatatan sensor 24 jam), dok, *carrier PCB*, Wi-Fi lokal, website `Next.js` PWA, *backend* `Golang`, dan notifikasi jadwal putaran.
+   - **Arya Bisma Putra Refman (`Hacker`, TI ITS):** *deep learning* dan *computer vision* feses: penyiapan data, pelatihan dan kuantisasi detektor Apache-2.0, evaluasi akurasi per sumber foto, migrasi RKNN di `Orange Pi 3B`, dan layanan inferensi BROVER Saku.
+   - **Aditya Reza Daffansyah (`Hipster`, TI ITS):** desain UI/UX dasbor dan halaman kendali rover, desain casing dan materi visual, BMC, serta penyusunan proposal.
+   - **Dr. drh. Atin Supiyani, M.Si. (Pakar Domain Veteriner, Biologi UNJ):** validasi biologi, yaitu validasi label data uji lokal, kamus gejala berbasis Manual Kementan RI, validasi ambang THI dan amonia serta tabel standar umur, dan pengawalan etika uji lapangan.
 3. **Rekam Jejak Anggota:** diisi setelah data prestasi, publikasi, dan proyek setiap anggota dikumpulkan.
 4. **Komitmen Tim:** kehadiran *bootcamp* dan mentoring minimal 80% (`[Pedoman, Hal. 6]`), rapat sinkronisasi ITS–UNJ setiap minggu, dan pembagian kerja lewat GitHub.
+
+#### E. Manajemen Proyek & Matriks Tanggung Jawab
+
+- **Manajer proyek:** Ketua Tim, M. Hikari Reiziq Rakhmadinta.
+- **Ritme kerja:** rapat sinkronisasi ITS–UNJ setiap minggu secara daring dan demo internal setiap akhir bulan sesuai target akhir bulan di Bab 9.7.
+- **Alat:** tugas dicatat di GitHub *issues* dan *project board*; perubahan dokumen dicatat di `HISTORY.md`; koordinasi harian lewat grup WhatsApp.
+- **Pengendalian risiko:** *risk register* Bab 9.4 ditinjau setiap minggu.
+
+| Alur Kerja | Penanggung Jawab Utama | Pendukung |
+| :--- | :--- | :--- |
+| Produk & konsep produk IoT | Hikari | Ahmad |
+| Arsitektur sistem, IoT, & firmware | Ahmad | Hikari |
+| Website & *backend* | Ahmad | Aditya (desain UI) |
+| *Computer vision* feses | Arya | Dr. drh. Atin (validasi label) |
+| Validasi biologi & etika uji lapangan | Dr. drh. Atin | Hikari |
+| Kemitraan, *pitching*, & administrasi | Hikari | Aditya |
+| Desain, BMC, & proposal | Aditya | Hikari |
 
 ### 9.6. Rencana Pengujian Lapangan (Pilot) & Hilirisasi
 
@@ -809,7 +849,7 @@ Langkahnya: Desember 2026 mengirim ringkasan proyek dan draf surat; Januari 2027
 | Tahap | Waktu | Kegiatan | Lingkungan |
 | :--- | :--- | :--- | :--- |
 | Uji meja & bak sekam | Des 2026 – Jan 2027 | Uji gerak, rem, sensor, dan model; uji traksi di bak sekam lembap | Laboratorium & simulasi |
-| Data uji lokal | Jan – Feb 2027 | Foto feses broiler di atas sekam dengan rover dan HP berpasangan, label dokter hewan, hitungan OPG | Kandang mitra |
+| Data uji lokal | Jan – Feb 2027 | Foto feses broiler di atas sekam dengan rover dan HP berpasangan, label yang divalidasi dokter hewan | Kandang mitra |
 | Sesi pendek rover | Akhir Feb 2027 | Putaran pendek mulai hari ke-7 dengan kriteria berhenti; kalibrasi `SEN0567` terhadap alat acuan | Lingkungan relevan |
 | Pilot siklus penuh | Mei – Agu 2027 | Sensor 24 jam sejak hari 0; putaran foto feses pagi, siang, dan sore mulai hari ke-7 sampai panen, selama 1–2 siklus | Kandang mitra (lingkungan sebenarnya) |
 
@@ -822,7 +862,7 @@ Langkahnya: Desember 2026 mengirim ringkasan proyek dan draf surat; Januari 2027
 - **Keterbatasan:** 1–2 siklus belum cukup untuk klaim sebab-akibat karena musim, mutu DOC, dan wabah ikut memengaruhi. Hasil pilot disajikan deskriptif dan menjadi dasar uji beberapa siklus.
 
 **Metrik Pilot:**
-- akurasi CV feses per sumber foto terhadap label dokter hewan dan OPG;
+- akurasi CV feses per sumber foto terhadap label yang divalidasi dokter hewan;
 - korelasi dan galat `SEN0567` terhadap alat acuan;
 - waktu putaran, waktu operator, jumlah sentuhan ayam, dan kejadian kriteria berhenti;
 - kelengkapan data sensor 24 jam;
@@ -843,23 +883,25 @@ Masa *bootcamp* dan *prototyping* berlangsung tepat 3 bulan. Jadwal berikut meri
 | No | Kegiatan | Penanggung Jawab | Des Mg1 | Mg2 | Mg3 | Mg4 | Jan Mg5 | Mg6 | Mg7 | Mg8 | Feb Mg9 | Mg10 | Mg11 | Mg12 |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | 1 | Pendampingan: 4 modul *bootcamp* & mentoring 3 pilar | Seluruh tim | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ |
-| 2 | Rover Tahap 2: `Raspberry Pi 4`, kamera pada servo dua posisi, LED, dudukan sensor | Ahmad | ■ | ■ | ■ | | | | | | | | | |
+| 2 | Rover Tahap 2: `Raspberry Pi 4`, kamera pada servo dua posisi, LED, dudukan sensor | Ahmad, Hikari | ■ | ■ | ■ | | | | | | | | | |
 | 3 | Firmware: perlambatan sensor jarak, pencatatan sensor 24 jam, pengingat putaran | Ahmad | | ■ | ■ | ■ | ■ | ■ | | | | | | |
 | 4 | CV feses: pembersihan data, latih detektor Apache-2.0, ekspor ONNX, uji di `Raspberry Pi 4` | Arya | ■ | ■ | ■ | ■ | ■ | ■ | | | | | | |
-| 5 | Dasbor: standar umur, catatan ABK, ceklis, vaksin, triase, laporan 1-klik | Aditya | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
-| 6 | Mekanik Tahap 3: pengadaan & rakit motor, driver, baterai, ban, casing, *carrier PCB* | Ahmad | | | ■ | ■ | ■ | ■ | ■ | ■ | | | | |
-| 7 | Data uji lokal: foto rover & HP berpasangan, label dokter hewan, OPG | Dr. drh. Atin, Arya | | | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
+| 5 | Dasbor: standar umur, catatan ABK, ceklis, vaksin, triase, laporan 1-klik | Ahmad, Aditya | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
+| 6 | Mekanik Tahap 3: pengadaan & rakit motor, driver, baterai, ban, casing, *carrier PCB* | Ahmad, Hikari | | | ■ | ■ | ■ | ■ | ■ | ■ | | | | |
+| 7 | Data uji lokal: foto rover & HP berpasangan, validasi label dokter hewan | Arya, Dr. drh. Atin | | | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
 | 8 | Migrasi `Orange Pi 3B` & RKNN INT8 | Arya | | | | | | | ■ | ■ | ■ | ■ | | |
-| 9 | Uji bak sekam lembap | Ahmad, Arya | | | | | | | | ■ | ■ | | | |
+| 9 | Uji bak sekam lembap | Ahmad, Hikari | | | | | | | | ■ | ■ | | | |
 | 10 | Dok, pencatatan 24 jam, & uji baterai `≥3 jam` | Ahmad | | | | | | | | | ■ | ■ | | |
 | 11 | Kalibrasi `SEN0567` terhadap alat acuan | Ahmad, Dr. drh. Atin | | | | | | | | | ■ | ■ | ■ | |
-| 12 | Jalur server BROVER Saku (setelah inferensi rover berjalan) | Arya, Aditya | | | | | | | | | | ■ | ■ | ■ |
+| 12 | Jalur server BROVER Saku (setelah inferensi rover berjalan) | Arya, Ahmad | | | | | | | | | | ■ | ■ | ■ |
 | 13 | Integrasi, uji KPI, & sesi pendek di kandang mitra | Seluruh tim | | | | | | | | | | ■ | ■ | ■ |
 | 14 | *Pitch deck*, BMC final, video demo, persiapan Demo Day | Hikari, Aditya | | | | | | | | | | | ■ | ■ |
 | 15 | Kesepakatan uji coba tertulis dengan Dinas dan peternakan mitra | Hikari, Dr. drh. Atin | | | | | | | | | ■ | ■ | ■ | ■ |
+| 16 | Manajemen proyek & administrasi: rapat mingguan, laporan kemajuan, berkas lomba | Hikari | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ |
+| 17 | Wawancara kesediaan membayar sekitar 10 peternak (Bab 9.2 I) | Hikari, Aditya | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | | | |
 | | **Milestone** | | | | | **M1** | | | | **M2** | | | | **M3** |
 
-**Target akhir bulan:** Desember, rover Tahap 2 dan model awal berjalan (M1). Januari, rover lolos uji bak sekam dan model berjalan di `Orange Pi 3B` (M2). Februari, purwarupa utuh siap demo dan kesepakatan uji coba tertulis dengan dua mitra (M3).
+**Target akhir bulan:** Desember, rover Tahap 2 dan model awal berjalan (M1). Januari, rover lolos uji bak sekam, model berjalan di `Orange Pi 3B`, dan wawancara harga peternak selesai (M2). Februari, purwarupa utuh siap demo dan kesepakatan uji coba tertulis dengan dua mitra (M3).
 
 ![Jadwal Pengembangan Purwarupa 3 Bulan BROVER](./06_Project_Concept_BROVER/assets/08b_jadwal_purwarupa_3_bulan_brover.png)
 *Sumber: jadwal Tim Asprak. Gantt 12 minggu masa bootcamp (Desember 2026 – Februari 2027) berisi alur kerja pengembangan dan pendampingan, dengan baris target akhir bulan untuk Desember, Januari, dan Februari.*
@@ -872,7 +914,7 @@ Masa *bootcamp* dan *prototyping* berlangsung tepat 3 bulan. Jadwal berikut meri
 | **Produk digital** | Dasbor `Next.js` PWA + halaman kendali rover | Panel standar umur, tren harian, triase, dan laporan 1-klik berjalan | Demo langsung | Feb 2027 |
 | **Model AI** | Detektor feses Apache-2.0 dalam format ONNX dan RKNN INT8 | F1 pada data uji lokal dilaporkan terpisah untuk foto rover dan HP | Laporan evaluasi model | Feb 2027 |
 | **Layanan BROVER Saku** | Layanan inferensi server + antrean unggah foto HP | Berjalan bila inferensi rover sudah stabil; akurasi foto HP diukur | Demo dan laporan evaluasi | Feb 2027 bila siap, atau saat pilot |
-| **Data** | Data uji lokal feses broiler di atas sekam (foto rover & HP berpasangan, label dokter hewan, OPG) | Jumlah sampel dan sebaran kelas dilaporkan | Lembar deskripsi dataset | Feb 2027 |
+| **Data** | Data uji lokal feses broiler di atas sekam (foto rover & HP berpasangan, label yang divalidasi dokter hewan) | Jumlah sampel dan sebaran kelas dilaporkan | Lembar deskripsi dataset | Feb 2027 |
 | **Dokumentasi** | Laporan uji fungsi, spesifikasi teknis, SOP sanitasi, protokol pemindahan unit | Dokumen lengkap dan dipakai saat pilot | Repositori proyek | Feb – Mar 2027 |
 | **HKI** | Draf hak cipta perangkat lunak dan desain *carrier PCB*; kajian paten sederhana | Draf diajukan | Bukti pendaftaran | Mei – Agu 2027 |
 | **Kesiapan adopsi** | *Pitch deck*, BMC, kesepakatan uji coba tertulis dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan mitra, dan LoI adopsi | Dokumen bertanda tangan | Arsip kesepakatan | Kesepakatan Feb 2027; LoI Apr 2027 |
@@ -903,7 +945,7 @@ Tautan di bawah ini diuji ulang pada sinkronisasi 28 November 2026. Hasil uji du
 | 1 | **Dataset CV feses (label YOLO)** | **Machine Learning Dataset for Poultry Diseases Diagnostics** *(Zenodo 4628934, Machuve 2021)* | **Data latih utama** setelah label dibersihkan | 6.812 citra dengan label YOLO dan segmentasi; audit TA menemukan 3 berkas kosong, 3 kotak cacat, dan 357 kotak `class_id` 1. Feses ayam petelur, persilangan, dan lokal di Tanzania, bukan broiler di atas sekam. CC BY 4.0. | [Zenodo 4628934](https://zenodo.org/records/4628934) |
 | 2 | **Dataset CV feses (label PCR)** | *Machine Learning Dataset for Poultry Diseases Diagnostics, PCR annotated* (Zenodo 5801834) | **Uji klasifikasi tingkat citra** berlabel laboratorium | 1.255 citra dalam 4 arsip klasifikasi PCR, **tanpa label YOLO**, bukan broiler. CC BY 4.0. | [Zenodo 5801834](https://zenodo.org/records/5801834) |
 | 3 | **Dataset CV feses tambahan** | *Mendeley 8pnbzpt2k9* (Aworinde dkk. 2023) | Tambahan data sehat dan tidak sehat | 14.618 citra 100×100 piksel, **broiler dan petelur**, Nigeria. CC BY 4.0. | [Mendeley 8pnbzpt2k9](https://data.mendeley.com/datasets/8pnbzpt2k9/1) |
-| 4 | **Data uji lokal `BROVER`** | Foto feses broiler di atas sekam dari rover dan HP berpasangan | **Wajib** untuk klaim akurasi, termasuk perbandingan foto rover dan HP | Label dokter hewan dan hitungan OPG untuk koksidiosis; dikumpulkan dengan persetujuan peternak; milik tim. | Belum tersedia |
+| 4 | **Data uji lokal `BROVER`** | Foto feses broiler di atas sekam dari rover dan HP berpasangan | **Wajib** untuk klaim akurasi, termasuk perbandingan foto rover dan HP | Label yang divalidasi dokter hewan; dikumpulkan dengan persetujuan peternak; milik tim. | Belum tersedia |
 | 5 | **Dataset feses gabungan** | *Kaggle allandclive* | Hanya pembanding; **jangan dipakai bersama Zenodo** | Gabungan data Zenodo sehingga berisiko duplikat dan kebocoran data; lisensi di laman tercatat *Unknown*. | [Kaggle](https://www.kaggle.com/datasets/allandclive/chicken-disease-1) |
 | 6 | **Dataset feses gabungan** | *Hugging Face iagovarela* | Hanya untuk audit asal-usul data | 9.611 baris label, tanpa lisensi, menggabungkan beberapa sumber termasuk Machuve. | [Hugging Face](https://huggingface.co/datasets/iagovarela/poultry-disease-dataset) |
 | 7 | **Data mikroklimat** | *Environmental Monitoring of Broiler Chickens During Summer and Winter* (Mendeley m9nsjhtsph) | Uji perangkat lunak dasbor saja | 1.920 observasi; deskripsi resmi tidak memuat tanggal, lokasi sensor, maupun luaran biologis. | [Mendeley Data](https://data.mendeley.com/datasets/m9nsjhtsph/1) |
@@ -1073,6 +1115,9 @@ Format setiap entri mengikuti gaya **Vancouver** agar siap disalin ke proposal. 
 96. DC Motor Shop. Smart Sensor AR8500 Ammonia Monitor Gas Detector Alat Ukur Amonia NH3 [Internet]. Tokopedia; [dikutip 29 Nov 2026]. Tersedia dari: [tokopedia.com](https://www.tokopedia.com/dc-motor-shop/smart-sensor-ar8500-ammonia-monitor-gas-detector-alat-ukur-amonia-nh3)
 97. Osterwalder A, Pigneur Y. Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers. Hoboken: John Wiley & Sons; 2010.
 98. Pemerintah Republik Indonesia. Peraturan Pemerintah Nomor 45 Tahun 2024 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Hukum dan Hak Asasi Manusia [Internet]. Jakarta; 2024 [dikutip 29 Nov 2026]. Tersedia dari: [PDF](https://peraturan.go.id/files/pp-no-45-tahun-2024.pdf)
+99. Sutanto A, Tonda R, Rahayu ID, Widodo W, Saadu M, Rahmawati A, et al. Analysis of Readiness Factors Influencing IoT Adoption in the Broiler Industry: Economic Implications in Malang Raya. BIO Web Conf. 2025;201:04001. doi:[10.1051/bioconf/202520104001](https://doi.org/10.1051/bioconf/202520104001)
+100. Shapiro C, Varian HR. Versioning: the smart way to sell information. Harv Bus Rev. 1998;76(6):106-114. Tersedia dari: [HBR Store](https://store.hbr.org/product/versioning-the-smart-way-to-sell-information/98610)
+101. Van Westendorp P. NSS-Price Sensitivity Meter (PSM): a new approach to study consumer perception of price. Dalam: Proceedings of the ESOMAR Congress; 1976.
 
 ---
 ## 13. Pemetaan Concept ke Template Proposal Hackathon Deep Tech UNJ 2026

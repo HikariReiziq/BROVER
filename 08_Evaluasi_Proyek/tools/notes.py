@@ -177,4 +177,6 @@ NOTES = {
     "https://www.tokopedia.com/dc-motor-shop/smart-sensor-ar8500-ammonia-monitor-gas-detector-alat-ukur-amonia-nh3": "Laman produk dicek 29 November 2026: Smart Sensor AR8500 Rp2.750.000.",
     "https://doi.org/10.1186/s13567-020-00837-2": "Crossref judul cocok; abstrak: biaya koksidiosis global sekitar 10,4 miliar pound pada harga 2016, setara 0,16 pound per ekor.",
     "https://peraturan.go.id/files/pp-no-45-tahun-2024.pdf": "Teks PDF Lampiran IV.A: pencatatan ciptaan Rp200.000 per permohonan; desain industri untuk lembaga pendidikan Rp250.000 per desain.",
+    "https://store.hbr.org/product/versioning-the-smart-way-to-sell-information/98610": "Laman katalog HBR: Shapiro dan Varian, Versioning: the smart way to sell information, November 1998; beberapa versi dari satu inti informasi untuk pelanggan berbeda.",
+    "https://doi.org/10.1051/bioconf/202520104001": "Crossref judul dan abstrak cocok: 100 peternak broiler Malang Raya; pengetahuan IoT paling berpengaruh, koefisien 0,400, p 0,036; kendala ekonomi tidak signifikan.",
 }

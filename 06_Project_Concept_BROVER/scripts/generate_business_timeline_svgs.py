@@ -891,29 +891,31 @@ def build_svg_08b() -> str:
     hdr_h1, hdr_h2 = 30, 26
     hdr_tot = hdr_h1 + hdr_h2
     row_h, ms_h = 38, 46
-    MENTOR, HW, AI, SW, PARTNER = "#94A3B8", "#2563EB", "#0D9488", "#D97706", "#7C3AED"
+    MENTOR, HW, AI, SW, PARTNER, PM = "#94A3B8", "#2563EB", "#0D9488", "#D97706", "#7C3AED", "#BE185D"
     INK, INK2 = "#0F172A", "#334155"
 
     # (no, task, person in charge, first week, last week inclusive, workstream colour); mirrors Bab 9.7
     tasks = [
         ("1", "Pendampingan: 4 modul bootcamp & mentoring 3 pilar", "Seluruh tim", 1, 12, MENTOR),
-        ("2", "Rover Tahap 2: Raspberry Pi 4, servo kamera dua posisi, LED, dudukan sensor", "Ahmad", 1, 3, HW),
+        ("2", "Rover Tahap 2: Raspberry Pi 4, servo kamera dua posisi, LED, dudukan sensor", "Ahmad, Hikari", 1, 3, HW),
         ("3", "Firmware: sensor jarak, pencatatan sensor 24 jam, pengingat putaran", "Ahmad", 2, 6, HW),
         ("4", "CV feses: bersihkan data, latih detektor Apache-2.0, ekspor ONNX, uji RPi 4", "Arya", 1, 6, AI),
-        ("5", "Dasbor: standar umur, catatan ABK, ceklis, vaksin, triase, laporan 1-klik", "Aditya", 1, 10, SW),
-        ("6", "Mekanik Tahap 3: motor, driver, baterai, ban, casing, carrier PCB", "Ahmad", 3, 8, HW),
-        ("7", "Data uji lokal: foto rover & HP berpasangan, label dokter hewan, OPG", "Dr. drh. Atin, Arya", 4, 10, AI),
+        ("5", "Dasbor: standar umur, catatan ABK, ceklis, vaksin, triase, laporan 1-klik", "Ahmad, Aditya", 1, 10, SW),
+        ("6", "Mekanik Tahap 3: motor, driver, baterai, ban, casing, carrier PCB", "Ahmad, Hikari", 3, 8, HW),
+        ("7", "Data uji lokal: foto rover & HP berpasangan, validasi label dokter hewan", "Arya, Dr. drh. Atin", 4, 10, AI),
         ("8", "Migrasi Orange Pi 3B & RKNN INT8", "Arya", 7, 10, AI),
-        ("9", "Uji bak sekam lembap", "Ahmad, Arya", 8, 9, HW),
+        ("9", "Uji bak sekam lembap", "Ahmad, Hikari", 8, 9, HW),
         ("10", "Dok, pencatatan 24 jam & uji baterai ≥3 jam", "Ahmad", 9, 10, HW),
         ("11", "Kalibrasi SEN0567 terhadap alat acuan", "Ahmad, Dr. drh. Atin", 9, 11, HW),
-        ("12", "Jalur server BROVER Saku (setelah inferensi rover berjalan)", "Arya, Aditya", 10, 12, SW),
+        ("12", "Jalur server BROVER Saku (setelah inferensi rover berjalan)", "Arya, Ahmad", 10, 12, SW),
         ("13", "Integrasi, uji KPI & sesi pendek di kandang mitra", "Seluruh tim", 10, 12, SW),
         ("14", "Pitch deck, BMC final, video demo & persiapan Demo Day", "Hikari, Aditya", 11, 12, SW),
         ("15", "Kesepakatan uji coba tertulis dengan Dinas & peternakan mitra", "Hikari, Dr. drh. Atin", 9, 12, PARTNER),
+        ("16", "Manajemen proyek & administrasi: rapat mingguan, laporan, berkas lomba", "Hikari", 1, 12, PM),
+        ("17", "Wawancara kesediaan membayar sekitar 10 peternak", "Hikari, Aditya", 2, 8, PM),
     ]
     month_targets = [(0, "Rover Tahap 2 & model awal berjalan"),
-                     (4, "Lolos uji bak sekam; model di Orange Pi 3B"),
+                     (4, "Lolos uji sekam; model di Orange Pi; wawancara harga"),
                      (8, "Purwarupa siap demo; kesepakatan mitra")]
     table_h = hdr_tot + len(tasks) * row_h + ms_h
     ms_y = ty + hdr_tot + len(tasks) * row_h
@@ -959,7 +961,7 @@ def build_svg_08b() -> str:
     leg_y = ty + table_h + 18
     items = [(MENTOR, "Pendampingan bootcamp"), (HW, "Rover, sensor & firmware"),
              (AI, "Model CV feses & data uji"), (SW, "Dasbor, server, integrasi & demo"),
-             (PARTNER, "Kesepakatan mitra")]
+             (PARTNER, "Kesepakatan mitra"), (PM, "Manajemen & bisnis")]
     widths = [len(txt) * 7.4 + 60 for _, txt in items]
     lx = (w - sum(widths) + 36) / 2
     leg = []
