@@ -66,7 +66,7 @@ BROVER adalah sistem inspeksi multisensor untuk kandang ayam broiler. Sistem ini
 <!-- WORDS:s21 -->
 **Rumusan masalah.**
 1. Bagaimana membantu ABK di kandang terbuka maupun tertutup memeriksa feses dan udara setiap hari secara tercatat, lalu meneruskan temuan ke dokter hewan tanpa mengklaim diagnosis?
-2. Seberapa akurat skrining feses broiler di atas sekam terhadap label dokter hewan dan hitungan OPG koksidiosis, dan apakah akurasi foto rover berbeda dengan foto HP?
+2. Seberapa akurat skrining feses broiler di atas sekam terhadap label yang divalidasi dokter hewan, dan apakah akurasi foto rover berbeda dengan foto HP?
 3. Apakah pencatatan udara 24 jam dapat berjalan tanpa internet dengan biaya yang tertutup oleh penyelamatan beberapa puluh ekor ayam per siklus?
 
 Dampaknya nyata: margin kotor normal peternakan broiler kecil di Jawa Barat sekitar Rp5,28 juta per siklus [@pramu], sehingga kematian tambahan sekitar 150 sampai 240 ekor sudah menghapus margin satu siklus.
@@ -115,7 +115,7 @@ Dampaknya nyata: margin kotor normal peternakan broiler kecil di Jawa Barat seki
 
 **Kebaruan** ada pada integrasi untuk kandang Indonesia:
 - foto feses seragam per zona dan udara 24 jam dalam satu alat;
-- data uji lokal feses broiler di atas sekam berlabel dokter hewan, karena data publik berasal dari ayam petelur, persilangan, dan ayam lokal [@machuve];
+- data uji lokal feses broiler di atas sekam dengan label yang divalidasi dokter hewan, karena data publik berasal dari ayam petelur, persilangan, dan ayam lokal [@machuve];
 - evaluasi otomatis terhadap standar umur dengan verifikasi dokter hewan, tanpa diagnosis.
 
 **Batasan.** SEN0567 kualitatif [@dfrobot], sehingga amonia ditampilkan sebagai tren. Akurasi model dapat turun pada foto dari sumber berbeda [@chidzi], sehingga akurasi dilaporkan terpisah untuk foto rover dan foto HP.
@@ -156,7 +156,9 @@ Dampaknya nyata: margin kotor normal peternakan broiler kecil di Jawa Barat seki
 
 **Proyeksi.** Tahun 2027 dua unit pilot; 2028 delapan sampai sebelas unit bila LoI PT Zara terwujud; 2029 sepuluh sampai lima belas unit agar tim impas, hanya 0,29 persen produksi Jawa Barat [@rogers].
 
-**Pilot.** Izin foto Januari 2027, kesepakatan tertulis Februari 2027, dan pilot satu sampai dua siklus Mei sampai Agustus 2027. Deplesi dan FCR dibandingkan dengan RHPP siklus sebelumnya.
+**Dua paket.** Model dan dasbor yang sama dijual dalam dua versi untuk dua segmen [@shapiro]. Survei 100 peternak broiler menunjukkan pengetahuan, bukan biaya, yang paling menentukan kesiapan adopsi IoT [@sutanto], sehingga Saku menjadi jalur coba. Kesediaan membayar diuji lewat wawancara sekitar 10 peternak sebelum Demo Day.
+
+**Pilot.** Izin foto Januari 2027, kesepakatan tertulis Februari 2027, dan pilot satu sampai dua siklus Mei sampai Agustus 2027.
 <!-- /WORDS -->
 
 ---
@@ -200,24 +202,26 @@ Masa *bootcamp* dan *prototyping* berlangsung Desember 2026 sampai Februari 2027
 | No | Kegiatan | Penanggung Jawab | Mg1 | Mg2 | Mg3 | Mg4 | Mg5 | Mg6 | Mg7 | Mg8 | Mg9 | Mg10 | Mg11 | Mg12 |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | 1 | Pendampingan: 4 modul *bootcamp* dan mentoring 3 pilar | Seluruh tim | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ |
-| 2 | Rover Tahap 2: Raspberry Pi 4, kamera pada servo, LED, dudukan sensor | Ahmad | ■ | ■ | ■ | | | | | | | | | |
+| 2 | Rover Tahap 2: Raspberry Pi 4, kamera pada servo, LED, dudukan sensor | Ahmad, Hikari | ■ | ■ | ■ | | | | | | | | | |
 | 3 | Firmware: sensor jarak, pencatatan sensor 24 jam, pengingat putaran | Ahmad | | ■ | ■ | ■ | ■ | ■ | | | | | | |
 | 4 | CV feses: latih detektor Apache-2.0, ekspor ONNX, uji di Raspberry Pi 4 | Arya | ■ | ■ | ■ | ■ | ■ | ■ | | | | | | |
-| 5 | Dasbor: standar umur, catatan ABK, triase, laporan satu klik | Aditya | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
-| 6 | Mekanik Tahap 3: motor, driver, baterai, ban, casing, *carrier PCB* | Ahmad | | | ■ | ■ | ■ | ■ | ■ | ■ | | | | |
-| 7 | Data uji lokal: foto rover dan HP berpasangan, label dokter hewan, OPG | Dr. drh. Atin, Arya | | | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
+| 5 | Dasbor: standar umur, catatan ABK, triase, laporan satu klik | Ahmad, Aditya | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
+| 6 | Mekanik Tahap 3: motor, driver, baterai, ban, casing, *carrier PCB* | Ahmad, Hikari | | | ■ | ■ | ■ | ■ | ■ | ■ | | | | |
+| 7 | Data uji lokal: foto rover dan HP berpasangan, validasi label dokter hewan | Arya, Dr. drh. Atin | | | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
 | 8 | Migrasi Orange Pi 3B dan RKNN INT8 | Arya | | | | | | | ■ | ■ | ■ | ■ | | |
-| 9 | Uji bak sekam lembap | Ahmad, Arya | | | | | | | | ■ | ■ | | | |
+| 9 | Uji bak sekam lembap | Ahmad, Hikari | | | | | | | | ■ | ■ | | | |
 | 10 | Dok, pencatatan 24 jam, dan uji baterai minimal 3 jam | Ahmad | | | | | | | | | ■ | ■ | | |
 | 11 | Kalibrasi SEN0567 terhadap alat acuan | Ahmad, Dr. drh. Atin | | | | | | | | | ■ | ■ | ■ | |
-| 12 | Jalur server BROVER Saku | Arya, Aditya | | | | | | | | | | ■ | ■ | ■ |
+| 12 | Jalur server BROVER Saku | Arya, Ahmad | | | | | | | | | | ■ | ■ | ■ |
 | 13 | Integrasi, uji KPI, dan sesi pendek di kandang mitra | Seluruh tim | | | | | | | | | | ■ | ■ | ■ |
 | 14 | *Pitch deck*, BMC final, video demo | Hikari, Aditya | | | | | | | | | | | ■ | ■ |
 | 15 | Kesepakatan uji coba tertulis dengan Dinas dan peternakan mitra | Hikari, Dr. drh. Atin | | | | | | | | | ■ | ■ | ■ | ■ |
+| 16 | Manajemen proyek dan administrasi: rapat mingguan, laporan kemajuan, berkas lomba | Hikari | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ |
+| 17 | Wawancara kesediaan membayar sekitar 10 peternak | Hikari, Aditya | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | | | |
 
 **Target akhir bulan:**
 - **Desember 2026:** rover Tahap 2 dan model awal berjalan.
-- **Januari 2027:** rover lolos uji bak sekam dan model berjalan di Orange Pi 3B.
+- **Januari 2027:** rover lolos uji bak sekam, model berjalan di Orange Pi 3B, dan wawancara harga peternak selesai.
 - **Februari 2027:** purwarupa utuh siap demo dan kesepakatan uji coba tertulis dengan dua mitra.
 
 ### 4.2. Peta Jalan dan Target Kesiapterapan Teknologi
@@ -247,7 +251,7 @@ Masa *bootcamp* dan *prototyping* berlangsung Desember 2026 sampai Februari 2027
 | Produk fisik | Purwarupa BROVER Kandang: rover, sensor udara, dan dok | Lulus KPI keselamatan, *runtime* minimal 3 jam, uji bak sekam, dan sesi pendek di kandang | Februari 2027 |
 | Produk digital | Dasbor PWA dan halaman kendali rover | Panel standar umur, tren harian, triase, dan laporan satu klik berjalan | Februari 2027 |
 | Model AI | Detektor feses Apache-2.0 dalam format ONNX dan RKNN INT8 | F1 pada data uji lokal dilaporkan per sumber foto | Februari 2027 |
-| Data | Data uji lokal feses broiler di atas sekam dengan label dokter hewan dan OPG | Jumlah sampel dan sebaran kelas dilaporkan | Februari 2027 |
+| Data | Data uji lokal feses broiler di atas sekam dengan label yang divalidasi dokter hewan | Jumlah sampel dan sebaran kelas dilaporkan | Februari 2027 |
 | Dokumentasi | Laporan uji fungsi, spesifikasi teknis, SOP sanitasi, protokol pemindahan unit | Dokumen lengkap dan dipakai saat pilot | Februari sampai Maret 2027 |
 | HKI | Draf hak cipta perangkat lunak dan desain *carrier PCB*, kajian paten sederhana | Draf diajukan | Mei sampai Agustus 2027 |
 | Kesiapan adopsi | *Pitch deck*, BMC, kesepakatan uji coba tertulis, LoI adopsi | Dokumen bertanda tangan | Kesepakatan Februari 2027; LoI April 2027 |
@@ -259,15 +263,25 @@ Masa *bootcamp* dan *prototyping* berlangsung Desember 2026 sampai Februari 2027
 
 | No | Nama Anggota | Program Studi atau Keahlian | Peran dalam Tim |
 | :-: | :--- | :--- | :--- |
-| 1 | M. Hikari Reiziq Rakhmadinta, Ketua | Teknologi Informasi ITS; strategi produk, model bisnis; sedang menyusun Tugas Akhir tentang deteksi objek feses ayam di perangkat *edge* | *Hustler*: kemitraan Dinas dan peternak, BMC, harga paket, *pitching* |
-| 2 | Ahmad Syauqi Reza, Anggota 1 | Teknologi Informasi ITS; *embedded system*, IoT, *edge*, *backend* | *Hacker*: firmware ESP32, sensor 24 jam, dok, pengingat putaran, Wi-Fi lokal, *backend* Golang |
-| 3 | Arya Bisma Putra Refman, Anggota 2 | Teknologi Informasi ITS; rekayasa perangkat lunak, AI dan ML | *Hacker*: CV feses, kuantisasi INT8, layanan inferensi BROVER Saku |
-| 4 | Aditya Reza Daffansyah, Anggota 3 | Teknologi Informasi ITS; UI/UX dan desain produk | *Hipster*: dasbor PWA, alur pengguna, desain casing |
-| 5 | Dr. drh. Atin Supiyani, M.Si., Anggota 4 | Biologi UNJ; fisiologi dan kesehatan hewan | Pakar domain veteriner: label data uji lokal, kamus gejala, aturan RH tropis, validasi klinis |
+| 1 | M. Hikari Reiziq Rakhmadinta, Ketua | Teknologi Informasi ITS; perancangan produk, konsep produk IoT, manajemen proyek; sedang menyusun Tugas Akhir tentang deteksi objek feses ayam di perangkat *edge* | *Hustler*: perancangan produk dan konsep produk IoT, kemitraan, *pitching*, manajemen tim, administrasi |
+| 2 | Ahmad Syauqi Reza, Anggota 1 | Teknologi Informasi ITS; arsitektur sistem, IoT, website, *backend* | *Hacker*: arsitektur sistem, IoT dan firmware ESP32, website, *backend* Golang |
+| 3 | Arya Bisma Putra Refman, Anggota 2 | Teknologi Informasi ITS; *deep learning*, *computer vision* | *Hacker*: CV feses: data, pelatihan, kuantisasi INT8, evaluasi, inferensi |
+| 4 | Aditya Reza Daffansyah, Anggota 3 | Teknologi Informasi ITS; desain produk, UI/UX | *Hipster*: desain UI/UX dasbor dan casing, BMC, proposal |
+| 5 | Dr. drh. Atin Supiyani, M.Si., Anggota 4 | Biologi UNJ; fisiologi dan kesehatan hewan | Pakar domain veteriner: validasi biologi, yaitu validasi label data uji lokal, kamus gejala, ambang THI dan amonia, validasi klinis, dan etika uji lapangan |
 
 **Rekam jejak, diisi tim:** prestasi, publikasi, dan proyek setiap anggota.
 
-**Komitmen:** kehadiran *bootcamp* dan mentoring minimal 80 persen, rapat sinkronisasi ITS dan UNJ setiap minggu, dan pembagian kerja lewat GitHub.
+**Manajemen proyek:** Ketua bertindak sebagai manajer proyek. Tim rapat sinkronisasi ITS dan UNJ setiap minggu, menggelar demo internal setiap akhir bulan, mencatat tugas di GitHub, dan meninjau daftar risiko setiap minggu. Kehadiran *bootcamp* dan mentoring dijaga minimal 80 persen.
+
+| Alur Kerja | Penanggung Jawab Utama | Pendukung |
+| :--- | :--- | :--- |
+| Produk dan konsep produk IoT | Hikari | Ahmad |
+| Arsitektur sistem, IoT, dan firmware | Ahmad | Hikari |
+| Website dan *backend* | Ahmad | Aditya untuk desain UI |
+| *Computer vision* feses | Arya | Dr. drh. Atin untuk validasi label |
+| Validasi biologi dan etika uji lapangan | Dr. drh. Atin | Hikari |
+| Kemitraan, *pitching*, dan administrasi | Hikari | Aditya |
+| Desain, BMC, dan proposal | Aditya | Hikari |
 
 ---
 

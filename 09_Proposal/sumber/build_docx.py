@@ -163,7 +163,7 @@ def write_table(cell, rows, doc, gantt=False):
     elif ncols == 2:
         widths = [1.9, 4.1]
     elif ncols == 3:
-        widths = [1.6, 2.4, 2.0]
+        widths = [2.6, 1.5, 1.9] if rows[0][0] == "Alur Kerja" else [1.6, 2.4, 2.0]
     elif ncols == 4:
         widths = [0.35, 1.35, 1.5, 2.8] if rows[0][0] == "No" else [2.3, 1.2, 1.2, 1.3]
     if widths is None:
@@ -314,16 +314,27 @@ def main():
                 r._element.getparent().remove(r._element)
             add_runs(p, val, size=TABLE_PT)
     after = [p for p in cell.paragraphs if p._p.getprevious() is not None and p._p.getprevious().tag == qn("w:tbl")]
-    notes = [payload for k, payload in blocks if k == "para"]
     anchor = after[0] if after else cell.add_paragraph()
+    # drop template paragraphs that follow the anchor so new content stays in order
+    for p in cell.paragraphs:
+        if p._p is not anchor._p and p._p.getprevious() is not None and anchor._p in list(p._p.itersiblings(preceding=True)):
+            p._element.getparent().remove(p._element)
     for r in list(anchor.runs):
         r._element.getparent().remove(r._element)
-    fmt_par(anchor, space_after=4)
-    add_runs(anchor, notes[0])
-    for extra in notes[1:]:
-        p = cell.add_paragraph()
-        fmt_par(p, space_after=4)
-        add_runs(p, extra)
+    rest = [b for b in blocks if not (b[0] == "table" and b[1][1:] == team_rows)]
+    first = True
+    for kind, payload in rest:
+        if kind == "table":
+            write_table(cell, payload, doc)
+            continue
+        p = anchor if first else cell.add_paragraph()
+        first = False
+        if kind == "bullet":
+            fmt_par(p, space_after=2)
+            set_bullet(p)
+        else:
+            fmt_par(p, space_after=4, align=WD_ALIGN_PARAGRAPH.JUSTIFY)
+        add_runs(p, payload)
 
     # Daftar pustaka
     refs_md = section(md, "## 6. Daftar Pustaka", "## Hitungan Kata")

@@ -63,7 +63,7 @@ BROVER adalah sistem inspeksi multisensor untuk kandang ayam broiler. Sistem ini
 
 **Rumusan masalah.**
 1. Bagaimana membantu ABK di kandang terbuka maupun tertutup memeriksa feses dan udara setiap hari secara tercatat, lalu meneruskan temuan ke dokter hewan tanpa mengklaim diagnosis?
-2. Seberapa akurat skrining feses broiler di atas sekam terhadap label dokter hewan dan hitungan OPG koksidiosis, dan apakah akurasi foto rover berbeda dengan foto HP?
+2. Seberapa akurat skrining feses broiler di atas sekam terhadap label yang divalidasi dokter hewan, dan apakah akurasi foto rover berbeda dengan foto HP?
 3. Apakah pencatatan udara 24 jam dapat berjalan tanpa internet dengan biaya yang tertutup oleh penyelamatan beberapa puluh ekor ayam per siklus?
 
 Dampaknya nyata: margin kotor normal peternakan broiler kecil di Jawa Barat sekitar Rp5,28 juta per siklus [11], sehingga kematian tambahan sekitar 150 sampai 240 ekor sudah menghapus margin satu siklus.
@@ -110,7 +110,7 @@ Dampaknya nyata: margin kotor normal peternakan broiler kecil di Jawa Barat seki
 
 **Kebaruan** ada pada integrasi untuk kandang Indonesia:
 - foto feses seragam per zona dan udara 24 jam dalam satu alat;
-- data uji lokal feses broiler di atas sekam berlabel dokter hewan, karena data publik berasal dari ayam petelur, persilangan, dan ayam lokal [9];
+- data uji lokal feses broiler di atas sekam dengan label yang divalidasi dokter hewan, karena data publik berasal dari ayam petelur, persilangan, dan ayam lokal [9];
 - evaluasi otomatis terhadap standar umur dengan verifikasi dokter hewan, tanpa diagnosis.
 
 **Batasan.** SEN0567 kualitatif [21], sehingga amonia ditampilkan sebagai tren. Akurasi model dapat turun pada foto dari sumber berbeda [22], sehingga akurasi dilaporkan terpisah untuk foto rover dan foto HP.
@@ -147,7 +147,9 @@ Dampaknya nyata: margin kotor normal peternakan broiler kecil di Jawa Barat seki
 
 **Proyeksi.** Tahun 2027 dua unit pilot; 2028 delapan sampai sebelas unit bila LoI PT Zara terwujud; 2029 sepuluh sampai lima belas unit agar tim impas, hanya 0,29 persen produksi Jawa Barat [33].
 
-**Pilot.** Izin foto Januari 2027, kesepakatan tertulis Februari 2027, dan pilot satu sampai dua siklus Mei sampai Agustus 2027. Deplesi dan FCR dibandingkan dengan RHPP siklus sebelumnya.
+**Dua paket.** Model dan dasbor yang sama dijual dalam dua versi untuk dua segmen [34]. Survei 100 peternak broiler menunjukkan pengetahuan, bukan biaya, yang paling menentukan kesiapan adopsi IoT [35], sehingga Saku menjadi jalur coba. Kesediaan membayar diuji lewat wawancara sekitar 10 peternak sebelum Demo Day.
+
+**Pilot.** Izin foto Januari 2027, kesepakatan tertulis Februari 2027, dan pilot satu sampai dua siklus Mei sampai Agustus 2027.
 
 ---
 
@@ -157,7 +159,7 @@ Dampaknya nyata: margin kotor normal peternakan broiler kecil di Jawa Barat seki
 
 *Gambar 2. Business Model Canvas BROVER. Sumber: BPS 2025, paparan PT Zara dan PT Edura, dan riset harga 29 November 2026; olahan Tim Asprak.*
 
-BMC dibaca dari kanan, yaitu untuk siapa dan nilai apa yang diberikan, lalu ke kiri, yaitu cara menghasilkannya, lalu ke bawah, yaitu biaya dan pendapatan [34].
+BMC dibaca dari kanan, yaitu untuk siapa dan nilai apa yang diberikan, lalu ke kiri, yaitu cara menghasilkannya, lalu ke bawah, yaitu biaya dan pendapatan [36].
 
 | No | Blok | Pertanyaan Penuntun | Isi |
 | :-: | :--- | :--- | :--- |
@@ -175,9 +177,9 @@ BMC dibaca dari kanan, yaitu untuk siapa dan nilai apa yang diberikan, lalu ke k
 - **Modal unit:** HPP Rp8,18 juta eceran atau sekitar Rp6,71 juta grosir, kembali dari langganan dalam 9,7 sampai 13,5 siklus.
 - **Biaya variabel:** biaya yang bertambah setiap ada satu unit lagi yang dilayani, yaitu kunjungan teknisi 2 sampai 4 jam sesuai upah UMK per jam, BBM, dan cadangan sensor, sebesar Rp54.600 sampai 120.500 per unit per siklus.
 - **Biaya tetap:** biaya yang dibayar berapa pun jumlah unitnya, yaitu server Rp139.000 per bulan. Mulai 10 sampai 15 unit, usaha menggaji satu teknisi tetap.
-- **HKI** masuk *Key Resources* sebagai sumber daya intelektual. Biayanya kecil dan sekali, yaitu Rp200.000 per pencatatan ciptaan dan Rp250.000 per desain industri untuk lembaga pendidikan [35].
+- **HKI** masuk *Key Resources* sebagai sumber daya intelektual. Biayanya kecil dan sekali, yaitu Rp200.000 per pencatatan ciptaan dan Rp250.000 per desain industri untuk lembaga pendidikan [37].
 
-Unit hanya melayani satu kandang selama kontrak. Bila dipindahkan, unit menjalani protokol pembersihan dan disinfeksi delapan langkah yang mengacu pada WOAH Bab 6.5 [36].
+Unit hanya melayani satu kandang selama kontrak. Bila dipindahkan, unit menjalani protokol pembersihan dan disinfeksi delapan langkah yang mengacu pada WOAH Bab 6.5 [38].
 
 ---
 
@@ -190,29 +192,31 @@ Masa *bootcamp* dan *prototyping* berlangsung Desember 2026 sampai Februari 2027
 | No | Kegiatan | Penanggung Jawab | Mg1 | Mg2 | Mg3 | Mg4 | Mg5 | Mg6 | Mg7 | Mg8 | Mg9 | Mg10 | Mg11 | Mg12 |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | 1 | Pendampingan: 4 modul *bootcamp* dan mentoring 3 pilar | Seluruh tim | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ |
-| 2 | Rover Tahap 2: Raspberry Pi 4, kamera pada servo, LED, dudukan sensor | Ahmad | ■ | ■ | ■ | | | | | | | | | |
+| 2 | Rover Tahap 2: Raspberry Pi 4, kamera pada servo, LED, dudukan sensor | Ahmad, Hikari | ■ | ■ | ■ | | | | | | | | | |
 | 3 | Firmware: sensor jarak, pencatatan sensor 24 jam, pengingat putaran | Ahmad | | ■ | ■ | ■ | ■ | ■ | | | | | | |
 | 4 | CV feses: latih detektor Apache-2.0, ekspor ONNX, uji di Raspberry Pi 4 | Arya | ■ | ■ | ■ | ■ | ■ | ■ | | | | | | |
-| 5 | Dasbor: standar umur, catatan ABK, triase, laporan satu klik | Aditya | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
-| 6 | Mekanik Tahap 3: motor, driver, baterai, ban, casing, *carrier PCB* | Ahmad | | | ■ | ■ | ■ | ■ | ■ | ■ | | | | |
-| 7 | Data uji lokal: foto rover dan HP berpasangan, label dokter hewan, OPG | Dr. drh. Atin, Arya | | | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
+| 5 | Dasbor: standar umur, catatan ABK, triase, laporan satu klik | Ahmad, Aditya | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
+| 6 | Mekanik Tahap 3: motor, driver, baterai, ban, casing, *carrier PCB* | Ahmad, Hikari | | | ■ | ■ | ■ | ■ | ■ | ■ | | | | |
+| 7 | Data uji lokal: foto rover dan HP berpasangan, validasi label dokter hewan | Arya, Dr. drh. Atin | | | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | |
 | 8 | Migrasi Orange Pi 3B dan RKNN INT8 | Arya | | | | | | | ■ | ■ | ■ | ■ | | |
-| 9 | Uji bak sekam lembap | Ahmad, Arya | | | | | | | | ■ | ■ | | | |
+| 9 | Uji bak sekam lembap | Ahmad, Hikari | | | | | | | | ■ | ■ | | | |
 | 10 | Dok, pencatatan 24 jam, dan uji baterai minimal 3 jam | Ahmad | | | | | | | | | ■ | ■ | | |
 | 11 | Kalibrasi SEN0567 terhadap alat acuan | Ahmad, Dr. drh. Atin | | | | | | | | | ■ | ■ | ■ | |
-| 12 | Jalur server BROVER Saku | Arya, Aditya | | | | | | | | | | ■ | ■ | ■ |
+| 12 | Jalur server BROVER Saku | Arya, Ahmad | | | | | | | | | | ■ | ■ | ■ |
 | 13 | Integrasi, uji KPI, dan sesi pendek di kandang mitra | Seluruh tim | | | | | | | | | | ■ | ■ | ■ |
 | 14 | *Pitch deck*, BMC final, video demo | Hikari, Aditya | | | | | | | | | | | ■ | ■ |
 | 15 | Kesepakatan uji coba tertulis dengan Dinas dan peternakan mitra | Hikari, Dr. drh. Atin | | | | | | | | | ■ | ■ | ■ | ■ |
+| 16 | Manajemen proyek dan administrasi: rapat mingguan, laporan kemajuan, berkas lomba | Hikari | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ |
+| 17 | Wawancara kesediaan membayar sekitar 10 peternak | Hikari, Aditya | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | | | |
 
 **Target akhir bulan:**
 - **Desember 2026:** rover Tahap 2 dan model awal berjalan.
-- **Januari 2027:** rover lolos uji bak sekam dan model berjalan di Orange Pi 3B.
+- **Januari 2027:** rover lolos uji bak sekam, model berjalan di Orange Pi 3B, dan wawancara harga peternak selesai.
 - **Februari 2027:** purwarupa utuh siap demo dan kesepakatan uji coba tertulis dengan dua mitra.
 
 ### 4.2. Peta Jalan dan Target Kesiapterapan Teknologi
 
-**Target TKT.** Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada TKT 4. Targetnya TKT 6 pada akhir *bootcamp* Februari 2027, yaitu demonstrasi purwarupa di lingkungan relevan, dan TKT 7 pada akhir program Agustus 2027, yaitu demonstrasi di kandang mitra. Kenaikan dibuat bertahap karena uji di lingkungan relevan harus mendahului uji di lingkungan sebenarnya [37], dan teknologi peternakan presisi unggas belum banyak menjadi produk komersial [38]. Target F1 0,80 dipilih karena akurasi model feses turun ke 0,69 sampai 0,78 saat diuji pada data dari sumber berbeda [20, 22].
+**Target TKT.** Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada TKT 4. Targetnya TKT 6 pada akhir *bootcamp* Februari 2027, yaitu demonstrasi purwarupa di lingkungan relevan, dan TKT 7 pada akhir program Agustus 2027, yaitu demonstrasi di kandang mitra. Kenaikan dibuat bertahap karena uji di lingkungan relevan harus mendahului uji di lingkungan sebenarnya [39], dan teknologi peternakan presisi unggas belum banyak menjadi produk komersial [40]. Target F1 0,80 dipilih karena akurasi model feses turun ke 0,69 sampai 0,78 saat diuji pada data dari sumber berbeda [20, 22].
 
 | Milestone | Waktu | Indikator Keberhasilan Teknis |
 | :--- | :--- | :--- |
@@ -235,7 +239,7 @@ Masa *bootcamp* dan *prototyping* berlangsung Desember 2026 sampai Februari 2027
 | Produk fisik | Purwarupa BROVER Kandang: rover, sensor udara, dan dok | Lulus KPI keselamatan, *runtime* minimal 3 jam, uji bak sekam, dan sesi pendek di kandang | Februari 2027 |
 | Produk digital | Dasbor PWA dan halaman kendali rover | Panel standar umur, tren harian, triase, dan laporan satu klik berjalan | Februari 2027 |
 | Model AI | Detektor feses Apache-2.0 dalam format ONNX dan RKNN INT8 | F1 pada data uji lokal dilaporkan per sumber foto | Februari 2027 |
-| Data | Data uji lokal feses broiler di atas sekam dengan label dokter hewan dan OPG | Jumlah sampel dan sebaran kelas dilaporkan | Februari 2027 |
+| Data | Data uji lokal feses broiler di atas sekam dengan label yang divalidasi dokter hewan | Jumlah sampel dan sebaran kelas dilaporkan | Februari 2027 |
 | Dokumentasi | Laporan uji fungsi, spesifikasi teknis, SOP sanitasi, protokol pemindahan unit | Dokumen lengkap dan dipakai saat pilot | Februari sampai Maret 2027 |
 | HKI | Draf hak cipta perangkat lunak dan desain *carrier PCB*, kajian paten sederhana | Draf diajukan | Mei sampai Agustus 2027 |
 | Kesiapan adopsi | *Pitch deck*, BMC, kesepakatan uji coba tertulis, LoI adopsi | Dokumen bertanda tangan | Kesepakatan Februari 2027; LoI April 2027 |
@@ -247,15 +251,25 @@ Masa *bootcamp* dan *prototyping* berlangsung Desember 2026 sampai Februari 2027
 
 | No | Nama Anggota | Program Studi atau Keahlian | Peran dalam Tim |
 | :-: | :--- | :--- | :--- |
-| 1 | M. Hikari Reiziq Rakhmadinta, Ketua | Teknologi Informasi ITS; strategi produk, model bisnis; sedang menyusun Tugas Akhir tentang deteksi objek feses ayam di perangkat *edge* | *Hustler*: kemitraan Dinas dan peternak, BMC, harga paket, *pitching* |
-| 2 | Ahmad Syauqi Reza, Anggota 1 | Teknologi Informasi ITS; *embedded system*, IoT, *edge*, *backend* | *Hacker*: firmware ESP32, sensor 24 jam, dok, pengingat putaran, Wi-Fi lokal, *backend* Golang |
-| 3 | Arya Bisma Putra Refman, Anggota 2 | Teknologi Informasi ITS; rekayasa perangkat lunak, AI dan ML | *Hacker*: CV feses, kuantisasi INT8, layanan inferensi BROVER Saku |
-| 4 | Aditya Reza Daffansyah, Anggota 3 | Teknologi Informasi ITS; UI/UX dan desain produk | *Hipster*: dasbor PWA, alur pengguna, desain casing |
-| 5 | Dr. drh. Atin Supiyani, M.Si., Anggota 4 | Biologi UNJ; fisiologi dan kesehatan hewan | Pakar domain veteriner: label data uji lokal, kamus gejala, aturan RH tropis, validasi klinis |
+| 1 | M. Hikari Reiziq Rakhmadinta, Ketua | Teknologi Informasi ITS; perancangan produk, konsep produk IoT, manajemen proyek; sedang menyusun Tugas Akhir tentang deteksi objek feses ayam di perangkat *edge* | *Hustler*: perancangan produk dan konsep produk IoT, kemitraan, *pitching*, manajemen tim, administrasi |
+| 2 | Ahmad Syauqi Reza, Anggota 1 | Teknologi Informasi ITS; arsitektur sistem, IoT, website, *backend* | *Hacker*: arsitektur sistem, IoT dan firmware ESP32, website, *backend* Golang |
+| 3 | Arya Bisma Putra Refman, Anggota 2 | Teknologi Informasi ITS; *deep learning*, *computer vision* | *Hacker*: CV feses: data, pelatihan, kuantisasi INT8, evaluasi, inferensi |
+| 4 | Aditya Reza Daffansyah, Anggota 3 | Teknologi Informasi ITS; desain produk, UI/UX | *Hipster*: desain UI/UX dasbor dan casing, BMC, proposal |
+| 5 | Dr. drh. Atin Supiyani, M.Si., Anggota 4 | Biologi UNJ; fisiologi dan kesehatan hewan | Pakar domain veteriner: validasi biologi, yaitu validasi label data uji lokal, kamus gejala, ambang THI dan amonia, validasi klinis, dan etika uji lapangan |
 
 **Rekam jejak, diisi tim:** prestasi, publikasi, dan proyek setiap anggota.
 
-**Komitmen:** kehadiran *bootcamp* dan mentoring minimal 80 persen, rapat sinkronisasi ITS dan UNJ setiap minggu, dan pembagian kerja lewat GitHub.
+**Manajemen proyek:** Ketua bertindak sebagai manajer proyek. Tim rapat sinkronisasi ITS dan UNJ setiap minggu, menggelar demo internal setiap akhir bulan, mencatat tugas di GitHub, dan meninjau daftar risiko setiap minggu. Kehadiran *bootcamp* dan mentoring dijaga minimal 80 persen.
+
+| Alur Kerja | Penanggung Jawab Utama | Pendukung |
+| :--- | :--- | :--- |
+| Produk dan konsep produk IoT | Hikari | Ahmad |
+| Arsitektur sistem, IoT, dan firmware | Ahmad | Hikari |
+| Website dan *backend* | Ahmad | Aditya untuk desain UI |
+| *Computer vision* feses | Arya | Dr. drh. Atin untuk validasi label |
+| Validasi biologi dan etika uji lapangan | Dr. drh. Atin | Hikari |
+| Kemitraan, *pitching*, dan administrasi | Hikari | Aditya |
+| Desain, BMC, dan proposal | Aditya | Hikari |
 
 ---
 
@@ -305,11 +319,13 @@ Portofolio ketua dan anggota tim dilampirkan pada salinan docx di luar repositor
 31. Kementerian Keuangan RI. Peraturan Menteri Keuangan Nomor 72 Tahun 2023 tentang Penyusutan Harta Berwujud dan/atau Amortisasi Harta Tak Berwujud untuk Keperluan Perpajakan. Jakarta: Kementerian Keuangan; 2023.
 32. Kontan. Pemerintah gelontorkan penyaluran kredit program Rp 332 triliun pada 2026 [Internet]. 2026 Jan 27 [dikutip 29 Nov 2026]. Tersedia dari: https://nasional.kontan.co.id/news/pemerintah-gelontorkan-penyaluran-kredit-program-rp-332-triliun-pada-2026
 33. Rogers EM. Diffusion of innovations. 5th ed. New York: Free Press; 2003.
-34. Osterwalder A, Pigneur Y. Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers. Hoboken: John Wiley & Sons; 2010.
-35. Pemerintah Republik Indonesia. Peraturan Pemerintah Nomor 45 Tahun 2024 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Hukum dan Hak Asasi Manusia. Jakarta; 2024. Tersedia dari: https://peraturan.go.id/files/pp-no-45-tahun-2024.pdf
-36. World Organisation for Animal Health. Terrestrial Animal Health Code: Chapter 6.5 Biosecurity procedures in poultry production [Internet]. Paris: WOAH [dikutip 28 Nov 2026]. Tersedia dari: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf
-37. Mankins JC. Technology readiness assessments: A retrospective. Acta Astronaut. 2009;65(9-10):1216-1223. doi:10.1016/j.actaastro.2009.03.058
-38. Rowe E, Dawkins MS, Gebhardt-Henrich SG. A Systematic Review of Precision Livestock Farming in the Poultry Sector: Is Technology Focussed on Improving Bird Welfare? Animals. 2019;9(9):614. doi:10.3390/ani9090614
+34. Shapiro C, Varian HR. Versioning: the smart way to sell information. Harv Bus Rev. 1998;76(6):106-114.
+35. Sutanto A, Tonda R, Rahayu ID, Widodo W, Saadu M, Rahmawati A, et al. Analysis of Readiness Factors Influencing IoT Adoption in the Broiler Industry: Economic Implications in Malang Raya. BIO Web Conf. 2025;201:04001. doi:10.1051/bioconf/202520104001
+36. Osterwalder A, Pigneur Y. Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers. Hoboken: John Wiley & Sons; 2010.
+37. Pemerintah Republik Indonesia. Peraturan Pemerintah Nomor 45 Tahun 2024 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Hukum dan Hak Asasi Manusia. Jakarta; 2024. Tersedia dari: https://peraturan.go.id/files/pp-no-45-tahun-2024.pdf
+38. World Organisation for Animal Health. Terrestrial Animal Health Code: Chapter 6.5 Biosecurity procedures in poultry production [Internet]. Paris: WOAH [dikutip 28 Nov 2026]. Tersedia dari: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf
+39. Mankins JC. Technology readiness assessments: A retrospective. Acta Astronaut. 2009;65(9-10):1216-1223. doi:10.1016/j.actaastro.2009.03.058
+40. Rowe E, Dawkins MS, Gebhardt-Henrich SG. A Systematic Review of Precision Livestock Farming in the Poultry Sector: Is Technology Focussed on Improving Bird Welfare? Animals. 2019;9(9):614. doi:10.3390/ani9090614
 
 ---
 
@@ -320,10 +336,10 @@ Dihitung otomatis tanpa nomor sitasi dan sintaks gambar; isi tabel ikut dihitung
 | Bagian | Batas Template | Jumlah Kata |
 | :--- | :-: | :-: |
 | 1. Executive Summary | 500 | 480 |
-| 2.1 Deskripsi permasalahan dan target pengguna | bagian dari 1.000 | 188 |
-| 2.2 Solusi dan teknologi | 500 | 383 |
+| 2.1 Deskripsi permasalahan dan target pengguna | bagian dari 1.000 | 186 |
+| 2.2 Solusi dan teknologi | 500 | 386 |
 | 2.3 Arsitektur dan cara kerja | 250 | 146 |
-| 2.4 Pasar, model bisnis, dan hilirisasi | 250 | 197 |
-| **Total Bab 2** | **1.000** | **914** |
+| 2.4 Pasar, model bisnis, dan hilirisasi | 250 | 233 |
+| **Total Bab 2** | **1.000** | **951** |
 | 4.2 Peta jalan dan target TKT | 250 | 243 |
 
