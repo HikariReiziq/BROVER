@@ -29,4 +29,12 @@ REFS = {
     "mankins": "Mankins JC. Technology readiness assessments: A retrospective. Acta Astronaut. 2009;65(9-10):1216-1223. doi:10.1016/j.actaastro.2009.03.058",
     "rowe": "Rowe E, Dawkins MS, Gebhardt-Henrich SG. A Systematic Review of Precision Livestock Farming in the Poultry Sector: Is Technology Focussed on Improving Bird Welfare? Animals. 2019;9(9):614. doi:10.3390/ani9090614",
     "woah": "World Organisation for Animal Health. Terrestrial Animal Health Code: Chapter 6.5 Biosecurity procedures in poultry production [Internet]. Paris: WOAH [dikutip 28 Nov 2026]. Tersedia dari: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf",
+    "machuve": "Machuve D, Nwankwo E, Mduma N, Mbelwa J. Poultry diseases diagnostics models using deep learning. Front Artif Intell. 2022;5:733345. doi:10.3389/frai.2022.733345",
+    "chickenboy": "Big Dutchman. ChickenBoy [brosur] [dikutip 28 Nov 2026]. Tersedia dari: https://cdn.bigdutchman.com/fileadmin/content/poultry/products/en/Poultry-growing-ChickenBoy-Big-Dutchman-en.pdf",
+    "broilerx": "BroilerX. Smartfarm IoT [Internet]. Yogyakarta: BroilerX [dikutip 28 Nov 2026]. Tersedia dari: https://www.broilerx.com/teknologi/iot",
+    "henomaly": "Rai R. Henomaly dan dasbor aremyhens.fit [perangkat lunak]. GitHub; 2026 [dikutip 28 Nov 2026]. Tersedia dari: https://github.com/RishitRai/Henomaly",
+    "zara": "PT Zara Propertifarm Indonesia. Bedah syarat dan tuntas proposal Hackathon 2026: case study in poultry business industry [materi sosialisasi]. Jakarta: Hackathon Deep Tech UNJ 2026; 2026. hal. 11.",
+    "renstra": "Dinas Pangan dan Pertanian Kota Cimahi. Rencana strategis Dinas Pangan dan Pertanian tahun 2025-2029 [Internet]. Cimahi: Pemerintah Kota Cimahi; 2025 [dikutip 28 Nov 2026]. Tersedia dari: https://ppid.cimahikota.go.id/image/document/dinas-pangan-dan-pertanian-rencana-strategis-dinas-pangan-dan-pertanian-tahun-2025-2029.pdf",
+    "osterwalder": "Osterwalder A, Pigneur Y. Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers. Hoboken: John Wiley & Sons; 2010.",
+    "pp45": "Pemerintah Republik Indonesia. Peraturan Pemerintah Nomor 45 Tahun 2024 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Hukum dan Hak Asasi Manusia. Jakarta; 2024. Tersedia dari: https://peraturan.go.id/files/pp-no-45-tahun-2024.pdf",
 }

@@ -12,7 +12,7 @@ num = {k: i + 1 for i, k in enumerate(order)}
 # merge adjacent citations: [@a] [@b] -> [1, 2]
 def merge(m):
     keys = re.findall(r"@([a-z_0-9]+)", m.group(0))
-    return "[" + ", ".join(str(num[k]) for k in keys) + "]"
+    return "[" + ", ".join(str(x) for x in sorted(num[k] for k in keys)) + "]"
 out = re.sub(r"\[@[a-z_0-9]+\](?:\s*\[@[a-z_0-9]+\])*", merge, src)
 
 def words(s):
