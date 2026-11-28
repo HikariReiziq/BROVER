@@ -10,7 +10,6 @@ REFS = {
     "octopus": "Octopus Biosafety. FAQ: XO broiler robot [Internet] [dikutip 28 Nov 2026]. Tersedia dari: https://www.octopusbiosafety.com/en/faq/xo-en/",
     "pramu": "Pramuwidyatama MG, Indrawan D, Boeters M, Poetri ON, Saatkamp HW, Hogeveen H. Economic impact of highly pathogenic avian influenza outbreaks in Western Java smallholder broiler farms. Prev Vet Med. 2023;212:105833. doi:10.1016/j.prevetmed.2022.105833",
     "dennis": "Dennis IC, Abeyesinghe SM, Demmers TGM. The behaviour of commercial broilers in response to a mobile robot. Br Poult Sci. 2020;61(5):483-492. doi:10.1080/00071668.2020.1759785",
-    "orangepi": "Orange Pi. Orange Pi 3B [Internet] [dikutip 28 Nov 2026]. Tersedia dari: http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-3B.html",
     "cobb": "Cobb-Vantress. Cobb broiler management guide [Internet]. Siloam Springs: Cobb; 2021 [dikutip 28 Nov 2026]. Tersedia dari: https://www.cobbgenetics.com/assets/Cobb-Files/Broiler-Guide_English-2021-min.pdf",
     "ross": "Aviagen. Ross broiler management handbook [Internet]. Huntsville: Aviagen; 2025 [dikutip 28 Nov 2026]. Tersedia dari: https://aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-Handbook-EN.pdf",
     "dfrobot": "DFRobot. SEN0567 NH3 sensor wiki [Internet] [dikutip 28 Nov 2026]. Tersedia dari: https://wiki.dfrobot.com/sen0567/",

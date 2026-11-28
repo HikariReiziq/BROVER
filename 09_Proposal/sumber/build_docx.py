@@ -15,7 +15,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
-from docx.shared import Inches, Pt, RGBColor
+from docx.shared import Cm, Inches, Pt, RGBColor
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 TEMPLATE = os.path.join(ROOT, "Template Proposal Peserta Kegiatan HackAthon 2026 -.docx")
@@ -23,6 +23,7 @@ DRAFT = os.path.join(ROOT, "09_Proposal", "PROPOSAL_BROVER_DRAFT.md")
 OUT = os.path.join(ROOT, "09_Proposal", "Proposal_BROVER_HackathonDeepTech2026.docx")
 FONT = "Times New Roman"
 BODY_PT, TABLE_PT, GANTT_PT, REF_PT = 11, 9, 7.5, 10
+INDENT_CM = 1.25  # first-line indent for narrative paragraphs
 GANTT_FILL = "0F766E"
 
 TITLE = ("BROVER: Sistem Inspeksi Multisensor Berbasis AI dan Edge-Cloud untuk Skrining Gejala Penyakit "
@@ -80,9 +81,9 @@ def style_run(run, size, bold, italic, color=None):
         run.font.color.rgb = RGBColor.from_string(color)
 
 
-def fmt_par(par, space_after=4, align=None, left=None, hanging=None):
+def fmt_par(par, space_after=4, align=None, left=None, hanging=None, first=None, space_before=0):
     pf = par.paragraph_format
-    pf.space_before = Pt(0)
+    pf.space_before = Pt(space_before)
     pf.space_after = Pt(space_after)
     pf.line_spacing = 1.0
     if align is not None:
@@ -91,6 +92,8 @@ def fmt_par(par, space_after=4, align=None, left=None, hanging=None):
         pf.left_indent = Inches(left)
     if hanging is not None:
         pf.first_line_indent = Inches(-hanging)
+    if first is not None:
+        pf.first_line_indent = Cm(first)
 
 
 def set_bullet(par, num_id=1):
@@ -129,7 +132,7 @@ def parse_blocks(text):
         m = re.match(r"!\[[^\]]*\]\(([^)]+)\)", ln)
         if m:
             blocks.append(("image", m.group(1)))
-        elif ln.startswith("*Gambar"):
+        elif ln.startswith(("*Gambar", "*Tabel")):
             blocks.append(("caption", ln.strip("*")))
         elif ln.startswith("- "):
             blocks.append(("bullet", ln[2:]))
@@ -221,8 +224,7 @@ def write_blocks(cell, blocks, doc, base_dir):
             fmt_par(p, space_after=2, align=WD_ALIGN_PARAGRAPH.CENTER)
             p.add_run().add_picture(os.path.normpath(os.path.join(base_dir, payload)), width=Inches(6.0))
         elif kind == "caption":
-            fmt_par(p, space_after=6, align=WD_ALIGN_PARAGRAPH.CENTER)
-            add_runs(p, payload, size=9, italic=True)
+            write_caption(p, payload)
         elif kind == "bullet":
             fmt_par(p, space_after=2)
             set_bullet(p)
@@ -231,8 +233,17 @@ def write_blocks(cell, blocks, doc, base_dir):
             fmt_par(p, space_after=2, left=0.3, hanging=0.25)
             add_runs(p, payload)
         else:
-            fmt_par(p, space_after=6, align=WD_ALIGN_PARAGRAPH.JUSTIFY)
+            fmt_par(p, space_after=6, align=WD_ALIGN_PARAGRAPH.JUSTIFY, first=INDENT_CM)
             add_runs(p, payload)
+
+
+def write_caption(p, text):
+    # table captions sit above the table, figure captions below the figure
+    if text.startswith("Tabel"):
+        fmt_par(p, space_after=2, space_before=6, align=WD_ALIGN_PARAGRAPH.CENTER)
+    else:
+        fmt_par(p, space_after=6, align=WD_ALIGN_PARAGRAPH.CENTER)
+    add_runs(p, text, size=9, italic=True)
 
 
 def set_par_text(par, text):
@@ -329,11 +340,14 @@ def main():
             continue
         p = anchor if first else cell.add_paragraph()
         first = False
+        if kind == "caption":
+            write_caption(p, payload)
+            continue
         if kind == "bullet":
             fmt_par(p, space_after=2)
             set_bullet(p)
         else:
-            fmt_par(p, space_after=4, align=WD_ALIGN_PARAGRAPH.JUSTIFY)
+            fmt_par(p, space_after=4, align=WD_ALIGN_PARAGRAPH.JUSTIFY, first=INDENT_CM)
         add_runs(p, payload)
 
     # Daftar pustaka
