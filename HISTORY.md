@@ -20,6 +20,29 @@
 
 ---
 
+## [2026-11-29 05:00 WIB] — `docs(brover): ground business assumptions, plain-language concept, simpler diagrams, and proposal draft`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: bahasa concept masih kaku, istilah teknis bahasa Inggris jangan diterjemahkan paksa, setiap asumsi bisnis harus punya alasan objektif, dan diagram harus *to the point* untuk orang awam.
+- **Ringkasan Perubahan:**
+  - **Concept (`PROJECT_CONCEPT_BROVER.md`):**
+    - bahasa: beli putus menjadi Pembelian Unit; label `[... DISUSUN OLEH AI AGENT]` menjadi keterangan Sumber singkat; kata jujur, luring, daring, set uji, gerbang peluncuran, peta panas, pita lantai, dan frasa satu model diganti;
+    - Bab 2: tabel kebutuhan mitra terhadap fitur;
+    - Bab 9.2 ditulis ulang: Tabel Dasar Asumsi bersumber (Ross Handbook, PMK 72/2023, UMK Kota Cimahi, PP 35/2021, harga BBM, VPS), biaya kunjungan berbasis UMK, titik impas lewat kematian dan FCR, dasar harga Pembelian Unit Rp11,5 juta (dikonfirmasi tim), dan proyeksi adopsi 3 tahun;
+    - Bab 9.5 sampai 9.8: kesepakatan uji coba tertulis Februari 2027, izin foto Januari 2027, rancangan evaluasi efek pilot, rekam jejak dan komitmen tim, target akhir bulan;
+    - Bab 12 kelompok K, rujukan 86 sampai 96; Bab 10 dan 13 diperbarui.
+  - **Diagram:** 03, 04a, 04b, 04c, 05, 06, 07, 08, 08b, dan 09 dirender ulang. 08b tidak lagi memakai kartu M1 sampai M3 dan memuat baris target akhir bulan serta baris kesepakatan uji coba. 09 memakai angka model baru dan kartu titik impas lewat FCR.
+  - **Proposal:** folder baru `09_Proposal/` berisi `PROPOSAL_BROVER_DRAFT.md` beserta sumber dan skrip pembangunnya. Executive Summary 480 kata, Bab 2 862 kata, 4.2 191 kata, 30 rujukan Vancouver.
+  - **Dokumen pendukung:** `README.md` disinkronkan; `MEMORY.md`, `.agent/rules/hackathon-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, peta fitur, dua panduan IoT, prompt Antigravity, dan `EVALUASI_ULANG_BROVER.md` diperbarui; `08_Evaluasi_Proyek/tools/notes.py` ditambah 11 catatan tautan.
+- **File Terdampak:**
+  - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`
+  - `06_Project_Concept_BROVER/scripts/*.py`, `06_Project_Concept_BROVER/assets/03` sampai `09` (SVG dan PNG)
+  - `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/sumber/*`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `PETA_FITUR_DAN_BUKTI_BROVER.md`, `PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`, `tools/notes.py`
+  - `MEMORY.md`, `HISTORY.md`, `.agent/rules/hackathon-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, `07_IoT_Hardware_Guide/02_*.md`, `07_IoT_Hardware_Guide/03_*.md`
+- **Alasan / Keputusan Penting:** juri menilai Pasar dan Bisnis 15 persen termasuk proyeksi model bisnis, sehingga angka tanpa dasar diganti data resmi atau hitungan kebutuhan. Angka yang belum punya data, yaitu lama kunjungan 2 sampai 4 jam, ditulis sebagai rentang sensitivitas dan diukur saat pilot.
+- **Verifikasi:** semua PNG dilihat langsung; grep SVG bersih dari pola lama; README 0 tautan rusak; `check_style.py` 0 masalah pada evaluasi ulang, peta fitur, dan narasi proposal; 47 tautan evaluasi ulang diuji dua kali dengan hasil sama, yaitu 44 berkode 200 dan 3 DOI dengan judul registri cocok.
+
+---
+
 ## [2026-11-29 00:03 WIB] — `docs(brover): sync documents with the 28 Nov 2026 locked decisions, cover the proposal template, re-render diagrams, and rebuild TOP5/RCA PDFs`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`) — sinkronisasi seluruh dokumen dengan keputusan final tim 28 November 2026 (4 fitur, CV feses satu-satunya AI, dua paket BROVER Saku dan BROVER Kandang, titik impas tanpa ROI) serta kelengkapan bab template proposal resmi.
 - **Ringkasan Perubahan:**

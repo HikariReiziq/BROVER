@@ -107,7 +107,7 @@ def make_fig3_architecture():
 
     add_box(ax, 0.320, 0.13, 0.250, 0.315,
             "REAL-TIME MCU (ESP32 C++)",
-            "• Kendali Kecepatan Pelan <=0,1 m/s\n• Dead-Man's Switch 500 ms (Rem Aman)\n• Anti-Tabrak Otomatis & Stall Proteksi\n• Stop-Mute-Sample (Matikan Motor/Fan)\n• Kontrol Servo Tilt & LED 5000K\n• Akuisisi SHT31, SEN0567, A02YYUW\n• Buzzer & LED Alert Fisik (Saat Offline)\n• Low-Power Mode Saat PLN Blackout",
+            "• Kendali Kecepatan Pelan <=0,1 m/s\n• Dead-Man's Switch 500 ms (Rem Darurat Otomatis)\n• Anti-Tabrak Otomatis & Stall Proteksi\n• Stop-Mute-Sample (Matikan Motor/Fan)\n• Kontrol Servo Tilt & LED 5000K\n• Akuisisi SHT31, SEN0567, A02YYUW\n• Buzzer & LED Alert Fisik (Saat Offline)\n• Low-Power Mode Saat PLN Blackout",
             fc="#FFFFFF", ec=EMERALD, title_color=EMERALD, lw=2.0, title_size=8.8, body_size=7.3)
 
     add_box(ax, 0.635, 0.665, 0.325, 0.178,
@@ -222,7 +222,7 @@ def make_fig4_workflow():
     ax1.text(1.275, 2.12, "DOCK", ha="center", va="center", fontsize=7.0, fontweight="bold", color="#FFFFFF", zorder=7)
 
     ax1.text(5.0, 0.68,
-             "Batas Jujur: Kecepatan 0,07-0,1 m/s | Dead-Man's Switch 500 ms | Fase lantai Hari ke-7 s.d. panen\n"
+             "Batasan: Kecepatan 0,07-0,1 m/s | Dead-Man's Switch 500 ms | Fase lantai Hari ke-7 s.d. panen\n"
              "(dinaikkan bertahap dengan kriteria berhenti; Dennis 2020, Marin 2024)",
              ha="center", va="center", fontsize=7.3, color=SLATE,
              bbox=dict(boxstyle="round,pad=0.3", fc="#F8FAFC", ec="#CBD5E1"))
@@ -294,7 +294,7 @@ def make_fig5_hardware_power():
     ax.set_ylim(0, 1)
     ax.axis("off")
 
-    ax.text(0.5, 0.955, "Komputasi & Daya BROVER untuk Satu Model CV Feses",
+    ax.text(0.5, 0.955, "Komputasi & Daya BROVER untuk Model CV Feses",
             ha="center", va="center", fontsize=15, fontweight="bold", color=NAVY)
     ax.text(0.5, 0.912, "Spesifikasi dari sumber resmi produsen; kecepatan inferensi diukur sendiri oleh tim, "
             "bukan dikutip dari dokumentasi pihak lain",
@@ -332,7 +332,7 @@ def make_fig5_hardware_power():
         ("Orange Pi 3B\n(dipilih)", "Rockchip RK3566\n4× Cortex-A55, hingga 1,8 GHz", "0,8 TOPS",
          "2/4/8 GB\nLPDDR4/4X", "Final: RKNN INT8, varian\n4 GB + modul eMMC"),
         ("Orange Pi 5", "Rockchip RK3588S\n4× A76 + 4× A55, hingga 2,4 GHz", "6 TOPS\n(INT4/INT8/INT16)",
-         "4/8/16 GB\nLPDDR4/4X", "Tidak dipilih: melebihi\nkebutuhan satu model"),
+         "4/8/16 GB\nLPDDR4/4X", "Tidak dipilih: melebihi\nkebutuhan model CV feses"),
         ("Luckfox Pico\nUltra", "Rockchip RV1106G3\n1× Cortex-A7", "1 TOPS (INT8)",
          "256 MB\nDDR3L", "Tidak dipilih: RAM 256 MB\nberisiko kehabisan memori"),
     ]
@@ -342,7 +342,7 @@ def make_fig5_hardware_power():
     ax.add_patch(FancyBboxPatch((0.03, y_end_a - 0.155), 0.56, 0.115,
                                 boxstyle="round,pad=0.004,rounding_size=0.008", fc="#F0FDFA", ec=TEAL, lw=1.0))
     ax.text(0.042, y_end_a - 0.097,
-            "BROVER hanya menjalankan satu detektor feses saat rover berhenti di titik zona. Orange Pi 3B (NPU 0,8 TOPS,\n"
+            "BROVER menjalankan detektor feses hanya saat rover berhenti di titik zona. Orange Pi 3B (NPU 0,8 TOPS,\n"
             "RAM 4 GB, slot eMMC) cukup untuk beban ini. Kecepatan INT8 di Orange Pi 3B diukur sendiri oleh tim; pengukuran\n"
             "FP32 vs INT8 di ONNX Runtime CPU dan RKNN NPU menjadi bagian TA Ketua Tim.",
             ha="left", va="center", fontsize=7.8, color=SLATE, linespacing=1.4)

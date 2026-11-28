@@ -166,11 +166,11 @@ def build_svg_4a() -> str:
 
     # Fixed zone stop markers (clean pills offset slightly to right/left so zero overlap!)
     zone_points = [
-        (x_a1, 515, "Zona A1", "Foto + T/RH/NH₃", "right"),
-        (x_a1, 315, "Zona A2", "Foto + T/RH/NH₃", "right"),
-        (x_a2, 315, "Zona B2", "Foto + T/RH/NH₃", "right"),
-        (x_a2, 622, "Zona B1", "Foto + T/RH/NH₃", "right"),
-        (x_a3, 420, "Zona C1", "Foto + T/RH/NH₃", "right"),
+        (x_a1, 515, "Zona A1", "Cek feses & udara", "right"),
+        (x_a1, 315, "Zona A2", "Cek feses & udara", "right"),
+        (x_a2, 315, "Zona B2", "Cek feses & udara", "right"),
+        (x_a2, 622, "Zona B1", "Cek feses & udara", "right"),
+        (x_a3, 420, "Zona C1", "Cek feses & udara", "right"),
     ]
     zones_svg = []
     for zx, zy, ztitle, zsub, side in zone_points:
@@ -178,7 +178,7 @@ def build_svg_4a() -> str:
         # Avoid colliding with Pan/Nipple lines: center pill directly around the dot cleanly!
         # Wait: width between x_a1 (253) and x_pan1 (374) is 121px! Placing a 132px box centered on zx (zx-66..zx+66)
         # gives 55px margin to both neighboring lines (121 - 66 = 55px -> ZERO collision!).
-        card_w = 138
+        card_w = 146
         cx_box = zx - card_w / 2
         zones_svg.append(f"""
         <g filter="url(#softShadow)">
@@ -461,9 +461,9 @@ def build_svg_4b() -> str:
     <rect x="{s1_x}" y="{py_in}" width="{s1_w}" height="{ph_in}" rx="14" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
     {bullet_item(s1_x + 14, py_in + 36, "Setup 1× Saat Chick-In", "Pilih bibit Cobb 500 / Ross 308", "untuk hitung umur otomatis", "#0D9488")}
     {bullet_item(s1_x + 14, py_in + 126, "Putaran Rover 2×/Hari", "Pagi & 15.00–16.00, berhenti", "di titik zona (0,07–0,1 m/s)", "#0D9488")}
-    {bullet_item(s1_x + 14, py_in + 216, "Foto Feses & Udara", "Kamera 45° + LED, suhu, RH,", "tren NH₃; Saku: foto HP", "#0D9488")}
+    {bullet_item(s1_x + 14, py_in + 216, "Foto Feses & Ukur Udara", "Kamera 45° + LED memotret feses;", "sensor ukur suhu, RH, tren NH₃", "#0D9488")}
     <rect x="{s1_x}" y="{cy_top + 506}" width="{s1_w}" height="32" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.4"/>
-    <text x="{xs[0] + cw / 2}" y="{cy_top + 526}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="700" fill="#0F766E">Rem Aman 500 ms  |  Tetap Jalan Offline</text>
+    <text x="{xs[0] + cw / 2}" y="{cy_top + 526}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="700" fill="#0F766E">Rem Darurat 500 ms  |  Tetap Jalan Offline</text>
     """
 
     # Stage 2 body
@@ -472,8 +472,8 @@ def build_svg_4b() -> str:
     stage2_body = f"""
     <rect x="{s2_x}" y="{py_in}" width="{s2_w}" height="{ph_in}" rx="14" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.4"/>
     {bullet_item(s2_x + 14, py_in + 36, "Cek Udara vs Umur Ayam", "Normal, Waspada, atau Bahaya", "vs Cobb 500 / Ross 308 + THI", "#7C3AED")}
-    {bullet_item(s2_x + 14, py_in + 126, "Prakiraan Cuaca Luar", "Hibrida BMKG + Open-Meteo", "antisipasi cekaman panas sore", "#7C3AED")}
-    {bullet_item(s2_x + 14, py_in + 216, "1 Model CV Feses (Edge)", "Tandai feses abnormal; foto", "Saku diproses di server", "#7C3AED")}
+    {bullet_item(s2_x + 14, py_in + 126, "Prakiraan Cuaca Luar", "BMKG, cadangan Open-Meteo,", "untuk antisipasi panas sore", "#7C3AED")}
+    {bullet_item(s2_x + 14, py_in + 216, "Model CV Feses di Rover", "Tandai feses tampak abnormal;", "foto HP Saku diproses di server", "#7C3AED")}
     <rect x="{s2_x}" y="{cy_top + 506}" width="{s2_w}" height="32" rx="16" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.4"/>
     <text x="{xs[1] + cw / 2}" y="{cy_top + 526}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="700" fill="#5B21B6">Evaluasi Objektif  |  Tanpa Skor 0-100</text>
     """
@@ -586,7 +586,7 @@ def build_svg_4b() -> str:
 
   <!-- ================= FOOTER ================= -->
   <rect x="36" y="706" width="1528" height="36" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="800" y="728.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.4" font-weight="600" fill="#475569">Tim Asprak (Teknologi Informasi ITS &amp; Biologi UNJ)  |  Standar Cobb 500 &amp; Ross 308, 1 Model CV Feses Apache-2.0, Cuaca BMKG + Open-Meteo &amp; Pedoman WOAH</text>
+  <text x="800" y="728.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.4" font-weight="600" fill="#475569">Tim Asprak (Teknologi Informasi ITS &amp; Biologi UNJ)  |  Acuan: standar umur Cobb 500 &amp; Ross 308 dan pedoman WOAH</text>
 </svg>
 """
     return svg

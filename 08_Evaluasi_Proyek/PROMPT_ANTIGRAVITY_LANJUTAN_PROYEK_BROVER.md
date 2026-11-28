@@ -53,9 +53,10 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
 - **Paket:**
   - **BROVER Saku:** Rp75 ribu per siklus, memakai foto HP.
   - **BROVER Kandang:** Rp750 ribu per siklus, minimal 6 siklus, satu unit untuk satu kandang.
-  - **Beli putus:** usulan Rp11,5 juta, masih menunggu konfirmasi.
-  - **Titik impas peternak:** Saku 2,1 sampai 3,3 ekor, Kandang 21 sampai 33 ekor per siklus.
-  - **Balik modal unit:** 14,1 siklus eceran, 11,6 siklus grosir.
+  - **Pembelian Unit:** Rp11,5 juta, sudah dikonfirmasi tim, termasuk *cloud* 6 siklus pertama. Dasar harganya ada di concept Bab 9.2 E.
+  - **Titik impas peternak:** Saku 2,1 sampai 3,4 ekor, Kandang 21 sampai 34 ekor per siklus, atau perbaikan FCR sekitar 0,004 pada kandang 10.000 ekor.
+  - **Balik modal unit:** 11,8 sampai 13,5 siklus eceran, 9,7 sampai 11,1 siklus grosir.
+  - **Setiap asumsi bisnis wajib punya dasar objektif** di Tabel Dasar Asumsi concept Bab 9.2 C, misalnya UMK, PMK 72/2023, dan laman harga resmi. Angka tanpa data ditulis sebagai rentang sensitivitas.
   - **HPP:** Rp8.180.000 eceran, Rp6.714.000 grosir.
   - Tanpa ROI. Sewa antarfarm jangka pendek dilarang.
 - **Status 28 November 2026:**
@@ -63,18 +64,19 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
   - Dasbor web versi awal sudah ada.
   - Model CV belum dilatih.
   - TKT sistem utuh 3. Target TKT 6 pada Februari 2027 dan TKT 7 pada Agustus 2027.
-- **Rencana pilot, belum ada kesepakatan:** Dinas Pangan dan Pertanian Kota Cimahi, dan peternakan broiler milik keluarga salah satu anggota.
+- **Rencana pilot:** komunikasi awal dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan broiler milik keluarga salah satu anggota sudah dilakukan. Izin foto Januari 2027, kesepakatan tertulis Februari 2027, LoI April 2027.
 
 ## 3. Yang Sudah Selesai, Jangan Diulang
-- **Concept:** 13 bab, sudah mencakup semua bagian template, dengan 85 rujukan Vancouver di Bab 12.
-- **Diagram:** 03 sampai 09 dirender ulang, termasuk 08b (jadwal 12 minggu) dan 09 (titik impas). Gambar lama ada di `06_Project_Concept_BROVER/assets/history/`.
+- **Concept:** 13 bab, sudah mencakup semua bagian template, dengan 96 rujukan Vancouver di Bab 12. Pembaruan 29 November 2026: bahasa alami, label sumber singkat, Tabel Dasar Asumsi, titik impas lewat FCR, dasar harga Pembelian Unit, proyeksi adopsi 3 tahun, dan rancangan evaluasi efek pilot.
+- **Draf proposal:** `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, dibangun dari `09_Proposal/sumber/PROPOSAL_SOURCE.md` dengan `python3 09_Proposal/sumber/build_proposal.py`. Semua bagian di bawah batas kata.
+- **Diagram:** 03 sampai 09 dirender ulang 29 November 2026. 08b memakai baris target akhir bulan tanpa kartu M1 sampai M3; 09 memuat titik impas lewat FCR. Gambar lama ada di `06_Project_Concept_BROVER/assets/history/`.
 - **Dokumen pendukung:** README, MEMORY, aturan agent, konteks tim, panduan IoT 3 tahap, TOP5, RCA beserta PDF-nya, peta fitur, dan evaluasi ulang. Semuanya sudah konsisten.
 
 ## 4. Pekerjaan Berikutnya, Urut Prioritas
 
 **A. Isi template proposal resmi (P0)**
-1. Buat draf markdown per bagian template di folder baru `09_Proposal/`. Bahan diambil dari subbab concept yang ditunjuk Bab 13.
-2. Patuhi batas kata:
+1. Draf markdown sudah ada di `09_Proposal/`. Tunggu tinjauan user, lalu ubah `sumber/PROPOSAL_SOURCE.md` dan bangun ulang.
+2. Tetap patuhi batas kata:
    - Executive Summary paling banyak 500 kata;
    - Substansi Inovasi paling banyak 1.000 kata;
    - Solusi paling banyak 500 kata;
@@ -96,7 +98,7 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
 3. Daftar periksa CV tim, pakta integritas, dan bukti Katsinov dengan ambang 80 persen per tahap. Rinciannya ada di akhir Bab 13.
 
 **C. Keputusan terbuka (tanyakan ke user, jangan putuskan sendiri)**
-1. Harga final beli putus.
+1. Rekam jejak setiap anggota untuk profil tim.
 2. Tipe kandang dan skala populasi peternakan mitra keluarga.
 3. Nasib berkas `*_tmp.html` TOP5 dan RCA, yang masih terlacak git.
 4. Data kontak pribadi perwakilan PT Zara di `01_Context_Memory/04_MITRA_PT_ZARA_PROPERTIFARM.md`, padahal repo ini publik. Tanyakan apakah perlu dihapus.
@@ -128,7 +130,7 @@ Urutan kerja:
    - Latih YOLOX, lalu ekspor ke ONNX. Setelah itu buat RKNN INT8 untuk Orange Pi 3B.
    - Laporkan akurasi terpisah untuk foto rover dan foto HP.
    - Jangan memakai Ultralytics, karena lisensinya AGPL.
-4. **Protokol set uji lokal** bersama Dr. drh. Atin: foto rover dan HP berpasangan, label dokter hewan, hitungan OPG, dan persetujuan peternak.
+4. **Protokol data uji lokal** bersama Dr. drh. Atin: foto rover dan HP berpasangan, label dokter hewan, hitungan OPG, dan persetujuan peternak.
 5. **Backend Golang + PostgreSQL** dan **dasbor Next.js PWA** dengan panel standar umur, tren harian, triase, dan laporan 1-klik.
 6. **Milestone:**
    - M1 akhir Desember;

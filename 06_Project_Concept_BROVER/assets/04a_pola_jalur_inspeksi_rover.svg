@@ -81,59 +81,59 @@
   <!-- Zone Markers & Finding Event -->
   
         <g filter="url(#softShadow)">
-          <rect x="184.0" y="491" width="138" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
-          <circle cx="204.0" cy="515" r="13" fill="#EDE9FE"/>
+          <rect x="180.0" y="491" width="146" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
+          <circle cx="200.0" cy="515" r="13" fill="#EDE9FE"/>
           
     <g fill="none" stroke="#7C3AED" stroke-width="1.9">
-      <circle cx="204.0" cy="515" r="7.2"/>
-      <circle cx="204.0" cy="515" r="2.6" fill="#7C3AED"/>
+      <circle cx="200.0" cy="515" r="7.2"/>
+      <circle cx="200.0" cy="515" r="2.6" fill="#7C3AED"/>
     </g>
-          <text x="223.0" y="511" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona A1</text>
-          <text x="223.0" y="528" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Foto + T/RH/NH₃</text>
+          <text x="219.0" y="511" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona A1</text>
+          <text x="219.0" y="528" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Cek feses &amp; udara</text>
         </g>
         <g filter="url(#softShadow)">
-          <rect x="184.0" y="291" width="138" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
-          <circle cx="204.0" cy="315" r="13" fill="#EDE9FE"/>
+          <rect x="180.0" y="291" width="146" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
+          <circle cx="200.0" cy="315" r="13" fill="#EDE9FE"/>
           
     <g fill="none" stroke="#7C3AED" stroke-width="1.9">
-      <circle cx="204.0" cy="315" r="7.2"/>
-      <circle cx="204.0" cy="315" r="2.6" fill="#7C3AED"/>
+      <circle cx="200.0" cy="315" r="7.2"/>
+      <circle cx="200.0" cy="315" r="2.6" fill="#7C3AED"/>
     </g>
-          <text x="223.0" y="311" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona A2</text>
-          <text x="223.0" y="328" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Foto + T/RH/NH₃</text>
+          <text x="219.0" y="311" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona A2</text>
+          <text x="219.0" y="328" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Cek feses &amp; udara</text>
         </g>
         <g filter="url(#softShadow)">
-          <rect x="426.0" y="291" width="138" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
-          <circle cx="446.0" cy="315" r="13" fill="#EDE9FE"/>
+          <rect x="422.0" y="291" width="146" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
+          <circle cx="442.0" cy="315" r="13" fill="#EDE9FE"/>
           
     <g fill="none" stroke="#7C3AED" stroke-width="1.9">
-      <circle cx="446.0" cy="315" r="7.2"/>
-      <circle cx="446.0" cy="315" r="2.6" fill="#7C3AED"/>
+      <circle cx="442.0" cy="315" r="7.2"/>
+      <circle cx="442.0" cy="315" r="2.6" fill="#7C3AED"/>
     </g>
-          <text x="465.0" y="311" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona B2</text>
-          <text x="465.0" y="328" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Foto + T/RH/NH₃</text>
+          <text x="461.0" y="311" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona B2</text>
+          <text x="461.0" y="328" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Cek feses &amp; udara</text>
         </g>
         <g filter="url(#softShadow)">
-          <rect x="426.0" y="598" width="138" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
-          <circle cx="446.0" cy="622" r="13" fill="#EDE9FE"/>
+          <rect x="422.0" y="598" width="146" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
+          <circle cx="442.0" cy="622" r="13" fill="#EDE9FE"/>
           
     <g fill="none" stroke="#7C3AED" stroke-width="1.9">
-      <circle cx="446.0" cy="622" r="7.2"/>
-      <circle cx="446.0" cy="622" r="2.6" fill="#7C3AED"/>
+      <circle cx="442.0" cy="622" r="7.2"/>
+      <circle cx="442.0" cy="622" r="2.6" fill="#7C3AED"/>
     </g>
-          <text x="465.0" y="618" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona B1</text>
-          <text x="465.0" y="635" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Foto + T/RH/NH₃</text>
+          <text x="461.0" y="618" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona B1</text>
+          <text x="461.0" y="635" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Cek feses &amp; udara</text>
         </g>
         <g filter="url(#softShadow)">
-          <rect x="660.0" y="396" width="138" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
-          <circle cx="680.0" cy="420" r="13" fill="#EDE9FE"/>
+          <rect x="656.0" y="396" width="146" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
+          <circle cx="676.0" cy="420" r="13" fill="#EDE9FE"/>
           
     <g fill="none" stroke="#7C3AED" stroke-width="1.9">
-      <circle cx="680.0" cy="420" r="7.2"/>
-      <circle cx="680.0" cy="420" r="2.6" fill="#7C3AED"/>
+      <circle cx="676.0" cy="420" r="7.2"/>
+      <circle cx="676.0" cy="420" r="2.6" fill="#7C3AED"/>
     </g>
-          <text x="699.0" y="416" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona C1</text>
-          <text x="699.0" y="433" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Foto + T/RH/NH₃</text>
+          <text x="695.0" y="416" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona C1</text>
+          <text x="695.0" y="433" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Cek feses &amp; udara</text>
         </g>
   
     <g filter="url(#softShadow)">

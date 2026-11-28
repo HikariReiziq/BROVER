@@ -110,7 +110,7 @@
       <circle cx="498.8" cy="400" r="12.5" fill="#0F766E"/>
       <text x="498.8" y="404.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">4</text>
       <text x="518.8" y="404" font-family="'Montserrat', sans-serif" font-size="12.4" font-weight="700" fill="#0F172A">Skrining Feses (CV)</text>
-      <text x="492.8" y="430" font-family="'Open Sans', sans-serif" font-size="11.4" fill="#475569">Kandang: di Orange Pi, luring</text>
+      <text x="492.8" y="430" font-family="'Open Sans', sans-serif" font-size="11.4" fill="#475569">Kandang: di Orange Pi, offline</text>
       <text x="492.8" y="448" font-family="'Open Sans', sans-serif" font-size="11.4" fill="#475569">Saku: antre, lalu ke server</text>
     </g>
 

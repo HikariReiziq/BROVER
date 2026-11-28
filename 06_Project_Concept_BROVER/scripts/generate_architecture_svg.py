@@ -367,7 +367,7 @@ def build_svg() -> str:
     autosync_pill, _ = pill(z2_in_x + z2_in_w - 92, 512, "AUTO-SYNC", bg="#DBEAFE", fg="#1E40AF", border="#93C5FD", font_size=9.2, mono=False, pad_x=8, height=21)
 
     # Role pills inside Zone 4 cards
-    farmer_pill, _ = pill(z4_in_x + 76, 232, "Aksi Cepat di Kandang", bg="#DCFCE7", fg="#166534", border="none", font_size=10.0, mono=False, pad_x=8, height=21)
+    farmer_pill, _ = pill(z4_in_x + 76, 232, "Tindakan di Kandang", bg="#DCFCE7", fg="#166534", border="none", font_size=10.0, mono=False, pad_x=8, height=21)
     vet_pill, _ = pill(z4_in_x + 76, 502, "Eskalasi Klinis 1-Klik", bg="#FFE4E6", fg="#9F1239", border="none", font_size=10.0, mono=False, pad_x=8, height=21)
 
     # Arrows between zones
@@ -463,7 +463,7 @@ def build_svg() -> str:
   <circle cx="{z1_in_x + 31}" cy="609" r="21" fill="#EDE9FE"/>
   {icon_ai_chip(z1_in_x + 31, 609, "#6D28D9")}
   <text x="{z1_in_x + 64}" y="603" font-family="'Montserrat', sans-serif" font-size="13" font-weight="700" fill="#4C1D95">Otak AI di Rover (Edge)</text>
-  <text x="{z1_in_x + 64}" y="622" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">1 detektor feses Apache-2.0 (INT8)</text>
+  <text x="{z1_in_x + 64}" y="622" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">Model CV feses Apache-2.0 (INT8)</text>
   <text x="{z1_in_x + 64}" y="638" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">berjalan tanpa internet kandang</text>
 
   <line x1="{z1_in_x + 16}" y1="655" x2="{z1_in_x + z1_in_w - 16}" y2="655" stroke="#E2E8F0" stroke-width="1.2"/>
@@ -471,7 +471,7 @@ def build_svg() -> str:
   <!-- Row B: Safety Brake -->
   <circle cx="{z1_in_x + 31}" cy="693" r="21" fill="#D1FAE5"/>
   {icon_shield_brake(z1_in_x + 31, 693, "#047857")}
-  <text x="{z1_in_x + 64}" y="687" font-family="'Montserrat', sans-serif" font-size="13" font-weight="700" fill="#065F46">Rem Aman Otomatis (500 ms)</text>
+  <text x="{z1_in_x + 64}" y="687" font-family="'Montserrat', sans-serif" font-size="13" font-weight="700" fill="#065F46">Rem Darurat Otomatis (500 ms)</text>
   <text x="{z1_in_x + 64}" y="706" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">Stop jika sinyal putus; sensor</text>
   <text x="{z1_in_x + 64}" y="722" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">jarak memperlambat laju rover</text>
 
@@ -596,7 +596,7 @@ def build_svg() -> str:
 
   <!-- ================= BOTTOM ATTRIBUTION FOOTER ================= -->
   <rect x="36" y="856" width="1528" height="44" rx="12" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.2"/>
-  <text x="800" y="882.5" text-anchor="middle" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.3" font-weight="600" fill="#475569">Tim Asprak (Teknologi Informasi ITS &amp; Biologi UNJ)  |  Multisensor + 1 Model CV Feses Apache-2.0, Edge-Cloud, Cuaca BMKG + Open-Meteo &amp; Standar Cobb 500 / Ross 308</text>
+  <text x="800" y="882.5" text-anchor="middle" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.3" font-weight="600" fill="#475569">Tim Asprak (Teknologi Informasi ITS &amp; Biologi UNJ)  |  Sensor udara + model CV feses di edge  |  Acuan: standar umur Cobb 500 &amp; Ross 308</text>
 </svg>
 """
     return svg

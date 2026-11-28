@@ -1,6 +1,6 @@
-# Evaluasi Ulang Proyek BROVER Setelah Sinkronisasi 28 November 2026
+# Evaluasi Ulang Proyek BROVER, Diperbarui 29 November 2026
 
-**Lingkup:** seluruh berkas aktif proyek BROVER milik Tim Asprak untuk Hackathon Deep Tech UNJ 2026 jalur D-FARM, setelah sinkronisasi terhadap keputusan final tim per 28 November 2026.
+**Lingkup:** seluruh berkas aktif proyek BROVER milik Tim Asprak untuk Hackathon Deep Tech UNJ 2026 jalur D-FARM, setelah sinkronisasi terhadap keputusan final tim per 28 November 2026 dan pembaruan 29 November 2026.
 
 **Acuan pembanding:** `08_Evaluasi_Proyek/EVALUASI_OBJEKTIF_BROVER.md` sebagai baseline. Berkas baseline tidak diubah.
 
@@ -18,9 +18,18 @@
 
 ## 1. Ringkasan Putusan dan Peta Prioritas
 
-**Putusan singkat:** dokumen inti BROVER sekarang konsisten satu sama lain. Berkas yang diperiksa: concept, README, MEMORY, aturan agent, konteks tim, peta fitur, panduan IoT, TOP5, RCA, dan seluruh diagram.
+**Pembaruan 29 November 2026:**
+- Bahasa concept dibuat lebih alami. Pembelian Unit menggantikan istilah lama, label sumber singkat menggantikan label buatan AI, dan istilah teknis bahasa Inggris seperti *computer vision* tetap ditulis miring tanpa diterjemahkan paksa.
+- Setiap asumsi bisnis kini punya dasar objektif di Tabel Dasar Asumsi concept Bab 9.2 C. Satu asumsi yang belum punya data, yaitu lama kunjungan perawatan 2 sampai 4 jam, ditulis sebagai rentang sensitivitas dan diukur saat pilot.
+- Harga Pembelian Unit Rp11,5 juta dikonfirmasi tim dan diberi dasar harga di Bab 9.2 E.
+- Titik impas lewat perbaikan FCR dan proyeksi adopsi 3 tahun ditambahkan di Bab 9.2 D dan 9.2 H.
+- Komunikasi awal dengan kedua calon mitra uji sudah dilakukan. Izin pengambilan foto ditargetkan Januari 2027 dan kesepakatan uji coba tertulis Februari 2027. Rancangan evaluasi efek ditambahkan di Bab 9.6.
+- Diagram disederhanakan. Kartu M1 sampai M3 di Gambar 08b diganti baris target akhir bulan.
+- Draf proposal disusun di `09_Proposal/PROPOSAL_BROVER_DRAFT.md`.
 
-Isinya sama untuk judul, empat fitur, satu model CV feses, dua paket langganan, angka BOM dan HPP, titik impas, jadwal rover, dan status TKT. Skema lama tidak lagi muncul sebagai klaim BROVER, yaitu:
+**Putusan singkat:** dokumen inti BROVER konsisten satu sama lain. Berkas yang diperiksa: concept, README, MEMORY, aturan agent, konteks tim, peta fitur, panduan IoT, TOP5, RCA, dan seluruh diagram.
+
+Isinya sama untuk judul, empat fitur, model CV feses, dua paket langganan dan Pembelian Unit, angka BOM dan HPP, titik impas, jadwal rover, dan status TKT. Skema lama tidak lagi muncul sebagai klaim BROVER, yaitu:
 - *Multi-Modal AI*;
 - audio;
 - Model fisik ayam;
@@ -30,20 +39,21 @@ Isinya sama untuk judul, empat fitur, satu model CV feses, dua paket langganan, 
 
 Kelemahan terbesar yang tersisa bukan lagi soal dokumen, tetapi soal bukti lapangan:
 - model CV feses belum dilatih;
-- set uji lokal feses broiler di atas sekam belum ada;
-- pilot belum disepakati tertulis;
-- harga beli putus masih usulan.
+- data uji lokal feses broiler di atas sekam belum ada;
+- kesepakatan uji coba belum ditandatangani, dengan target Februari 2027;
+- efek BROVER terhadap deplesi dan FCR belum diukur.
 
 | No | Sisa Masalah | Rubrik Terdampak | Prioritas | Tindakan |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | Model CV feses belum dilatih dan set uji lokal belum ada, sehingga akurasi belum bisa diklaim | Kelayakan Teknis 20 persen | P0 | Latih detektor Apache-2.0 *baseline* sebelum M1 dan kumpulkan foto rover dan HP berpasangan sebelum M2 |
-| 2 | Kesepakatan uji lapangan dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan keluarga anggota belum tertulis | Relevansi 25 persen, Bisnis 15 persen | P0 | Surat persetujuan atau LoI paling lambat Business Matching April 2027 |
-| 3 | Pengaruh BROVER terhadap kematian dan FCR belum diukur, sehingga titik impas masih hipotesis | Bisnis 15 persen | P1 | Jalankan metrik pilot Bab 9.6 concept |
-| 4 | Harga beli putus Rp11,5 juta belum dikonfirmasi tim | Bisnis 15 persen | P1 | Keputusan tim sebelum *pitch deck* |
+| 1 | Model CV feses belum dilatih dan data uji lokal belum ada, sehingga akurasi belum bisa diklaim | Kelayakan Teknis 20 persen | P0 | Latih detektor Apache-2.0 *baseline* sebelum M1 dan kumpulkan foto rover dan HP berpasangan sebelum M2 |
+| 2 | Kesepakatan uji coba dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan keluarga anggota belum ditandatangani, walau komunikasi awal sudah dilakukan | Relevansi 25 persen, Bisnis 15 persen | P0 | Draf surat Desember 2026, kunjungan dan izin foto Januari 2027, tanda tangan Februari 2027 |
+| 3 | Pengaruh BROVER terhadap kematian dan FCR belum diukur, sehingga titik impas masih hipotesis | Bisnis 15 persen | P1 | Jalankan rancangan evaluasi efek Bab 9.6: pembanding RHPP 3 sampai 6 siklus sebelumnya, luaran deplesi dan FCR, aturan keputusan terhadap titik impas |
+| 4 | Lama kunjungan perawatan 2 sampai 4 jam belum punya data | Bisnis 15 persen | P2 | Catat lama kunjungan saat pilot lalu perbarui biaya variabel |
 | 5 | `SEN0567` belum dikalibrasi dan aturan RH di atas 70 persen belum tertulis | Kelayakan Teknis 20 persen | P1 | Kalibrasi terhadap alat acuan dan aturan tertulis bersama Dr. drh. Atin Supiyani, M.Si. |
 | 6 | Respons ayam terhadap rover pada akhir siklus belum diuji di kandang tropis | Kelayakan Teknis 20 persen | P1 | Sesi pendek dengan kriteria berhenti dan pencatatan sentuhan |
-| 7 | Jalur BROVER Saku bergantung pada akurasi foto HP | Kelayakan Teknis 20 persen, Bisnis 15 persen | P1 | Gerbang peluncuran Saku berbasis akurasi per sumber foto |
+| 7 | Jalur BROVER Saku bergantung pada akurasi foto HP | Kelayakan Teknis 20 persen, Bisnis 15 persen | P1 | Syarat sebelum BROVER Saku dirilis berbasis akurasi per sumber foto |
 | 8 | Beban kerja dua anggota *Hacker* tetap tinggi walau lingkup dipangkas | Tim 10 persen | P1 | Jadwal 12 minggu Bab 9.7 dipantau mingguan |
+| 9 | Rekam jejak anggota belum tertulis di profil tim | Tim 10 persen | P1 | Kirim data prestasi, publikasi, dan proyek setiap anggota |
 
 ---
 
@@ -70,7 +80,7 @@ Kelemahan terbesar yang tersisa bukan lagi soal dokumen, tetapi soal bukti lapan
 | 9 | `SEN0567` kualitatif dibandingkan dengan ambang ppm | Selesai | Concept Bab 4 dan risiko R04 menampilkan tren per zona pada jam yang sama. Kalibrasi terhadap alat acuan dilakukan saat pilot. |
 | 10 | Keselarasan mitra lemah | Selesai | Concept Bab 2 dan BMC Bab 9.1 menempatkan PT Zara sebagai calon mitra *bundling* dan pendukung pemantauan kesehatan dan lingkungan. PT Edura menjadi dukungan *in-kind* perakitan. |
 | 11 | Indikator air, pakan, dan mortalitas harian hanya opsional | Selesai | Fitur F4 memuat tren harian deplesi, pakan, dan air dari catatan ABK. Lihat concept Bab 4 dan Gambar 04c. |
-| 12 | Beban kerja dua anggota *Hacker* terlalu besar | Sebagian | Lingkup dipangkas menjadi satu model, audio dihapus, dan jalur Saku dibangun setelah inferensi rover berjalan. Penanggung jawab per minggu ada di Bab 9.7. Risiko tetap ada. |
+| 12 | Beban kerja dua anggota *Hacker* terlalu besar | Sebagian | Lingkup dipangkas menjadi model CV feses saja, audio dihapus, dan jalur Saku dibangun setelah inferensi rover berjalan. Penanggung jawab per minggu ada di Bab 9.7. Risiko tetap ada. |
 
 ### 2.2 Delapan Belas Rekomendasi
 
@@ -85,12 +95,12 @@ Kelemahan terbesar yang tersisa bukan lagi soal dokumen, tetapi soal bukti lapan
 | 7 | Rumuskan ulang keselarasan mitra | Selesai | Concept Bab 2 dan Bab 9.1 |
 | 8 | Ganti tautan akar API BMKG | Selesai | Concept Bab 12 entri 73 memakai endpoint adm4 |
 | 9 | Putuskan bentuk platform dengan data uji | Sebagian | Keputusan sudah ditulis: rover dengan dok dan mode stasiun. Data uji lapangan menunggu pilot. |
-| 10 | Kumpulkan set uji lokal berlabel dokter hewan | Belum | Direncanakan di Bab 9.7 baris 7 dan milestone M2 |
+| 10 | Kumpulkan data uji lokal berlabel dokter hewan | Belum | Direncanakan di Bab 9.7 baris 7 dan milestone M2 |
 | 11 | Panel tren air, pakan, dan deplesi | Sebagian | Sudah masuk rancangan F4; implementasi menunggu dasbor Tahap 2 |
 | 12 | Aturan RH di atas 70 persen dan tren amonia | Sebagian | Tren amonia per zona sudah dirancang; aturan RH tropis belum tertulis |
 | 13 | Validasi tabel Ross 308 | Selesai | Tabel Bab 4.2 dikoreksi terhadap dokumen Aviagen. Hari 3 menjadi 102 g, batas bawah tanpa dasar dihapus, dan nilai 1.675 g yang ternyata milik Cobb dipindahkan. |
 | 14 | Detektor Apache-2.0 dan syarat `rknn-toolkit2` | Selesai | Concept Bab 5 dan Bab 11 tabel C; syarat lisensi `rknn-toolkit2` dicatat untuk dibaca sebelum komersialisasi |
-| 15 | Sederhanakan arsitektur | Sebagian | Satu model dan pustaka audio dihapus; jalur Saku ditunda sampai inferensi rover berjalan |
+| 15 | Sederhanakan arsitektur | Sebagian | Model fisik ayam dan pustaka audio dihapus; jalur Saku ditunda sampai inferensi rover berjalan |
 | 16 | Riset mikrofon tetap | Tetap P2 | Pengembangan lanjutan Bab 9.5 D |
 | 17 | Kaji rel gantung | Tetap P2 | Pengembangan lanjutan Bab 9.5 D |
 | 18 | Ukur waktu tunggu skrining sebelum memakai kata dini | Tetap P2 | Metrik pilot Bab 9.6 |
@@ -104,11 +114,11 @@ Kelemahan terbesar yang tersisa bukan lagi soal dokumen, tetapi soal bukti lapan
 | Judul | Sistem Inspeksi Multisensor Berbasis AI dan *Edge-Cloud* untuk Skrining Gejala Penyakit serta Pemantauan Mikroklimat Kandang Ayam Broiler | `README.md`, `MEMORY.md`, aturan agent, `01_TEAM_AND_CONSTRAINTS.md` | Sama |
 | Fitur | F1 rover, F2 mikroklimat dengan mode stasiun, F3 CV feses, F4 dasbor | Diagram 03, 04a, 04b, 04c, panduan IoT 01 sampai 03, peta fitur | Sama |
 | BOM dan HPP | 18 item, HPP Rp8.180.000 eceran dan Rp6.714.000 grosir | Concept Bab 8.2, 9.1, 9.2 C, `MEMORY.md`, Gambar 07 | Sama |
-| Harga paket | Saku Rp75.000, Kandang Rp750.000 per siklus, usulan beli putus Rp11,5 juta | Concept Bab 9.1 dan 9.2, `MEMORY.md`, aturan agent, Gambar 07 dan 09 | Sama |
+| Harga paket | Saku Rp75.000, Kandang Rp750.000 per siklus, Pembelian Unit Rp11,5 juta | Concept Bab 9.1 dan 9.2, `MEMORY.md`, aturan agent, Gambar 07 dan 09 | Sama |
 | Titik impas | Kandang 21 sampai 33 ekor, Saku 2,1 sampai 3,3 ekor | Concept Bab 9.2 D dan Bab 10, `MEMORY.md`, Gambar 07 dan 09 | Sama setelah koreksi Saku |
 | Jadwal rover | Hari ke-7 sampai panen, 2 putaran per hari, 0,07 sampai 0,1 m/s | Concept Bab 6, panduan IoT 01 sampai 03, Gambar 04a dan 04b | Sama |
-| Dataset | Zenodo 4628934 berlabel YOLO, Zenodo 5801834 berlabel PCR, Mendeley 8pnbzpt2k9, set uji lokal | Concept Bab 11, panduan IoT 02 dan 03 | Sama |
-| Model | Satu detektor Apache-2.0, RKNN INT8 di *edge*, ONNX di server | Concept Bab 5, `MEMORY.md`, panduan IoT 02 dan 03, Gambar 03 dan 05 | Sama |
+| Dataset | Zenodo 4628934 berlabel YOLO, Zenodo 5801834 berlabel PCR, Mendeley 8pnbzpt2k9, data uji lokal | Concept Bab 11, panduan IoT 02 dan 03 | Sama |
+| Model | Detektor Apache-2.0, RKNN INT8 di *edge*, ONNX di server | Concept Bab 5, `MEMORY.md`, panduan IoT 02 dan 03, Gambar 03 dan 05 | Sama |
 | TKT | Sistem utuh TKT 3, target 6 akhir *bootcamp* dan 7 akhir program | Concept Bab 9.5 A, `MEMORY.md`, Gambar 06 | Sama |
 | Jadwal 3 bulan | 14 baris kegiatan, M1 sampai M3 | Concept Bab 9.7, Gambar 08b, tugas Desember sampai Februari di Gambar 08 | Sama |
 | Rujukan | 85 entri Vancouver di Bab 12, sitasi teks nama dan tahun | Concept Bab 12 | Lengkap |
@@ -134,13 +144,13 @@ Kelemahan terbesar yang tersisa bukan lagi soal dokumen, tetapi soal bukti lapan
 | BROVER | Nama merek. Kepanjangannya hanya ditulis di bagian filosofi. | Cocok |
 | Sistem Inspeksi | Rover berhenti di titik zona tetap dua kali sehari; BROVER Saku memakai foto HP | Cocok |
 | Multisensor | Kamera, `SHT31`, `SEN0567`, sensor jarak, dan `INA219` pada satu platform. Istilah ini dipilih sesuai taksonomi [Baltrušaitis dkk. 2019](https://doi.org/10.1109/TPAMI.2018.2798607), karena AI hanya memakai satu modalitas, yaitu citra. | Cocok |
-| Berbasis AI | Satu detektor CV feses berlisensi Apache-2.0 | Cocok, dengan klaim akurasi menunggu set uji lokal |
+| Berbasis AI | Detektor CV feses berlisensi Apache-2.0 | Cocok, dengan klaim akurasi menunggu data uji lokal |
 | *Edge-Cloud* | Inferensi BROVER Kandang di `Orange Pi 3B`; BROVER Saku dan sinkronisasi data di server pusat | Cocok |
 | Skrining Gejala Penyakit | CV feses dan ceklis gejala pernapasan ABK, diakhiri triase tiga tombol oleh manusia | Cocok; tidak ada klaim diagnosis |
 | Pemantauan Mikroklimat | Suhu, RH, dan tren amonia setinggi ayam terhadap standar umur Cobb dan Ross, ditambah mode stasiun di dok | Cocok |
-| Kandang Ayam Broiler | Standar Cobb 500 dan Ross 308; data publik feses bukan broiler, sehingga set uji lokal wajib | Cocok, dengan catatan data |
+| Kandang Ayam Broiler | Standar Cobb 500 dan Ross 308; data publik feses bukan broiler, sehingga data uji lokal wajib | Cocok, dengan catatan data |
 
-**Catatan jujur:** kata multisensor dan *edge* berlaku penuh untuk BROVER Kandang. BROVER Saku adalah varian paket tanpa sensor rover, dan inferensinya berjalan di server. Judul menggambarkan sistem utuh. Batasan Saku dijelaskan di matriks paket concept Bab 4.
+**Catatan:** kata multisensor dan *edge* berlaku penuh untuk BROVER Kandang. BROVER Saku adalah varian paket tanpa sensor rover, dan inferensinya berjalan di server. Judul menggambarkan sistem utuh. Batasan Saku dijelaskan di matriks paket concept Bab 4.
 
 ---
 
@@ -152,7 +162,7 @@ Kelemahan terbesar yang tersisa bukan lagi soal dokumen, tetapi soal bukti lapan
 | F1 Kamera | Satu kamera pada servo dua posisi cukup karena foto diambil saat berhenti | Keputusan rekayasa dengan alasan tertulis di concept Bab 8.1 | Masuk akal. Ketahanan servo di kandang belum diuji. |
 | F2 Udara | `SEN0567` adalah indikator tren kualitatif | [Wiki DFRobot SEN0567](https://wiki.dfrobot.com/sen0567/) menulis *qualitative only* | Klaim sesuai sumber |
 | F2 Standar umur | Suhu dan RH dibandingkan dengan tabel umur | [Panduan Cobb 2021](https://www.cobbgenetics.com/assets/Cobb-Files/Broiler-Guide_English-2021-min.pdf); tabel Ross dikoreksi terhadap dokumen Aviagen | Cukup. Aturan RH tropis di atas 70 persen masih harus disusun. |
-| F3 CV feses | Skrining feses abnormal dari foto rover dan HP | Data latih [Zenodo 4628934](https://zenodo.org/records/4628934) dan uji [Zenodo 5801834](https://zenodo.org/records/5801834). Sumber datanya ayam petelur, persilangan, dan lokal di Tanzania menurut [Machuve dkk. 2022](https://doi.org/10.3389/frai.2022.733345). Penurunan akurasi lintas domain terlihat di [Henomaly](https://github.com/RishitRai/Henomaly). | Belum ada bukti akurasi untuk broiler di atas sekam. Klaim dibatasi pada skrining sampai set uji lokal tersedia. |
+| F3 CV feses | Skrining feses abnormal dari foto rover dan HP | Data latih [Zenodo 4628934](https://zenodo.org/records/4628934) dan uji [Zenodo 5801834](https://zenodo.org/records/5801834). Sumber datanya ayam petelur, persilangan, dan lokal di Tanzania menurut [Machuve dkk. 2022](https://doi.org/10.3389/frai.2022.733345). Penurunan akurasi lintas domain terlihat di [Henomaly](https://github.com/RishitRai/Henomaly). | Belum ada bukti akurasi untuk broiler di atas sekam. Klaim dibatasi pada skrining sampai data uji lokal tersedia. |
 | F4 Dasbor | Tren air, pakan, dan deplesi sebagai tanda masalah | Penurunan mendadak konsumsi air dapat menandakan masalah menurut [Edge dkk. 2025](https://doi.org/10.1016/j.japr.2024.100511); pola tiga tombol dari [aremyhens.fit](https://aremyhens.fit/) tanpa meniru skor 0 sampai 100 | Cukup sebagai dasar desain |
 | F4 Cuaca | Cuaca luar dari BMKG tingkat desa dengan cadangan Open-Meteo | [Endpoint BMKG adm4](https://api.bmkg.go.id/publik/prakiraan-cuaca?adm4=31.71.03.1001) mengembalikan JSON prakiraan | Klaim sesuai sumber |
 
@@ -162,37 +172,47 @@ Kelemahan terbesar yang tersisa bukan lagi soal dokumen, tetapi soal bukti lapan
 
 1. **Riset harga paket:** harga berbasis biaya tim dan titik impas peternak, karena pembanding tidak menayangkan harga publik. Contohnya BroilerX, yang laman harganya tidak memuat angka saat diakses 28 November 2026.
 
-   Sumber harga ayam hidup:
+   Sumber harga ayam hidup dan pakan:
    - batas bawah Rp19.500 per kg mulai 15 Juli 2026 menurut [detikFinance 7 Juli 2026](https://finance.detik.com/berita-ekonomi-bisnis/d-8562724/alasan-harga-ayam-di-peternak-dipatok-paling-murah-rp-19-500-kg);
    - harga acuan Rp25.000 per kg menurut [Perbadan 6 Tahun 2024](https://peraturan.go.id/files/peraturan-bapanas-no-6-tahun-2024.pdf);
-   - kondisi harga di bawah HPP peternak menurut [detikFinance 4 Oktober 2026](https://finance.detik.com/berita-ekonomi-bisnis/d-8691259/harga-ayam-di-kandang-anjlok-lagi).
+   - kondisi harga di bawah HPP peternak menurut [detikFinance 4 Oktober 2026](https://finance.detik.com/berita-ekonomi-bisnis/d-8691259/harga-ayam-di-kandang-anjlok-lagi);
+   - harga pakan Rp7.882 sampai 9.754 per kg dari simulasi GPMT menurut [Kontan 19 September 2026](https://industri.kontan.co.id/news/harga-pakan-naik-peternak-ayam-hadapi-tekanan-margin).
+2. **Tabel Dasar Asumsi concept Bab 9.2 C:** setiap asumsi biaya kini bersumber.
+   - lama siklus 37 sampai 49 hari dari umur panen di kandang Indonesia ditambah istirahat kandang 10 sampai 14 hari menurut [Ross Broiler Management Handbook](https://aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-Handbook-EN.pdf);
+   - umur ekonomis 4 tahun dari Kelompok 1 [PMK 72 Tahun 2023](https://jdih.kemenkeu.go.id/api/download/46cededa-86ae-4cc9-93e5-b6bef8892074/2023pmkeuangan072.pdf);
+   - upah teknisi Rp23.645 per jam dari UMK Kota Cimahi 2026 menurut [Hukumonline](https://www.hukumonline.com/berita/a/ump-dan-umk-jabar-2026-lt695805af72d43) dibagi 173 sesuai [PP 35 Tahun 2021](https://peraturan.go.id/files3/pp-no-35-tahun-2021_asli.pdf);
+   - BBM Rp7.300 per kunjungan 40 km dari harga Pertalite menurut [RCTI+](https://www.rctiplus.com/news/detail/inews/5520365/daftar-harga-bbm-pertamina-19-november-2026-di-spbu-seluruh-indonesia) dan konsumsi Honda BeAT 60,6 km per liter WMTC menurut [detikOto](https://oto.detik.com/motor/d-7372757/spesifikasi-honda-beat-baru-pakai-keyless-konsumsi-bbm-60-km-l), dipakai 55 km per liter agar konservatif;
+   - server Rp139.000 per bulan menurut [Biznet Gio NEO Lite](https://www.biznetgio.com/product/neo-lite);
+   - stopkontak dok disediakan peternak sebagai syarat pemasangan.
 
-   Biaya server mengacu pada [Biznet Gio NEO Lite](https://www.biznetgio.com/product/neo-lite).
-2. **Titik impas per paket:** nilai satu ekor terselamatkan Rp22.700 sampai Rp36.200, yaitu pendapatan panen dikurangi sisa pakan. FCR fase *grower* sampai *finisher* 1,61 dan deplesi normal mengacu pada [Zulfan dkk. 2025](https://doi.org/10.4025/actascianimsci.v48i1.74435).
+   Lama kunjungan 2 sampai 4 jam belum punya data dan ditulis sebagai rentang sensitivitas.
+3. **Titik impas per paket:** nilai satu ekor terselamatkan Rp22.100 sampai Rp36.400, yaitu pendapatan panen dikurangi sisa pakan. FCR fase *grower* sampai *finisher* 1,61 dan deplesi normal mengacu pada [Zulfan dkk. 2025](https://doi.org/10.4025/actascianimsci.v48i1.74435).
 
    Hasilnya:
-   - BROVER Kandang: 21 sampai 33 ekor per siklus, atau 4,2 sampai 13,4 persen dari kematian normal kandang tertutup 10.000 sampai 20.000 ekor;
-   - BROVER Saku: 2,1 sampai 3,3 ekor per siklus.
+   - BROVER Kandang: 21 sampai 34 ekor per siklus, atau 4,2 sampai 13,7 persen dari kematian normal kandang tertutup 10.000 sampai 20.000 ekor;
+   - BROVER Saku: 2,1 sampai 3,4 ekor per siklus;
+   - lewat FCR: BROVER Kandang impas bila FCR turun 0,004 sampai 0,005 pada kandang 10.000 ekor, sedangkan selisih FCR kandang tertutup dan terbuka di Indonesia 0,21.
 
-   Sensitivitas terhadap harga ayam hidup dan bobot panen ada di concept Bab 9.2 D.
-3. **Lama balik modal unit rover:**
-   - 14,1 siklus untuk unit eceran dan 11,6 siklus untuk unit grosir;
-   - kontribusi sekitar Rp578.900 per siklus;
-   - asumsi dukungan teknis, umur alat, dan pembagi server diberi label `ASUMSI TIM`;
-   - pajak dan margin kanal belum dihitung dan sudah dicatat jujur di concept.
-4. **Konsistensi kedua paket:** nama, isi, harga, dan cara tagih sama di beberapa tempat:
-   - concept Bab 9.1 BMC, 9.2 A, dan Bab 10;
-   - `MEMORY.md` dan aturan agent;
-   - Gambar 07 dan 09.
-
-   Penagihan per siklus beralasan karena RHPP kemitraan terbit 3 sampai 7 hari setelah panen menurut [Amam dan Harsita 2024](https://ejournal.uin-suska.ac.id/index.php/peternakan/article/view/21188).
-5. **Protokol pemindahan unit:** delapan langkah di concept Bab 9.2 G berdasar sumber berikut:
+   Mekanismenya didukung jurnal, misalnya biaya koksidiosis menurut [Blake dkk. 2020](https://doi.org/10.1186/s13567-020-00837-2), tetapi efek BROVER sendiri baru diukur saat pilot.
+4. **Lama balik modal unit rover:**
+   - 11,8 sampai 13,5 siklus untuk unit eceran dan 9,7 sampai 11,1 siklus untuk unit grosir;
+   - kontribusi Rp607.100 sampai 691.000 per siklus;
+   - modal kembali jauh sebelum umur ekonomis 4 tahun, yaitu 30 sampai 39 siklus;
+   - pajak, iuran BPJS pemberi kerja, dan margin kanal belum dihitung dan tercatat di concept.
+5. **Pembelian Unit Rp11,5 juta:** dikonfirmasi tim. Dasarnya:
+   - batas bawah biaya Rp8,5 sampai 9,4 juta, sehingga margin 19 sampai 26 persen pada HPP eceran;
+   - total langganan sepanjang umur alat Rp22,5 sampai 29,3 juta;
+   - cicilan KUR 6 persen efektif tenor 36 bulan Rp349.000 per bulan menurut [Kontan 27 Januari 2026](https://nasional.kontan.co.id/news/pemerintah-gelontorkan-penyaluran-kredit-program-rp-332-triliun-pada-2026);
+   - pembanding alat ukur amonia genggam Rp2.750.000 di [Tokopedia](https://www.tokopedia.com/dc-motor-shop/smart-sensor-ar8500-ammonia-monitor-gas-detector-alat-ukur-amonia-nh3) dan Octopus XO setara Rp402,7 sampai 684,7 juta dengan kurs [ECB](https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.IDR.EUR.SP00.A).
+6. **Proyeksi adopsi 3 tahun:** 2 unit pilot pada 2027; 8 sampai 11 unit pada 2028 bila LoI PT Zara terwujud; 10 sampai 15 unit pada 2029, yaitu jumlah minimal agar biaya tetap satu teknisi dan server tertutup. Angka 15 unit setara 0,29 persen produksi Jawa Barat per siklus, di bawah porsi *innovators* 2,5 persen.
+7. **Konsistensi kedua paket:** nama, isi, harga, dan cara tagih sama di concept Bab 9.1, 9.2, dan Bab 10, `MEMORY.md`, aturan agent, serta Gambar 07 dan 09. Penagihan per siklus beralasan karena RHPP kemitraan terbit 3 sampai 7 hari setelah panen menurut [Amam dan Harsita 2024](https://ejournal.uin-suska.ac.id/index.php/peternakan/article/view/21188).
+8. **Protokol pemindahan unit:** delapan langkah di concept Bab 9.2 G berdasar sumber berikut:
    - [WOAH Terrestrial Code](https://www.woah.org/en/what-we-do/standards/codes-and-manuals/terrestrial-code-online-access/) Bab 6.5: peralatan dibersihkan, didisinfeksi, dan dicatat;
    - [Hansson dkk. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12414267/): pembersihan bahan organik sebelum disinfeksi;
    - [Zhao dkk. 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11416347/): disinfektan berdaya rendah hampir tidak efektif terhadap ookista koksidia.
 
    Sewa antarfarm jangka pendek tetap dilarang.
-6. **Catatan risiko bisnis:** modal armada langganan Rp6,7 sampai 8,2 juta per unit di muka adalah risiko terbesar tim. Opsi beli putus untuk mitra B2B mengurangi risiko ini, tetapi harganya masih menunggu konfirmasi.
+9. **Catatan risiko bisnis:** modal armada langganan Rp6,7 sampai 8,2 juta per unit di muka tetap risiko terbesar tim. Pembelian Unit untuk mitra B2B mengubah kebutuhan modal itu menjadi pendapatan di muka.
 
 ---
 
@@ -200,19 +220,21 @@ Kelemahan terbesar yang tersisa bukan lagi soal dokumen, tetapi soal bukti lapan
 
 | Kriteria | Bobot | Kekuatan | Kelemahan | Kesiapan |
 | :--- | :-: | :--- | :--- | :-: |
-| Kebaruan | 30 persen | Kombinasi rover kecil, mode stasiun di dok, CV feses berstandar, dan standar umur dengan pembanding SOTA yang jujur, yaitu [AvianAlert](https://github.com/farhan-439/avian_alert), [Talingan](https://github.com/FadhlanHawali/Talingan-Android), dan [Octopus XO](https://www.octopusbiosafety.com/en/faq/xo-en/) | Tiap komponen sudah ada di tempat lain; kebaruannya ada di integrasi untuk kandang Indonesia | Sedang |
-| Relevansi | 25 persen | Data masalah Indonesia terverifikasi, misalnya [Wilcox dkk. 2025](https://doi.org/10.1017/awf.2025.10052) dan [Anwar Sani dkk. 2025](https://doi.org/10.1016/j.psj.2025.106010) | Mitra uji belum menandatangani kesepakatan | Sedang |
-| Kelayakan Teknis | 20 persen | Rover Tahap 1 lulus uji jalan dan rem 500 ms; jadwal 12 minggu rinci | Model dan data lokal belum ada | Sedang |
-| Bisnis | 15 persen | Dua paket, titik impas, dan balik modal dengan asumsi berlabel | Harga belum diuji ke peternak; efek belum terukur | Sedang |
-| Tim | 10 persen | Empat TI ITS dan satu dokter hewan UNJ dengan peran jelas | Beban kerja dua anggota *Hacker* | Baik |
+| Kebaruan | 30 persen | Kombinasi rover kecil, mode stasiun di dok, CV feses berstandar, dan standar umur dengan pembanding SOTA yang terbuka, yaitu [AvianAlert](https://github.com/farhan-439/avian_alert), [Talingan](https://github.com/FadhlanHawali/Talingan-Android), dan [Octopus XO](https://www.octopusbiosafety.com/en/faq/xo-en/) | Tiap komponen sudah ada di tempat lain; kebaruannya ada di integrasi untuk kandang Indonesia | Sedang |
+| Relevansi | 25 persen | Data masalah Indonesia terverifikasi, misalnya [Wilcox dkk. 2025](https://doi.org/10.1017/awf.2025.10052) dan [Anwar Sani dkk. 2025](https://doi.org/10.1016/j.psj.2025.106010); tabel kebutuhan mitra terhadap fitur di Bab 2 | Kesepakatan uji coba baru ditargetkan Februari 2027 | Sedang |
+| Kelayakan Teknis | 20 persen | Rover Tahap 1 lulus uji jalan dan rem 500 ms; jadwal 12 minggu rinci dengan target akhir bulan | Model dan data lokal belum ada | Sedang |
+| Bisnis | 15 persen | Dua paket dan Pembelian Unit, titik impas lewat kematian dan FCR, Tabel Dasar Asumsi bersumber, dan proyeksi adopsi 3 tahun | Harga belum diuji ke peternak; efek belum terukur | Sedang sampai baik |
+| Tim | 10 persen | Empat TI ITS dan satu dokter hewan UNJ dengan peran jelas dan komitmen kehadiran | Rekam jejak belum tertulis; beban kerja dua anggota *Hacker* | Sedang |
 
-| Serangan Juri | Jawaban Jujur yang Disiapkan |
+| Serangan Juri | Jawaban yang Disiapkan |
 | :--- | :--- |
-| Dataset feses publik bukan broiler | Benar. Karena itu set uji lokal foto rover dan HP berpasangan berlabel dokter hewan menjadi syarat klaim akurasi, dan akurasi dilaporkan per sumber foto. |
+| Dataset feses publik bukan broiler | Benar. Karena itu data uji lokal foto rover dan HP berpasangan berlabel dokter hewan menjadi syarat klaim akurasi, dan akurasi dilaporkan per sumber foto. |
 | Mengapa rover, bukan CCTV | Foto feses perlu jarak dekat dan cahaya seragam di lantai, dan sensor perlu setinggi ayam di banyak zona. Di luar putaran, rover tetap mengukur udara dari dok. |
 | Ayam terganggu oleh rover | Operasi mulai hari ke-7, kecepatan 0,07 sampai 0,1 m/s, dan ada kriteria berhenti sesi. Robot serupa sudah diuji sepanjang siklus oleh [Dennis dkk. 2020](https://doi.org/10.1080/00071668.2020.1759785) dan [Marin dkk. 2024](https://doi.org/10.1016/j.psj.2024.103710). |
 | Sensor amonia murah tidak akurat | Ditampilkan sebagai tren kualitatif dan dikalibrasi terhadap alat acuan saat pilot |
-| Apa bukti BROVER menurunkan kematian | Belum ada. Titik impas adalah hipotesis pilot, dan pilot membandingkan deplesi dan FCR antarflok bersama dokter hewan. |
+| Apa bukti BROVER menurunkan kematian | Belum ada. Titik impas adalah hipotesis pilot. Rancangan evaluasi efek membandingkan deplesi dan FCR dengan RHPP siklus sebelumnya dan kandang pembanding, lalu memutuskan berdasarkan titik impas. |
+| Dari mana angka biaya dan umur alat | Tabel Dasar Asumsi: UMK Kota Cimahi, PP 35 Tahun 2021, PMK 72 Tahun 2023, Ross Handbook, dan laman harga resmi. Satu-satunya angka tanpa data, lama kunjungan, ditulis sebagai rentang. |
+| Mengapa Pembelian Unit Rp11,5 juta | Di atas batas bawah biaya Rp8,5 sampai 9,4 juta, jauh di bawah total langganan sepanjang umur alat, dan cicilan KUR per siklusnya lebih rendah daripada langganan. |
 | Apa beda dengan Octopus XO | Octopus XO adalah robot penggaru sekam selebar 80 cm dengan harga 20 sampai 34 ribu euro. BROVER berfokus pada skrining feses dan udara dengan paket per siklus yang dibayar setelah panen. |
 | Rover menjadi pembawa patogen | SOP satu unit untuk satu kandang, sanitasi roda setiap putaran, dan protokol pemindahan unit delapan langkah |
 | Kandang tanpa internet | BROVER Kandang berjalan penuh di Wi-Fi lokal. BROVER Saku mengantre foto sampai ada sinyal. |
@@ -224,22 +246,22 @@ Kelemahan terbesar yang tersisa bukan lagi soal dokumen, tetapi soal bukti lapan
 | Gambar | Status | Catatan Teks dan Isi |
 | :--- | :--- | :--- |
 | 01 dan 02 Medion | Tidak diubah | Gambar asli sumber. Keterangan di concept menyebut grafik PCR mencampur broiler dan petelur. |
-| 03 Arsitektur | Dirender ulang | Dua jalur Kandang di *edge* dan Saku di server, satu detektor Apache-2.0, tanpa audio |
-| 04a Pola jalur | Dirender ulang | Titik zona tetap, dok di area *brooding*, 2 putaran per hari, mode stasiun |
-| 04b Alur 4 tahap | Dirender ulang | CV feses, status udara terhadap umur, ceklis ABK, triase tiga tombol, laporan dokter hewan |
-| 04c Alur pengguna | Dirender ulang | Alur dua paket dan catatan harian ABK |
+| 03 Arsitektur | Dirender ulang 29 November | Dua jalur Kandang di *edge* dan Saku di server, model CV feses Apache-2.0, rem darurat otomatis, tanpa audio |
+| 04a Pola jalur | Dirender ulang 29 November | Label zona menjadi cek feses dan udara, agar tidak terbaca sebagai foto udara |
+| 04b Alur 4 tahap | Dirender ulang 29 November | Foto feses dan ukur udara, model CV feses di rover, cuaca BMKG dengan cadangan Open-Meteo |
+| 04c Alur pengguna | Dirender ulang 29 November | Alur dua paket dan catatan harian ABK; istilah *offline* |
 | 04d Ilustrasi kit 4WD | Tetap dipakai | Foto referensi bentuk kit dari marketplace, bukan foto rover tim; keterangannya sudah menyebut ilustrasi |
-| 05 Komputasi dan daya | Dibuat ulang | Tabel spesifikasi resmi papan komputasi dan daya PoC terhadap final; tanpa angka FPS |
-| 06 Peta jalan TKT | Dirender ulang | Kelompok TKT diperbaiki; tanpa skema sewa |
-| 07 BMC | Dirender ulang | Dua paket dan beli putus, calon mitra ditulis sebagai rencana |
-| 08 Jadwal 10 bulan | Dirender ulang | 13 tugas selaras Bab 9.7, pilot mulai hari ke-7 |
-| 08b Jadwal 3 bulan | Baru | Gantt 12 minggu, 14 baris, milestone M1 sampai M3; palet tiga warna lolos validator buta warna |
-| 09 Titik impas | Baru | Mengganti proyeksi ROI 5 tahun; palet dua warna lolos validator buta warna |
+| 05 Komputasi dan daya | Dirender ulang 29 November | Tabel spesifikasi resmi papan komputasi dan daya PoC terhadap final; judul tanpa kata satu model |
+| 06 Peta jalan TKT | Dirender ulang 29 November | Kesepakatan mitra masuk tahap TKT 5 sampai 6; bukti TKT 7 berupa evaluasi deplesi dan FCR |
+| 07 BMC | Dirender ulang 29 November | Dua paket dan Pembelian Unit, biaya variabel berbasis UMK, titik impas dan balik modal baru |
+| 08 Jadwal 10 bulan | Dirender ulang 29 November | 14 tugas, termasuk kesepakatan uji coba Februari 2027 dan LoI April 2027 |
+| 08b Jadwal 3 bulan | Dirender ulang 29 November | 15 baris; kartu M1 sampai M3 dihapus dan diganti baris target akhir bulan dalam bahasa awam |
+| 09 Titik impas | Dirender ulang 29 November | Angka model baru dan kartu titik impas lewat FCR menggantikan perbandingan 3 tahun |
 
 - **Arsip gambar lama:**
   - Gambar 03 sampai 09 versi lama dan grafik 04 lama yang tidak dirujuk disimpan di `06_Project_Concept_BROVER/assets/history/2026-11-28_sebelum_sinkronisasi/` dengan README.
   - Tiga foto mikrofon disimpan di `07_IoT_Hardware_Guide/assets/history/`.
-- **Grep teks SVG:** pola lama kosong. Dua kecocokan yang tersisa sah, yaitu tulisan tanpa skor 0 sampai 100 dan riset mikrofon tetap sebagai pengembangan lanjutan.
+- **Grep teks SVG:** pola lama kosong, termasuk 1 Model, satu detektor, Foto Feses dan Udara, Rem Aman, luring, set uji, dan istilah pembelian lama.
 - **Rujukan gambar markdown:** semuanya valid.
   - concept: 13
   - README: 13
@@ -258,14 +280,16 @@ Kelemahan terbesar yang tersisa bukan lagi soal dokumen, tetapi soal bukti lapan
 | No | Perbaikan | Prioritas | Penanggung Jawab | Kriteria Selesai |
 | :-: | :--- | :-: | :--- | :--- |
 | 1 | Latih detektor Apache-2.0 *baseline* dan jalankan di `Raspberry Pi 4` | P0 | Arya | M1 akhir Desember 2026 |
-| 2 | Kumpulkan set uji lokal foto rover dan HP berpasangan dengan label dokter hewan dan OPG | P0 | Dr. drh. Atin Supiyani, M.Si., dan Arya | Jumlah sampel dan sebaran kelas dilaporkan |
-| 3 | Dapatkan persetujuan tertulis dua calon mitra uji | P0 | Hikari | Dokumen bertanda tangan |
-| 4 | Konfirmasi harga beli putus | P1 | Seluruh tim | Harga final tertulis di concept dan BMC |
+| 2 | Kumpulkan data uji lokal foto rover dan HP berpasangan dengan label dokter hewan dan OPG | P0 | Dr. drh. Atin Supiyani, M.Si., dan Arya | Jumlah sampel dan sebaran kelas dilaporkan |
+| 3 | Tandatangani kesepakatan uji coba dengan dua calon mitra | P0 | Hikari dan Dr. drh. Atin Supiyani, M.Si. | Izin foto Januari 2027; dokumen bertanda tangan Februari 2027 |
+| 4 | Ukur lama kunjungan perawatan saat pilot | P2 | Ahmad | Biaya variabel diperbarui dengan data nyata |
 | 5 | Tulis aturan RH tropis dan ambang tren amonia | P1 | Ahmad dan Dr. drh. Atin Supiyani, M.Si. | Aturan tertulis dan diuji pada data kandang |
 | 6 | Uji bak sekam, baterai, dan mode stasiun | P1 | Ahmad | M2 dan M3 tercapai |
-| 7 | Ukur akurasi foto HP sebelum membuka BROVER Saku | P1 | Arya dan Aditya | Akurasi per sumber foto dilaporkan |
+| 7 | Ukur akurasi foto HP sebelum merilis BROVER Saku | P1 | Arya dan Aditya | Akurasi per sumber foto dilaporkan |
 | 8 | Ukur selisih waktu peringatan sistem terhadap konfirmasi dokter hewan | P2 | Seluruh tim | Data pilot sebelum memakai kata dini |
-| 9 | Isi template proposal dari concept sesuai Bab 13 | P0 | Hikari dan Aditya | Semua bagian template terisi dalam batas kata |
+| 9 | Lengkapi draf proposal di `09_Proposal/` lalu buat docx | P0 | Hikari dan Aditya | Semua bagian template terisi dalam batas kata |
+| 10 | Jalankan rancangan evaluasi efek saat pilot | P1 | Seluruh tim | Deplesi dan FCR dibandingkan dengan pembanding dan titik impas |
+| 11 | Kirim rekam jejak anggota | P1 | Seluruh tim | Profil tim di proposal lengkap |
 
 ---
 
@@ -300,25 +324,36 @@ Setiap tautan diuji dua kali dengan `08_Evaluasi_Proyek/tools/check_links.py` pa
 | 21 | [detikFinance 7 Juli 2026](https://finance.detik.com/berita-ekonomi-bisnis/d-8562724/alasan-harga-ayam-di-peternak-dipatok-paling-murah-rp-19-500-kg) | 200 | 200 | Teks berita: harga ayam hidup di peternak paling murah Rp19.500 per kg, berlaku mulai 15 Juli. |
 | 22 | [Perbadan 6 Tahun 2024](https://peraturan.go.id/files/peraturan-bapanas-no-6-tahun-2024.pdf) | 200 | 200 | Teks PDF: harga acuan daging ayam ras atau ayam hidup di produsen Rp25.000 per kg. |
 | 23 | [detikFinance 4 Oktober 2026](https://finance.detik.com/berita-ekonomi-bisnis/d-8691259/harga-ayam-di-kandang-anjlok-lagi) | 200 | 200 | Teks berita: harga di kandang Rp21.000 sampai 22.000 per kg, HPP peternak Rp23.000 sampai 23.500 per kg. |
-| 24 | [Biznet Gio NEO Lite](https://www.biznetgio.com/product/neo-lite) | 200 | 200 | Laman harga resmi: VPS 2 vCPU 4 GB Rp139.000 per bulan. |
-| 25 | [Zulfan dkk. 2025](https://doi.org/10.4025/actascianimsci.v48i1.74435) | 200 | 200 | Crossref judul cocok, terbit daring 3 Nov 2025, vol 48; Tabel 1: deplesi 2,47 dan 4,54 persen, FCR grower-finisher 1,61. |
-| 26 | [Amam dan Harsita 2024](https://ejournal.uin-suska.ac.id/index.php/peternakan/article/view/21188) | 200 | 200 | Teks artikel: dokumen RHPP umumnya dikeluarkan 3 sampai 7 hari setelah panen terakhir. |
-| 27 | [WOAH Terrestrial Code](https://www.woah.org/en/what-we-do/standards/codes-and-manuals/terrestrial-code-online-access/) | 200 | 200 | Laman aktif berjudul Codes and Manuals WOAH. |
-| 28 | [Hansson dkk. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12414267/) | 200 | 200 | Abstrak Europe PMC: pembersihan dan disinfeksi kandang. |
-| 29 | [Zhao dkk. 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11416347/) | 200 | 200 | Teks penuh: disinfektan berdaya rendah hampir tidak efektif. |
-| 30 | [AvianAlert](https://github.com/farhan-439/avian_alert) | 200 | 200 | README: juara 1 Data Science Cornell Digital Agriculture Hackathon 2025, suara dan feses. |
-| 31 | [Talingan](https://github.com/FadhlanHawali/Talingan-Android) | 200 | 200 | API GitHub dan README: produk IoT dan AI suara untuk penyakit pernapasan ayam, tanpa lisensi. |
-| 32 | [Octopus XO](https://www.octopusbiosafety.com/en/faq/xo-en/) | 200 | 200 | Teks FAQ: 0,12 m/s, turun ke 0,04 m/s, hari 5 sampai sekitar 23, harga 20 sampai 34 ribu euro. |
-| 33 | [Wilcox dkk. 2025](https://doi.org/10.1017/awf.2025.10052) | 200 | 200 | Abstrak OpenAlex dan Tabel 2 serta 3 dari lampiran lokal. |
-| 34 | [Anwar Sani dkk. 2025](https://doi.org/10.1016/j.psj.2025.106010) | 200 | 200 | Crossref dan abstrak cocok; angka skor 0,28 tidak dicek ulang. |
-| 35 | [Dennis dkk. 2020](https://doi.org/10.1080/00071668.2020.1759785) | 403, registri DOI cocok | 403, registri DOI cocok | Crossref judul cocok. Abstrak Europe PMC: 1.597 Ross 308, robot dikemudikan manual 3 kali sehari, layak dioperasikan hari 3 sampai 37 dengan gangguan terbatas. |
-| 36 | [Marin dkk. 2024](https://doi.org/10.1016/j.psj.2024.103710) | 200 | 200 | Crossref judul cocok. Teks PMC11017054: robot 6,2 kg, hari 7 sampai 42, kepadatan maksimum 32 kg per m2, Cobb 500, Argentina. |
+| 24 | [Kontan 19 September 2026](https://industri.kontan.co.id/news/harga-pakan-naik-peternak-ayam-hadapi-tekanan-margin) | 200 | 200 | Teks berita 19 September 2026: simulasi GPMT harga pakan Rp7.882 per kg Mei 2025 dan Rp9.754 per kg Agustus 2026. |
+| 25 | [Ross Broiler Management Handbook](https://aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-Handbook-EN.pdf) | 200 | 200 | Teks PDF: istirahat kandang yang dianjurkan untuk broiler 10 sampai 14 hari. |
+| 26 | [PMK 72 Tahun 2023](https://jdih.kemenkeu.go.id/api/download/46cededa-86ae-4cc9-93e5-b6bef8892074/2023pmkeuangan072.pdf) | 200 | 200 | Teks PDF lampiran: harta berwujud bukan bangunan Kelompok 1 bermasa manfaat 4 tahun, termasuk komputer dan peranti elektronik. |
+| 27 | [Hukumonline](https://www.hukumonline.com/berita/a/ump-dan-umk-jabar-2026-lt695805af72d43) | 200 | 200 | Teks berita 2 Januari 2026: UMK Kota Cimahi 2026 Rp4.090.568 menurut Kepgub Jabar 561.7/Kep.862-Kesra/2025. |
+| 28 | [PP 35 Tahun 2021](https://peraturan.go.id/files3/pp-no-35-tahun-2021_asli.pdf) | 200 | 200 | Teks resmi Pasal 32 ayat 2: upah sejam sama dengan 1/173 upah sebulan. |
+| 29 | [RCTI+](https://www.rctiplus.com/news/detail/inews/5520365/daftar-harga-bbm-pertamina-19-november-2026-di-spbu-seluruh-indonesia) | 200 | 200 | Teks berita 19 November 2026: Pertalite Rp10.000 per liter. |
+| 30 | [detikOto](https://oto.detik.com/motor/d-7372757/spesifikasi-honda-beat-baru-pakai-keyless-konsumsi-bbm-60-km-l) | 200 | 200 | Teks berita: konsumsi BBM Honda BeAT 60,6 km per liter menurut uji WMTC. |
+| 31 | [Biznet Gio NEO Lite](https://www.biznetgio.com/product/neo-lite) | 200 | 200 | Laman harga resmi: VPS 2 vCPU 4 GB Rp139.000 per bulan. |
+| 32 | [Zulfan dkk. 2025](https://doi.org/10.4025/actascianimsci.v48i1.74435) | 200 | 200 | Crossref judul cocok, terbit daring 3 Nov 2025, vol 48; Tabel 1: deplesi 2,47 dan 4,54 persen, FCR grower-finisher 1,61. |
+| 33 | [Blake dkk. 2020](https://doi.org/10.1186/s13567-020-00837-2) | 200 | 200 | Crossref judul cocok; abstrak: biaya koksidiosis global sekitar 10,4 miliar pound pada harga 2016, setara 0,16 pound per ekor. |
+| 34 | [Kontan 27 Januari 2026](https://nasional.kontan.co.id/news/pemerintah-gelontorkan-penyaluran-kredit-program-rp-332-triliun-pada-2026) | 200 | 200 | Teks berita 27 Januari 2026: bunga KUR 6 persen efektif per tahun menurut Permenko Perekonomian 1/2026. |
+| 35 | [Tokopedia](https://www.tokopedia.com/dc-motor-shop/smart-sensor-ar8500-ammonia-monitor-gas-detector-alat-ukur-amonia-nh3) | 200 | 200 | Laman produk dicek 29 November 2026: Smart Sensor AR8500 Rp2.750.000. |
+| 36 | [ECB](https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.IDR.EUR.SP00.A) | 200 | 200 | Data ECB: kurs referensi 27 November 2026 Rp20.136,83 per euro. |
+| 37 | [Amam dan Harsita 2024](https://ejournal.uin-suska.ac.id/index.php/peternakan/article/view/21188) | 200 | 200 | Teks artikel: dokumen RHPP umumnya dikeluarkan 3 sampai 7 hari setelah panen terakhir. |
+| 38 | [WOAH Terrestrial Code](https://www.woah.org/en/what-we-do/standards/codes-and-manuals/terrestrial-code-online-access/) | 200 | 200 | Laman aktif berjudul Codes and Manuals WOAH. |
+| 39 | [Hansson dkk. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12414267/) | 200 | 200 | Abstrak Europe PMC: pembersihan dan disinfeksi kandang. |
+| 40 | [Zhao dkk. 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11416347/) | 200 | 200 | Teks penuh: disinfektan berdaya rendah hampir tidak efektif. |
+| 41 | [AvianAlert](https://github.com/farhan-439/avian_alert) | 200 | 200 | README: juara 1 Data Science Cornell Digital Agriculture Hackathon 2025, suara dan feses. |
+| 42 | [Talingan](https://github.com/FadhlanHawali/Talingan-Android) | 200 | 200 | API GitHub dan README: produk IoT dan AI suara untuk penyakit pernapasan ayam, tanpa lisensi. |
+| 43 | [Octopus XO](https://www.octopusbiosafety.com/en/faq/xo-en/) | 200 | 200 | Teks FAQ: 0,12 m/s, turun ke 0,04 m/s, hari 5 sampai sekitar 23, harga 20 sampai 34 ribu euro. |
+| 44 | [Wilcox dkk. 2025](https://doi.org/10.1017/awf.2025.10052) | 200 | 200 | Abstrak OpenAlex dan Tabel 2 serta 3 dari lampiran lokal. |
+| 45 | [Anwar Sani dkk. 2025](https://doi.org/10.1016/j.psj.2025.106010) | 200 | 200 | Crossref dan abstrak cocok; angka skor 0,28 tidak dicek ulang. |
+| 46 | [Dennis dkk. 2020](https://doi.org/10.1080/00071668.2020.1759785) | 403, registri DOI cocok | 403, registri DOI cocok | Crossref judul cocok. Abstrak Europe PMC: 1.597 Ross 308, robot dikemudikan manual 3 kali sehari, layak dioperasikan hari 3 sampai 37 dengan gangguan terbatas. |
+| 47 | [Marin dkk. 2024](https://doi.org/10.1016/j.psj.2024.103710) | 200 | 200 | Crossref judul cocok. Teks PMC11017054: robot 6,2 kg, hari 7 sampai 42, kepadatan maksimum 32 kg per m2, Cobb 500, Argentina. |
 
 ### 10.2 Ringkasan Hasil Dua Kali Pengecekan
 
-- **Jumlah tautan unik di laporan:** 36.
-- **Uji pertama:** kode 200 sebanyak 33, kode 202 sebanyak 1, kode 403 sebanyak 2.
-- **Uji ulang kedua:** kode 200 sebanyak 33, kode 202 sebanyak 1, kode 403 sebanyak 2.
+- **Jumlah tautan unik di laporan:** 47.
+- **Uji pertama:** kode 200 sebanyak 44, kode 202 sebanyak 1, kode 403 sebanyak 2.
+- **Uji ulang kedua:** kode 200 sebanyak 44, kode 202 sebanyak 1, kode 403 sebanyak 2.
 - **Tautan yang kodenya berubah antarpengujian:** tidak ada.
 - **Penolakan bot:** semua tautan DOI berkode 403 atau 202 sudah dicocokkan judulnya di registri Crossref. Laman non-DOI berkode 403 dicatat apa adanya dan tidak dipakai sebagai satu-satunya bukti klaim.
 
@@ -327,12 +362,12 @@ Setiap tautan diuji dua kali dengan `08_Evaluasi_Proyek/tools/check_links.py` pa
 ## 11. Catatan Perubahan Peta Fitur dan Bukti
 
 Berkas `08_Evaluasi_Proyek/PETA_FITUR_DAN_BUKTI_BROVER.md` hanya diubah pada bagian yang terdampak keputusan baru dan pada kekeliruan faktual:
-1. **Bab 1:** butir 7 tentang servo dan dua peran foto HP; butir 11 diganti; butir 12 sampai 15 ditambah, berisi paket dan harga, jalur inferensi, satu model, dan otomatisasi sebagai pengembangan lanjutan.
+1. **Bab 1:** butir 7 tentang servo dan dua peran foto HP; butir 11 diganti; butir 12 sampai 15 ditambah, berisi paket dan harga, jalur inferensi, model yang sama untuk rover dan HP, dan otomatisasi sebagai pengembangan lanjutan.
 2. **Bab 2:** baris F1 dan alur butir 3.
 3. **Kartu F1:**
    - cara kerja butir 2 dan 5;
    - servo `DS3218` seharga Rp215.000 masuk daftar alat;
-   - batas jujur BROVER Saku;
+   - batasan BROVER Saku;
    - pekerjaan tim untuk servo.
 4. **Kartu F3:** cara kerja butir 1 dan 2, serta pekerjaan tim untuk foto berpasangan.
 5. **Bab 7:** butir 2, 6, dan 15 diperbarui dengan tautan PIO, YOLOv5-CBAM, dan PoultryBot; butir 16 baru.
@@ -350,18 +385,18 @@ Berkas `08_Evaluasi_Proyek/PETA_FITUR_DAN_BUKTI_BROVER.md` hanya diubah pada bag
 | Bagian Template | Batas | Sumber di Concept | Kesiapan |
 | :--- | :--- | :--- | :--- |
 | Sampul dan lembar pengesahan | Tidak ada | Bab 1 dan Bab 13 | Siap. Data pribadi diisi langsung di docx. |
-| Executive Summary | 500 kata | Ringkasan Eksekutif, sekitar 449 kata | Siap |
+| Executive Summary | 500 kata | Ringkasan Eksekutif, 450 kata | Siap |
 | Deskripsi permasalahan dan target pengguna | Bagian dari 1.000 kata | Bab 2, 3.1 sampai 3.4 | Siap, perlu diringkas |
 | Solusi dan teknologi | 500 kata | Bab 4.1, matriks paket, 4.5, Bab 5 | Siap, perlu diringkas |
 | Arsitektur dan cara kerja | 250 kata | Gambar 03, Bab 6, diagram blok 8.3, Bab 9.5 A | Siap |
-| Pasar, model bisnis, dan hilirisasi | 250 kata | Bab 9.2 A sampai F dan 9.6 | Siap; harga beli putus menunggu konfirmasi |
+| Pasar, model bisnis, dan hilirisasi | 250 kata | Bab 9.2 A sampai H dan 9.6 | Siap, termasuk proyeksi adopsi 3 tahun |
 | Business Model Canvas | Tidak ada | Bab 9.1 dan Gambar 07 | Siap |
 | Jadwal pengembangan purwarupa | Maksimal 3 bulan | Bab 9.7 dan Gambar 08b | Siap |
 | Peta jalan dan target TKT | 250 kata | Bab 9.5 A dan B, Gambar 06 | Siap |
 | Target luaran dan indikator | Tidak ada | Bab 9.8 | Siap |
-| Profil tim | Tabel | Bab 1 dan Bab 9.5 D | Siap |
+| Profil tim | Tabel | Bab 1 dan Bab 9.5 D | Siap; rekam jejak menunggu data anggota |
 | Lampiran portofolio | Tidak ada | Daftar periksa di Bab 13 | Disiapkan terpisah, tidak disimpan di repositori publik |
-| Daftar pustaka | Gaya Vancouver | Bab 12, 85 entri | Siap; nomori ulang sesuai urutan kutipan di proposal |
+| Daftar pustaka | Gaya Vancouver | Bab 12, 96 entri | Siap; draf proposal memakai nomor sesuai urutan kutipan |
 
 **Berkas wajib di luar isi proposal:**
 - formulir pendaftaran;
@@ -376,8 +411,9 @@ Semuanya tercatat di akhir Bab 13. Usulan video purwarupa: rover Tahap 1 berjala
 
 ## 13. Keputusan yang Masih Terbuka untuk User
 
-1. **Harga final beli putus BROVER Kandang:** usulan saat ini Rp11,5 juta per unit.
+1. **Rekam jejak anggota:** prestasi, publikasi, dan proyek setiap anggota untuk profil tim.
 2. **Data peternakan mitra keluarga:** tipe kandang dan skala populasinya.
-3. **Berkas `*_tmp.html` TOP5 dan RCA:** dibuat ulang dengan path relatif dan tetap terlacak git. Perlu diputuskan apakah tetap disimpan atau dikeluarkan dari repositori.
-4. **PDF SmartEars di `08_Evaluasi_Proyek/`:** tidak disentuh, tidak dipindah, dan `.gitignore` tidak diubah. Berkas ini berhak cipta Elsevier dan tidak boleh di-commit.
-5. **Status git:** belum ada commit. Bila diminta commit, gunakan Conventional Commits tanpa atribusi AI.
+3. **Draf proposal:** tinjau `09_Proposal/PROPOSAL_BROVER_DRAFT.md` sebelum dibuat docx dan PDF.
+4. **Berkas `*_tmp.html` TOP5 dan RCA:** dibuat ulang dengan path relatif dan tetap terlacak git. Perlu diputuskan apakah tetap disimpan atau dikeluarkan dari repositori.
+5. **PDF SmartEars di `08_Evaluasi_Proyek/`:** tidak disentuh, tidak dipindah, dan tidak di-commit. Berkas ini berhak cipta Elsevier.
+6. **Perubahan `.gitignore` yang belum di-commit:** sudah ada sebelum sesi ini dan tidak ikut di-commit sampai user memutuskan.

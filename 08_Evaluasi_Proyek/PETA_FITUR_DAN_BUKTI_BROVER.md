@@ -44,17 +44,17 @@
     - Status setiap butir Bab 7 dicatat di `EVALUASI_ULANG_BROVER.md`.
 12. **Dua paket langganan:**
     - **BROVER Saku** untuk peternak kecil, Rp75.000 per siklus. Isinya CV feses lewat foto HP dan semua fitur dasbor kecuali data sensor.
-    - **BROVER Kandang** untuk peternak menengah dan besar, Rp750.000 per siklus dengan kontrak minimal 6 siklus. Isinya rover lengkap per kandang, dan tersedia juga opsi beli putus.
+    - **BROVER Kandang** untuk peternak menengah dan besar, Rp750.000 per siklus dengan kontrak minimal 6 siklus. Isinya rover lengkap per kandang, dan tersedia juga opsi Pembelian Unit Rp11,5 juta.
     - Tagihan per siklus dipilih karena RHPP kemitraan terbit 3 sampai 7 hari setelah panen.
     - Rincian dan titik impasnya ada di concept Bab 9.2.
 13. **Jalur inferensi:**
     - BROVER Kandang memproses foto di Orange Pi.
-    - BROVER Saku memproses foto HP di server pusat. Foto diantre saat luring.
+    - BROVER Saku memproses foto HP di server pusat. Foto diantre saat *offline*.
     - Jalur Saku dibangun setelah inferensi rover berjalan.
     - Inferensi langsung di HP menjadi riset lanjutan.
-14. **Satu model, rover dulu:**
-    - Satu detektor Apache-2.0 diekspor ke RKNN INT8 dan ONNX FP32.
-    - Set uji lokal memuat foto rover dan foto HP berpasangan.
+14. **Model yang sama untuk rover dan HP, rover dulu:**
+    - Detektor Apache-2.0 diekspor ke RKNN INT8 dan ONNX FP32.
+    - Data uji lokal memuat foto rover dan foto HP berpasangan.
     - BROVER Saku baru dijual setelah akurasi pada foto HP diukur dan model disesuaikan.
 15. **Otomatisasi rover tetap riset lanjutan P2.** Prototipe dikendalikan manual.
 
@@ -121,8 +121,8 @@
 - **Contoh yang sudah ada:**
   - [Octopus XO](https://www.octopusbiosafety.com/en/faq/xo-en/): robot penggaru sekam yang juga mencatat suhu, kelembapan, dan amonia.
   - [ChickenBoy](https://cdn.bigdutchman.com/fileadmin/content/poultry/products/en/Poultry-growing-ChickenBoy-Big-Dutchman-en.pdf): robot rel gantung yang memantau sepanjang siklus.
-- **Batas jujur:**
-  - Kamera hanya merekam pita lantai di sepanjang jalur rover.
+- **Batasan:**
+  - Kamera hanya merekam area lantai di sepanjang jalur rover.
   - Operator harus menyetir selama sesi.
   - Belum ada uji robot di closed house tropis Indonesia.
   - Juri bisa bertanya kenapa tidak cukup memakai HP. Jawabannya: sudut, lampu, dan titik zona yang seragam membuat masukan model konsisten. Untuk peternak kecil yang tidak membutuhkan rover, tersedia paket BROVER Saku berbasis foto HP.
@@ -195,7 +195,7 @@
   - Robot [Dennis dkk. 2020](https://doi.org/10.1080/00071668.2020.1759785) dan [Octopus XO](https://www.octopusbiosafety.com/en/faq/xo-en/): mengukur iklim kandang sambil berkeliling.
   - [Lashari dkk. 2023](https://doi.org/10.7717/peerj-cs.1623): pembanding berupa node tetap nirkabel di farm broiler yang mengukur suhu, RH, O2, CO2, CO, dan NH3, dengan sensor NH3 elektrokimia yang dikalibrasi berkala.
   - [Studi sensor IoT 2025](https://doi.org/10.1016/j.atech.2025.101197): sensor amonia murah MQ-137 dikalibrasi terhadap alat industri, R 0,82.
-- **Batas jujur:**
+- **Batasan:**
   - Data per zona hanya ada pada jam putaran. Data terus-menerus hanya ada di satu titik, yaitu lokasi dok.
   - Keliling terjadwal otomatis masih pengembangan lanjutan. Di MVP, putaran disetir operator.
   - Menurut [wiki resmi](https://wiki.dfrobot.com/sen0567/), SEN0567 hanya kualitatif dan bekerja pada RH 15 sampai 90 persen tanpa embun. Padahal RH kandang Jawa Barat rata-rata 81,9 persen dan bisa sampai 96 persen, menurut [Wilcox dkk. 2025](https://doi.org/10.1017/awf.2025.10052).
@@ -214,8 +214,8 @@
 - **Masalah yang dijawab:** menurut panduan Cobb 2021, *perubahan mendadak tampilan feses* adalah salah satu tanda penyakit yang harus dikenali pekerja kandang. Grafik klinis broiler Medion yang dikutip concept menempatkan koksidiosis di peringkat tiga.
 - **Fungsi:** menandai feses yang tampak abnormal sebagai kandidat untuk dicek. Keluarannya berbunyi *pola feses mirip koksidiosis, perlu konfirmasi dokter hewan*, bukan *ayam terkena koksidiosis*.
 - **Cara kerja:**
-  1. Pada paket BROVER Kandang, foto rover dan foto HP cadangan masuk ke Orange Pi lewat Wi-Fi lokal. Pada paket BROVER Saku, foto HP diantre di aplikasi saat luring, lalu diproses di server pusat dengan ONNX Runtime CPU.
-  2. Detektor menandai area feses beserta kelas dan tingkat keyakinannya. Satu model dilatih untuk foto rover terlebih dahulu, lalu diekspor ke RKNN INT8 untuk Orange Pi dan ONNX FP32 untuk server.
+  1. Pada paket BROVER Kandang, foto rover dan foto HP cadangan masuk ke Orange Pi lewat Wi-Fi lokal. Pada paket BROVER Saku, foto HP diantre di aplikasi saat *offline*, lalu diproses di server pusat dengan ONNX Runtime CPU.
+  2. Detektor menandai area feses beserta kelas dan tingkat keyakinannya. Model dilatih untuk foto rover terlebih dahulu, lalu diekspor ke RKNN INT8 untuk Orange Pi dan ONNX FP32 untuk server.
   3. Temuan masuk daftar triase F4.
   4. ABK memilih satu dari tiga tombol. Pilihan *Terlihat Normal* menjadi data latih perbaikan.
 
@@ -224,7 +224,7 @@
 | [Zenodo 4628934](https://zenodo.org/records/4628934) | 6.812 citra dengan label YOLO dan segmentasi. Audit TA menemukan berkas kosong dan kotak cacat. | Petelur, persilangan, dan ayam lokal di Tanzania | CC BY 4.0 | Data latih utama setelah label dibersihkan |
 | [Zenodo 5801834](https://zenodo.org/records/5801834) | 1.255 citra berlabel PCR, untuk klasifikasi saja, tanpa label YOLO | Sama dengan di atas | CC BY 4.0 | Uji klasifikasi berlabel laboratorium |
 | [Mendeley 8pnbzpt2k9](https://data.mendeley.com/datasets/8pnbzpt2k9/1) | 14.618 citra 100 x 100 piksel, sehat atau tidak sehat | **Broiler dan petelur**, Nigeria | CC BY 4.0 | Tambahan data sehat dan tidak sehat |
-| Set uji lokal BROVER | Foto feses broiler di atas sekam, berlabel dokter hewan dan hitungan OPG untuk koksidiosis | Broiler Indonesia | Milik tim | **Wajib** untuk klaim akurasi. Cukup set uji kecil, bukan dataset penuh. |
+| Data uji lokal BROVER | Foto feses broiler di atas sekam, berlabel dokter hewan dan hitungan OPG untuk koksidiosis | Broiler Indonesia | Milik tim | **Wajib** untuk klaim akurasi. Cukup data uji kecil, bukan dataset penuh. |
 
 | Model | Tugas | Lisensi | Catatan |
 | :--- | :--- | :--- | :--- |
@@ -242,13 +242,13 @@
   - [Henomaly](https://github.com/RishitRai/Henomaly) dengan dasbor [aremyhens.fit](https://aremyhens.fit/): pemenang hackathon dengan kamera kandang tetap. Akurasinya hampir sempurna di data asal, lalu turun ke 74,6 sampai 78,2 persen saat diuji pada data berlabel PCR.
   - [mosiAfrica](https://huggingface.co/mosiAfrica/poultry-disease-mobilenetv2): model ponsel yang disebut sebagai alat bantu skrining.
   - [AvianAlert](https://github.com/farhan-439/avian_alert): juara 1 Cornell Digital Agriculture Hackathon 2025, memakai suara dan foto feses.
-- **Batas jujur:**
+- **Batasan:**
   - Data publik bukan broiler di atas sekam.
   - Akurasi turun di peternakan baru.
   - Feses tidak menunjukkan penyakit pernapasan.
   - Koinfeksi hanya bisa dipilah lewat laboratorium.
 - **Pekerjaan tim:**
-  - kumpulkan set uji lokal bersama Dr. drh. Atin;
+  - kumpulkan data uji lokal bersama Dr. drh. Atin;
   - kumpulkan foto rover dan foto HP berpasangan dari titik feses yang sama, lalu bandingkan akurasinya. BROVER Saku baru dijual setelah akurasi foto HP diukur dan model disesuaikan;
   - pilih detektor Apache-2.0;
   - pakai ulang audit dataset dan pipeline dari TA di `Proposal TA/`.
@@ -282,7 +282,7 @@
 
 - **Data dan model:** tidak ada AI. Fitur ini memakai tabel Cobb dan Ross, ambang di kartu F2, dan aturan perubahan tajam yang ditetapkan bersama dokter hewan.
 - **Contoh yang sudah ada:** [aremyhens.fit](https://aremyhens.fit/) memakai tiga tombol tindakan, tetapi dasbornya menampilkan skor 0 sampai 100. Skor seperti itu tidak dipakai BROVER.
-- **Batas jujur:**
+- **Batasan:**
   - Panel tren bergantung pada disiplin ABK mengisi catatan.
   - Tidak semua kandang punya meteran air.
 - **Pekerjaan tim:**
@@ -410,7 +410,7 @@
 
 - **Yang sama:** tanda penyakit pada feses, karena patogen dan spesiesnya sama.
 - **Yang berbeda:** alas, umur, pakan, dan cara foto. Broiler di Indonesia berada di atas sekam, dengan kadar air sekam sampai 46,42 persen menurut Hasibuan 2021. Data Machuve berasal dari ayam yang hidup sampai 18 bulan. Wang 2019 memakai kandang bertingkat.
-- **Belum ada** studi yang membandingkan tampilan visual feses keduanya secara langsung. Karena itu set uji lokal broiler di atas sekam wajib dibuat.
+- **Belum ada** studi yang membandingkan tampilan visual feses keduanya secara langsung. Karena itu data uji lokal broiler di atas sekam wajib dibuat.
 
 ---
 
@@ -427,13 +427,13 @@
 | 5 | Koreksi tabel dataset: Zenodo 5801834 tanpa label YOLO, serta hapus dataset audio, fisik, dan bangkai | Concept Bab 11A, panduan IoT Tahap 2 dan 3 | P0 | Setiap dataset sesuai fitur yang tersisa |
 | 6 | Tambah unggah foto HP ke Fitur 1 dan tech stack, sebagai cadangan paket BROVER Kandang dan jalur utama paket BROVER Saku | Concept Bab 4.1 dan 5 | P0 | Kedua peran foto HP dan jalur server Saku tertulis |
 | 7 | Pasang tiang sensor, uji lama berhenti per zona, dan kalibrasi SEN0567 saat pilot | Prototipe | P1 | Ambang 10 dan 25 ppm bisa dipakai |
-| 8 | Kumpulkan set uji lokal feses broiler di atas sekam | Model #1 | P1 | Ada set uji berlabel dokter hewan dan OPG |
+| 8 | Kumpulkan data uji lokal feses broiler di atas sekam | Model #1 | P1 | Ada data uji berlabel dokter hewan dan OPG |
 | 9 | Panel tren deplesi, pakan, dan air, ceklis gejala pernapasan, dan catatan vaksin | Dasbor | P1 | Peringatan teruji |
 | 10 | Bumper lunak, aturan sensor jarak, dan uji rover bertahap mulai hari ke-7 | Rover | P1 | Data sentuhan dan waktu putaran tercatat |
 | 11 | Validasi tabel Ross 308 terhadap dokumen resmi Aviagen | Concept Bab 4.2 | P1 | Setiap angka bertanda halaman sumber |
 | 12 | Modul CO2 untuk kandang berpemanas gas | Riset lanjutan | P2 | Uji pada masa *brooding* |
 | 13 | Riset mikrofon tetap, termasuk kolaborasi data dengan penulis UGM | Riset lanjutan | P2 | Rekaman berlabel dokter hewan |
-| 14 | Riset kamera termal untuk peta panas permukaan kelompok ayam | Riset lanjutan | P2 | Uji kamera termal murah di kandang |
+| 14 | Riset kamera termal untuk *heatmap* suhu permukaan kelompok ayam | Riset lanjutan | P2 | Uji kamera termal murah di kandang |
 | 15 | Otomatisasi rover. Pertama, CV navigasi untuk berhenti, melambat, dan berbelok dengan data deteksi ayam seperti [PIO](https://zenodo.org/records/16686320), [YOLOv5-CBAM broiler di atas sekam](https://doi.org/10.1016/j.aiia.2023.08.002), dan Big Broiler. Kedua, penjadwalan otomatis berupa putaran ketiga dan putaran khusus saat THI atau amonia di dok melewati ambang. Rujukan: [PoultryBot 2018](https://doi.org/10.1016/j.biosystemseng.2018.07.015), Marin 2024, dan Octopus XO. | Rover | P2 | Uji navigasi otomatis dan respons ayam |
 | 16 | Ganti skema All-In dan proyeksi ROI dengan paket BROVER Saku dan BROVER Kandang, titik impas per paket, lama balik modal rover, dan protokol pemindahan unit | Concept Bab 9, BMC, diagram 07 dan 09 | P0 | Harga, titik impas, dan protokol tertulis dengan sumber atau label asumsi |
 
