@@ -354,8 +354,8 @@ def make_fig5_hardware_power():
         ("Sumber daya", "Dua jalur: powerbank 5V 3A\n10.000 mAh + 2× 18650\nLi-ion dengan BMS 2S",
          "Satu paket LiFePO₄ 4S\n12,8 V 6 Ah (76,8 Wh)\ndengan BMS bawaan"),
         ("Kimia sel", "Li-ion 18650\n(umumnya NMC)", "LiFePO₄, dikenal lebih\nstabil secara termal"),
-        ("Runtime", "Estimasi ~1,5–2,5 jam", "Target ≥3 jam, cukup\nuntuk 2 putaran per hari"),
-        ("Pengisian", "Manual saat uji meja\ndan uji lab", "Di dok: charger 14,6 V,\nsambil mode stasiun"),
+        ("Runtime", "Estimasi ~1,5–2,5 jam", "Target ≥3 jam per isi daya;\ndiisi di dok antarputaran"),
+        ("Pengisian", "Manual saat uji meja\ndan uji lab", "Di dok: charger 14,6 V,\nsensor tetap mencatat"),
         ("Proteksi", "Sekring + saklar utama", "Sekring 15 A, kill switch\nIP65, INA219 (peringatan 25%)"),
         ("Ambang thermal\nrunaway", "Mengikuti datasheet\nsel yang dibeli", "Mengikuti datasheet\nsel yang dibeli"),
     ]

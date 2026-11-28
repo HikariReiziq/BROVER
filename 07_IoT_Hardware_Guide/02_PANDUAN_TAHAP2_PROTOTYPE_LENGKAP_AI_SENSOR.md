@@ -1,8 +1,8 @@
-# Panduan IoT `BROVER` — Tahap 2: Prototype Lengkap CV Feses, Sensor di Tiang, & Integrasi Website (`TKT 3–4`)
+# Panduan IoT `BROVER` — Tahap 2: Prototype Lengkap CV Feses, Sensor 24 Jam, & Integrasi Website (`TKT 3–4`)
 
 > **Posisi dalam Seri Panduan 3 Tahap `BROVER`:**  
 > 1. **Prasyarat Wajib — [Tahap 1](./01_PANDUAN_TAHAP1_ROVER_KONTROL_WEB.md):** Mobil 4WD (`DOIT ESP32 DEVKIT V1 30-Pin` + `1× TB6612FNG` + `2× 18650` + `2× Breadboard 830`) **wajib sudah lulus** tes jalan pelan `0,07–0,1 m/s`, kontrol website HP, dan rem darurat `500 ms`.  
-> 2. **Dokumen Ini (`Tahap 2`):** Memasang **`Raspberry Pi 4 Model B`**, Webcam USB pada **`Servo Tilt`** dua posisi, `LED 5V`, **`SHT31`** dan **`DFRobot SEN0567`** di tiang setinggi ayam, dan **`HC-SR04`** agar **CV feses + sensor mikroklimat terintegrasi penuh ke Website Dashboard** (target **M1, akhir Desember 2026**).  
+> 2. **Dokumen Ini (`Tahap 2`):** Memasang **`Raspberry Pi 4 Model B`**, Webcam USB pada **`Servo Tilt`** dua posisi, `LED 5V`, **`SHT31`** dan **`DFRobot SEN0567`** pada dudukan sensor, dan **`HC-SR04`** agar **CV feses + sensor mikroklimat terintegrasi penuh ke Website Dashboard** (target **M1, akhir Desember 2026**).  
 > 3. **Lanjut ke [Tahap 3 (Final)](./03_PANDUAN_IOT_FINAL_FIELD_READY.md):** *Upgrade* mekanik, baterai `LiFePO₄`, `Orange Pi 3B`, & casing `IP65` siap kandang broiler nyata (`TKT 5–6+`).
 >
 > **Catatan:** Dokumen ini **tidak mencantumkan harga** (cek manual di e-commerce lokal RI) dan **belum memuat kode program** — fokus 100% pada alasan objektif pemilihan komponen, anti-*overclaim*, daftar komponen tambahan berfoto `.jpg`, dan panduan wiring warna kabel pin-ke-pin.
@@ -23,7 +23,7 @@ flowchart LR
     end
 
     subgraph R2["RAIL 2: 2x 18650 + BMS 2S + XL4015 (5.0V)"]
-        ESP["DOIT ESP32 DEVKIT V1 (30-Pin)<br/>- Dead-Man's Switch 500 ms<br/>- 1x TB6612FNG -> 4x Motor TT<br/>- Servo Tilt 2 posisi + MOSFET LED 5V<br/>- SHT31 + SEN0567 di tiang, HC-SR04<br/>- Jadwal putaran & mode stasiun"]
+        ESP["DOIT ESP32 DEVKIT V1 (30-Pin)<br/>- Dead-Man's Switch 500 ms<br/>- 1x TB6612FNG -> 4x Motor TT<br/>- Servo Tilt 2 posisi + MOSFET LED 5V<br/>- SHT31 + SEN0567 (catat 24 jam), HC-SR04<br/>- Pengingat putaran pagi, siang, sore"]
     end
 
     WEB <-- "Wi-Fi Lokal Nirkabel<br/>(Video + Joystick + Telemetri)" --> RPI
@@ -35,12 +35,12 @@ flowchart LR
 
 ## 2. Pertimbangan Objektif Pemilihan Komponen Tahap 2 (*Anti-Overclaim*)
 
-### A. Kamera pada Servo Dua Posisi, Tiang Sensor, & Mode Stasiun
+### A. Kamera pada Servo Dua Posisi, Dudukan Sensor, & Pencatatan 24 Jam
 
 | Keputusan Tahap 2 | Alasan Objektif | Batasan Jujur (*Anti-Overclaim*) |
 | :--- | :--- | :--- |
 | **1 Webcam pada `Servo Tilt` dua posisi** | Foto feses diambil saat rover **berhenti** di titik zona, sehingga satu kamera yang dimiringkan servo sudah cukup: posisi **depan `~0–15°`** untuk tampilan FPV saat operator menyetir, posisi **bawah `~45°`** untuk foto feses dengan LED `5000K` menyala. | Servo mikro `SG90`/`MG90S` hanya untuk uji meja; versi final memakai servo tahan air `DS3218`. Alasan menolak kamera PTZ dan kit *pan-tilt* ada di Bab 8.1 concept. |
-| **`SHT31` + `SEN0567` di tiang setinggi ayam** | Suhu, RH, dan tren amonia diukur di ketinggian ayam, bukan di ketinggian manusia, lalu dibandingkan dengan tabel umur `Cobb 500`/`Ross 308`. | `SEN0567` tetap indikator tren kualitatif dan baru dikalibrasi terhadap alat acuan saat pilot. Tiang menambah bobot, jadi pakai tiang ringan. |
+| **`SHT31` + `SEN0567` di rover, mencatat 24 jam** | Suhu, RH, dan tren amonia dicatat setiap menit tanpa henti, saat rover parkir di dok maupun saat berkeliling, lalu dibandingkan dengan standar umur `Cobb 500`/`Ross 308`. | `SEN0567` tetap indikator tren kualitatif dan baru dikalibrasi terhadap alat acuan saat pilot. Dudukan sensor menambah bobot, jadi pakai dudukan ringan. |
 | **Mode stasiun (diuji lewat firmware)** | Saat tidak berkeliling (hari 0–6, malam, atau saat mengisi daya), rover diam dan `ESP32` mencatat udara **per menit**. Di Tahap 2 cukup diuji di meja dengan rover diparkir. | Dok fisik, stopkontak, dan pengisian daya otomatis baru dibuat di [Tahap 3](./03_PANDUAN_IOT_FINAL_FIELD_READY.md). |
 
 ### B. Perbandingan Objektif Sensor Lingkungan, Sensor Jarak, & Saklar LED
@@ -66,7 +66,7 @@ Agar tidak terjadi *overclaim* kemampuan motor TT `1:48` di sasis akrilik, berik
 | `ESP32` + `1× TB6612FNG` + `Servo` + Sensor + **`Perfboard`** *(atau `2× Breadboard`)* | `~90–120 g` *(perfboard)*<br>`~210–240 g` *(2× breadboard)* | **Keputusan Penting:** Gunakan `2× Breadboard 830` selama pengujian di atas meja; begitu seluruh sensor & AI lulus tes, **pindahkan wiring sinyal ke `Perfboard` (item #13)** sebelum demo berjalan agar bobot turun `~120 g` dan ruang dek lega! |
 | **TOTAL BOBOT ROVER POC** | **`~800–990 g`** *(dengan perfboard)* | **Berada tepat di dalam batas aman motor TT (`≤800–1.000 g`) di lantai datar!** |
 
-> **Catatan tiang sensor:** bobot tiang belum masuk tabel ini. Timbang ulang setelah tiang dipasang; bila total melewati `1.000 g`, pakai tiang yang lebih ringan atau pasang tiang penuh di Tahap 3.
+> **Catatan dudukan sensor:** bobot dudukan belum masuk tabel ini. Timbang ulang setelah dudukan dipasang; bila total melewati `1.000 g`, pakai tiang yang lebih ringan atau pasang tiang penuh di Tahap 3.
 
 ---
 
@@ -82,7 +82,7 @@ Agar tidak terjadi *overclaim* kemampuan motor TT `1:48` di sasis akrilik, berik
 | 2 | <img src="./assets/poc/14_powerbank_5v_3a.jpg" width="110" alt="Powerbank 5V 3A Slim"> | **Powerbank `5V 3A` (`10.000 mAh` *Slim*)** *(Rail 1)* | 1 | **Baterai khusus `Raspberry Pi 4 Model B`:** menyuplai daya terpisah dari jalur motor agar `RPi 4B` tidak *brownout/reboot* saat roda mulai berjalan. | Pemisahan *Dual-Rail* mencegah drop tegangan motor mematikan `RPi 4B`; versi *slim* `10.000 mAh` (~37 Wh) menjaga bobot tetap `≤220 g`. | Wajib tertulis output **`5V ⎓ 3A`** (USB-C PD/QC); hindari powerbank lama mentok `5V/2A`. | **Perlu Dibeli** *(kecuali sudah punya)* |
 | 3 | <img src="./assets/poc/15_usb_c_cable_3a.jpg" width="110" alt="Kabel USB-C 3A Pendek"> | **Kabel Daya USB-C `3A` Pendek (`25–30 cm`)** | 1 | **Penghubung daya Powerbank → `RPi 4B`:** mengalirkan `5V 3A` stabil tanpa rugi tegangan di kabel dan tanpa gulungan kabel berlebih di atas mobil. | Kabel charger murah `1 meter` sering menimbulkan peringatan petir (*undervoltage*) di `Raspberry Pi 4 Model B`. | Panjang `25–30 cm`, rating arus minimal **`3A`**. | **Perlu Dibeli** |
 
-### B. Optik, Pencahayaan, & Sensor di Tiang
+### B. Optik, Pencahayaan, & Sensor Udara
 
 | No | Foto Referensi | Nama Komponen | Qty | Fungsi Utama (*To The Point*) | Alasan Objektif Dipilih | Spesifikasi Wajib | Status |
 | :-: | :---: | :--- | :-: | :--- | :--- | :--- | :--- |
@@ -90,10 +90,10 @@ Agar tidak terjadi *overclaim* kemampuan motor TT `1:48` di sasis akrilik, berik
 | 5 | <img src="./assets/poc/07_servo_sg90_mg90s.jpg" width="110" alt="Servo SG90 MG90S"> | **Servo *Tilt* (`SG90` / `MG90S Metal Gear`)** | 1 | **Leher penggerak kamera:** memiringkan kamera `~45°` ke lantai (foto feses saat berhenti) dan `~0–15°` ke depan (FPV saat disetir). | 1 kamera + 1 servo cukup menghemat biaya & beban dibanding memasang 2 kamera terpisah. | Sudut `180°`, suplai **`5V`** dari `XL4015` (bukan pin `ESP32`!). Disarankan `MG90S` (gigi logam) jika webcam agak berat. | **Sudah Dimiliki** |
 | 6 | <img src="./assets/poc/08_led_strip_5v_5000k.jpg" width="110" alt="LED Putih 5V 5000K"> | **LED Putih `5V` (`5000K CRI >90` + *Diffuser*)** | 1 | **Lampu penerang standar warna feses:** menyala saat rover berhenti di titik zona dan kamera mengambil foto feses, agar warna bercak feses terbaca konsisten oleh AI. | Cahaya lampu kandang kuning/redup membuat AI keliru membedakan feses berdarah vs sekam gelap; putih `5000K CRI >90` menstandarkan warna. | Strip/bar COB **`5V`** putih netral `5000K` (*daylight*), potong `~10–15 cm` (`~150–300 mA`). | **Perlu Dibeli** |
 | 7 | <img src="./assets/poc/09_mosfet_switch_module.jpg" width="110" alt="Modul MOSFET Saklar"> | **Modul Saklar MOSFET `3,3V` (`D4184` / `LR7843` atau Transistor `IRLZ44N`)** | 1 | **Saklar elektronik lampu LED:** membolehkan `ESP32` menyalakan/mematikan `LED 5V` dari website tanpa merusak pin GPIO `ESP32`. | Pin GPIO `ESP32` hanya aman `~12 mA`, sedangkan LED menarik `~200–300 mA`. Tipe `D4184`/`LR7843` terbuka penuh pada sinyal `3,3V` (lebih tepat dari `IRF520`). | MOSFET *logic-level* **`3,3V`**, tegangan beban `5V`. | **Perlu Dibeli** |
-| 8 | <img src="./assets/poc/11_sht31_i2c_sensor.jpg" width="110" alt="Sensor SHT31 I2C"> | **Sensor Suhu & RH `SHT31-D` (I2C)** *(atau langsung probe **`FS304-SHT31`** untuk *reuse* Final)* | 1 | **Pengukur suhu & kelembapan udara di tiang setinggi ayam:** mengevaluasi kondisi kandang otomatis terhadap tabel standar umur resmi **`Cobb 500` & `Ross 308`**. | Jauh lebih akurat & tahan kelembapan tinggi dibanding `DHT22`. Jika budget cukup, beli langsung probe `FS304-SHT31` agar langsung *reuse* ke Final. | Suplai **`3,3V`**, I2C alamat `0x44`, akurasi `±0,2°C` & `±2% RH`. | **Perlu Dibeli** *(Opsi langsung `FS304` untuk Reuse)* |
-| 9 | <img src="./assets/poc/12_dfrobot_sen0567_nh3.jpg" width="110" alt="DFRobot SEN0567"> | **Sensor Tren Gas `NH₃` `DFRobot SEN0567`** | 1 | **Penanda tren gas amonia (`NH₃`) di tiang setinggi ayam:** memberi peringatan ventilasi bila tren amonia meningkat. | Jauh lebih hemat baterai (`<20 mA`) daripada `MQ-137` (`~150 mA` heater) dan **langsung *reuse* ke Versi Final**. Dilabeli jujur sebagai **indikator tren kualitatif `NH₃`**. | Fermion MEMS `NH₃` (`1–300 ppm`), suplai **`3,3V–5V`**, output **Analog (`A`)** ke `ADC1` (`D34`). | **Perlu Dibeli *(Reuse ke Final!)*** |
+| 8 | <img src="./assets/poc/11_sht31_i2c_sensor.jpg" width="110" alt="Sensor SHT31 I2C"> | **Sensor Suhu & RH `SHT31-D` (I2C)** *(atau langsung probe **`FS304-SHT31`** untuk *reuse* Final)* | 1 | **Pengukur suhu & kelembapan udara kandang selama 24 jam:** mengevaluasi kondisi kandang otomatis terhadap tabel standar umur resmi **`Cobb 500` & `Ross 308`**. | Jauh lebih akurat & tahan kelembapan tinggi dibanding `DHT22`. Jika budget cukup, beli langsung probe `FS304-SHT31` agar langsung *reuse* ke Final. | Suplai **`3,3V`**, I2C alamat `0x44`, akurasi `±0,2°C` & `±2% RH`. | **Perlu Dibeli** *(Opsi langsung `FS304` untuk Reuse)* |
+| 9 | <img src="./assets/poc/12_dfrobot_sen0567_nh3.jpg" width="110" alt="DFRobot SEN0567"> | **Sensor Tren Gas `NH₃` `DFRobot SEN0567`** | 1 | **Penanda tren gas amonia (`NH₃`) selama 24 jam:** memberi peringatan ventilasi bila tren amonia meningkat. | Jauh lebih hemat baterai (`<20 mA`) daripada `MQ-137` (`~150 mA` heater) dan **langsung *reuse* ke Versi Final**. Dilabeli jujur sebagai **indikator tren kualitatif `NH₃`**. | Fermion MEMS `NH₃` (`1–300 ppm`), suplai **`3,3V–5V`**, output **Analog (`A`)** ke `ADC1` (`D34`). | **Perlu Dibeli *(Reuse ke Final!)*** |
 | 10 | <img src="./assets/poc/13_hc_sr04_ultrasonic.jpg" width="110" alt="Sensor HC-SR04"> | **Sensor Anti-Tabrak `HC-SR04`** *(atau langsung **`DFRobot A02YYUW` IP67** untuk *reuse* Final)* | 1 | **Sensor jarak depan:** memperlambat laju rover otomatis bila ada ayam, tempat pakan, atau dinding di depan. | Hemat untuk uji meja PoC (atau langsung `A02YYUW` IP67 dengan *blind zone* `3 cm` jika ingin sekalian *reuse* ke Final). | `HC-SR04` (`5V`): pin `ECHO` **WAJIB lewat *voltage divider* `1 kΩ + 2 kΩ`** sebelum masuk `ESP32`! *(Atau `A02YYUW`: langsung aman `3,3V` UART)*. | **Perlu Dibeli** *(Opsi langsung `A02YYUW` untuk Reuse)* |
-| 11 | <img src="./assets/poc/05_esp32_c3_super_mini.jpg" width="110" alt="ESP32-C3 Super Mini"> | **`ESP32-C3 Super Mini`** *(Opsional)* | 1 | **Pembanding uji meja (bukan node kandang):** dipasang diam di tepi meja uji untuk membandingkan suhu/RH titik tetap dengan bacaan tiang sensor rover. | Sudah dimiliki tim; memperkuat pembuktian nilai tambah *bird-level* di depan juri. | MCU RISC-V Wi-Fi `3,3V`, port USB-C (butuh 1 sensor suhu tambahan jika diaktifkan). | **Sudah Dimiliki** *(Opsional)* |
+| 11 | <img src="./assets/poc/05_esp32_c3_super_mini.jpg" width="110" alt="ESP32-C3 Super Mini"> | **`ESP32-C3 Super Mini`** *(Opsional)* | 1 | **Pembanding uji meja (bukan node kandang):** dipasang diam di tepi meja uji untuk membandingkan suhu/RH titik tetap dengan bacaan sensor rover. | Sudah dimiliki tim; memperkuat pembuktian nilai tambah pencatatan per zona di depan juri. | MCU RISC-V Wi-Fi `3,3V`, port USB-C (butuh 1 sensor suhu tambahan jika diaktifkan). | **Sudah Dimiliki** *(Opsional)* |
 
 ### C. Komponen Pasif Tahap 2 & Transisi Ringan ke *Perfboard* (Sebelum Demo Seleksi)
 
@@ -164,7 +164,7 @@ Pasang dan uji **satu per satu di meja terlebih dahulu** (jangan sambungkan semu
 ### Kriteria Lulus Tahap 2 (*Target M1, Akhir Desember 2026*)
 - [ ] Halaman FPV lokal `http://192.168.4.1` dari `RPi 4B` menampilkan video *live* (`<400 ms`), kontrol gerak pelan `0,07–0,1 m/s`, dan *Dead-Man's Switch 500 ms* tetap berfungsi saat internet mati total.
 - [ ] Saat rover berhenti di titik zona, servo menunduk `~45°`, LED `5000K` menyala, foto feses diambil, dan hasil detektor *baseline* Apache-2.0 tampil di daftar triase dasbor.
-- [ ] Data `SHT31` & `SEN0567` dari tiang sensor tampil di Panel 1 Website, dievaluasi otomatis terhadap standar umur resmi **`Cobb 500` / `Ross 308`**, dan tetap tercatat per menit saat rover diparkir (mode stasiun).
+- [ ] Data `SHT31` & `SEN0567` dari rover tercatat 24 jam dan tampil di Panel 1 Website, dievaluasi otomatis terhadap standar umur resmi **`Cobb 500` / `Ross 308`**, dan tetap tercatat per menit saat rover diparkir (mode stasiun).
 
 ---
 

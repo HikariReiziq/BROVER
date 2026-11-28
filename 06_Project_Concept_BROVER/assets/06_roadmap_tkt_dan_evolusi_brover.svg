@@ -73,7 +73,7 @@
         <!-- Fokus BROVER Box -->
         <rect x="448" y="388" width="316" height="122" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
         <text x="460" y="409" font-family="'Montserrat', sans-serif" font-size="10.2" font-weight="800" fill="#475569">FOKUS PENGEMBANGAN BROVER</text>
-        <circle cx="462" cy="430" r="4" fill="#2563EB"/><text x="474" y="434" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Servo kamera, tiang sensor &amp; dok</text><circle cx="462" cy="458" r="4" fill="#2563EB"/><text x="474" y="462" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Uji bak sekam &amp; baterai ≥3 jam</text><circle cx="462" cy="486" r="4" fill="#2563EB"/><text x="474" y="490" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Model CV feses RKNN INT8 + data uji lokal</text>
+        <circle cx="462" cy="430" r="4" fill="#2563EB"/><text x="474" y="434" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Servo kamera, sensor 24 jam &amp; dok</text><circle cx="462" cy="458" r="4" fill="#2563EB"/><text x="474" y="462" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Uji bak sekam &amp; baterai ≥3 jam</text><circle cx="462" cy="486" r="4" fill="#2563EB"/><text x="474" y="490" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Model CV feses RKNN INT8 + data uji lokal</text>
 
         <!-- Bukti Lulus Pill -->
         <rect x="448" y="522" width="316" height="54" rx="11" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1.2"/>

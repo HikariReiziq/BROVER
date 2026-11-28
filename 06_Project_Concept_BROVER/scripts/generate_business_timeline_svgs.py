@@ -228,8 +228,8 @@ def build_svg_4c() -> str:
     nodes = "\n".join([
         uf_node(cx[0], y_l1, nw, nh, "1", "Setup Awal Siklus",
                 "Pilih paket, bibit Cobb/Ross,", "& tanggal DOC masuk (1×)", *green),
-        uf_node(cx[1], y_l1, nw, nh, "2", "Ambil Data 2×/Hari",
-                "Kandang: setir rover via web", "Saku: foto feses dari HP", *green),
+        uf_node(cx[1], y_l1, nw, nh, "2", "Foto Feses 3×/Hari",
+                "Kandang: notifikasi, setir rover", "Saku: foto feses dari HP", *green),
         uf_node(cx[2], y_l1, nw, nh, "3", "Isi Catatan Harian",
                 "Deplesi, pakan, air, vaksin", "& ceklis gejala pernapasan", *green),
         uf_node(cx[4], y_l1, nw, nh, "6", "Triase 3 Tombol",
@@ -241,7 +241,7 @@ def build_svg_4c() -> str:
                 "Kandang: di Orange Pi, offline", "Saku: antre, lalu ke server",
                 "#0D9488", "#0F766E", "#FFFFFF"),
         uf_node(cx[2], y_l2, nw, nh, "5", "Evaluasi & Bukti",
-                "Udara vs standar umur, cuaca", "BMKG & catatan harian ABK", *blue),
+                "Udara 24 jam vs standar umur,", "cuaca BMKG & catatan ABK", *blue),
         uf_node(cx[4], y_l2, nw, nh, "6b", "Kemas Laporan 1-Klik",
                 "Gabung foto feses, ceklis,", "grafik udara & deplesi", *blue),
         uf_node(cx[4], y_l3, nw, nh, "8", "Terima Paket Bukti",
@@ -384,7 +384,7 @@ def build_svg_06() -> str:
             "meaning_1": "Uji purwarupa di lingkungan relevan",
             "meaning_2": "(Mankins, Acta Astronautica, 2009)",
             "bullets": [
-                "Servo kamera, tiang sensor & dok",
+                "Servo kamera, sensor 24 jam & dok",
                 "Uji bak sekam & baterai ≥3 jam",
                 "Model CV feses RKNN INT8 + data uji lokal",
             ],
@@ -595,73 +595,73 @@ def build_svg_07() -> str:
     col_w = (w - 2 * m - 4 * gap) / 5
     xs = [m + i * (col_w + gap) for i in range(5)]
 
-    top_y = 74
-    top_h = 568
+    top_y = 86
+    top_h = 556
     half_h = (top_h - gap) / 2
     bot_y = top_y + top_h + gap
     bot_h = 218
     bot_w = (w - 2 * m - gap) / 2
 
+    # Numbers follow the Strategyzer design order; subtitles are guiding questions for lay readers.
     blocks = "\n".join([
-        bmc_block(xs[0], top_y, col_w, top_h, "Key Partners", "Mitra Strategis (Calon)", [
-            ("PT Zara Propertifarm", "Calon mitra bundling KANOPIS"),
+        bmc_block(xs[0], top_y, col_w, top_h, "8 · Key Partners", "Siapa yang membantu?", [
             ("PT Edura Cipta Gemilang", "Dukungan in-kind alat & rakit"),
-            ("Lab & Biologi UNJ", "Riset klinis, lab & pengajuan HKI"),
-            ("Dinas Pangan & Pertanian", "Kota Cimahi: uji coba, Feb 2027"),
-            ("Dokter Hewan & Pemasok RI", "Validasi gejala; komponen lokal"),
+            ("PT Zara Propertifarm", "Calon mitra bundling kandang"),
+            ("Dokter Hewan & Biologi UNJ", "Validasi gejala & label data"),
+            ("Dinas Pangan & Pertanian", "Uji lapangan Kota Cimahi"),
+            ("Pemasok Lokal", "Komponen & server dalam negeri"),
         ], "#0F766E", "#F0FDFA", "#5EEAD4", "#0D9488", ic_handshake),
 
-        bmc_block(xs[1], top_y, col_w, half_h, "Key Activities", "Kegiatan Inti Tim", [
-            ("Rakit & QC Unit Rover", "Kamera, servo, tiang sensor & dok"),
-            ("Latih & Perbarui Model", "CV feses, data uji foto rover & HP"),
-            ("Dukungan Lapangan", "Pasang dok, ganti sensor & baterai"),
-            ("Pilot & Protokol Pindah", "Uji kandang mitra & SOP sanitasi"),
+        bmc_block(xs[1], top_y, col_w, half_h, "7 · Key Activities", "Apa yang dikerjakan tim?", [
+            ("Rakit & Uji Unit", "Rover, sensor & dok"),
+            ("Latih Model AI", "CV feses dari data lokal"),
+            ("Kunjungan Perawatan", "Servis & sanitasi unit"),
+            ("Pilot Bersama Dokter Hewan", "Uji di kandang mitra"),
         ], "#2563EB", "#EFF6FF", "#93C5FD", "#2563EB", ic_checklist),
 
-        bmc_block(xs[1], top_y + half_h + gap, col_w, half_h, "Key Resources", "Aset & Tim Inti", [
-            ("Tim Multidisiplin Asprak", "4 TI ITS + 1 Dokter Hewan UNJ"),
-            ("Model CV Feses Apache-2.0", "Data uji lokal berlabel dokter hewan"),
-            ("Armada Unit Rover Tim", "Modal unit untuk paket langganan"),
-            ("Desain PCB & Server Pusat", "Carrier PCB, casing & VPS lokal"),
+        bmc_block(xs[1], top_y + half_h + gap, col_w, half_h, "6 · Key Resources", "Apa yang dibutuhkan?", [
+            ("Tim ITS & Dokter Hewan UNJ", "4 TI + 1 dokter hewan"),
+            ("Model AI & Data Uji Lokal", "Berlabel dokter hewan"),
+            ("Armada Unit Rover", "Modal paket langganan"),
+            ("HKI", "Hak cipta software & desain"),
         ], "#0284C7", "#F0F9FF", "#7DD3FC", "#0284C7", ic_layers),
 
-        bmc_block(xs[2], top_y, col_w, top_h, "Value Propositions", "Nilai Utama bagi Peternak", [
-            ("Skrining Feses", "Foto rover berstandar atau foto HP"),
-            ("Udara vs Standar Umur", "Suhu, RH & tren NH₃ vs Cobb/Ross"),
-            ("Catatan Harian & Triase", "Deplesi, pakan, air + 3 tombol"),
-            ("Laporan 1-Klik Dokter", "Foto, ceklis & grafik (WA/PDF)"),
-            ("Bayar Setelah Panen", "Saku Rp75 rb, Kandang Rp750 rb/siklus"),
+        bmc_block(xs[2], top_y, col_w, top_h, "2 · Value Propositions", "Mengapa peternak memilih BROVER?", [
+            ("Udara Terpantau 24 Jam", "Dibanding standar umur Cobb/Ross"),
+            ("Feses Dicek 3× Sehari", "Foto seragam, ditandai AI"),
+            ("Bukti Rapi ke Dokter Hewan", "Laporan 1 klik: foto & grafik"),
+            ("Tetap Jalan Tanpa Internet", "Data tersimpan di rover"),
+            ("Bayar Setelah Panen", "Rp75 rb atau Rp750 rb/siklus"),
         ], "#D97706", "#FFFBEB", "#FCD34D", "#D97706", ic_bulb),
 
-        bmc_block(xs[3], top_y, col_w, half_h, "Customer Relations", "Hubungan Pelanggan", [
-            ("Pendampingan Pasang", "Instalasi dok & onboarding"),
-            ("Dukungan WhatsApp", "Grup peternak & kamus gejala"),
-            ("Kunjungan Lapangan", "Ganti sensor, baterai & update model"),
+        bmc_block(xs[3], top_y, col_w, half_h, "4 · Customer Relationships", "Bagaimana pelanggan dijaga?", [
+            ("Pendampingan Pasang", "Pasang dok & latih ABK"),
+            ("Notifikasi & WhatsApp", "Pengingat putaran & peringatan"),
+            ("Kunjungan per Siklus", "Laporan hasil agar kontrak lanjut"),
         ], "#7C3AED", "#F5F3FF", "#C4B5FD", "#7C3AED", ic_chat),
 
-        bmc_block(xs[3], top_y + half_h + gap, col_w, half_h, "Channels", "Saluran Distribusi", [
-            ("Demo Bersama Dinas", "Uji lapangan Kota Cimahi (rencana)"),
-            ("Bundling Kandang", "Mitra pembangun kandang (rencana)"),
-            ("TSO, Koperasi & Komunitas", "Poultry shop & grup peternak online"),
+        bmc_block(xs[3], top_y + half_h + gap, col_w, half_h, "3 · Channels", "Lewat mana sampai ke peternak?", [
+            ("Dinas Pangan & Pertanian", "Demo & uji lapangan"),
+            ("Pembangun Kandang", "Dipaketkan dengan kandang baru"),
+            ("TSO, Poultry Shop, Koperasi", "Dekat peternak sehari-hari"),
         ], "#6366F1", "#EEF2FF", "#A5B4FC", "#6366F1", ic_truck),
 
-        bmc_block(xs[4], top_y, col_w, top_h, "Customer Segments", "Target Pengguna Utama", [
+        bmc_block(xs[4], top_y, col_w, top_h, "1 · Customer Segments", "Untuk siapa?", [
             ("Peternak Kecil", "3.000–5.000 ekor → BROVER Saku"),
             ("Peternak Menengah–Besar", "≥10.000 ekor → BROVER Kandang"),
-            ("Mitra B2B Kandang", "PT Zara / KANOPIS → Pembelian Unit"),
-            ("Dokter Hewan, TSO & Dinas", "Penerima laporan terstruktur"),
+            ("Pembangun Kandang (B2B)", "PT Zara/KANOPIS → Pembelian Unit"),
         ], "#059669", "#ECFDF5", "#6EE7B7", "#059669", ic_users),
 
-        bmc_block(m, bot_y, bot_w, bot_h, "Cost Structure", "Struktur Biaya (100% Pengadaan Dalam Negeri)", [
-            ("HPP Unit Rover: Rp8,18 jt (eceran) atau ~Rp6,71 jt (grosir + dukungan in-kind PT Edura)", "Modal armada unit langganan; komponen dari e-commerce & distributor lokal RI"),
-            ("Biaya Variabel Rp59–143 rb per Siklus per Unit BROVER Kandang", "Kunjungan 2–4 jam berbasis UMK Kota Cimahi + BBM, bagian server, cadangan sensor"),
-            ("Server, Pilot & HKI", "VPS Rp139 rb/bulan untuk semua pelanggan; biaya pilot & pendaftaran HKI"),
+        bmc_block(m, bot_y, bot_w, bot_h, "9 · Cost Structure", "Biaya apa saja?", [
+            ("Modal Unit: HPP Rp8,18 jt eceran · Rp6,71 jt grosir", "Investasi per rover, kembali dalam 9,7–13,5 siklus"),
+            ("Biaya Variabel: Rp54.600–120.500 per unit per siklus", "Naik setiap unit bertambah: kunjungan teknisi, BBM, cadangan sensor"),
+            ("Biaya Tetap: server Rp139 rb per bulan", "Dibayar berapa pun jumlah unit; teknisi tetap saat 10–15 unit"),
         ], "#BE123C", "#FFF1F2", "#FDA4AF", "#E11D48", ic_receipt),
 
-        bmc_block(m + bot_w + gap, bot_y, bot_w, bot_h, "Revenue Streams", "Dua Paket per Siklus + Opsi Pembelian Unit", [
-            ("BROVER Saku: Rp75.000/siklus, ditagih setelah panen, tanpa perangkat", "Titik impas peternak setara 2,1–3,4 ekor ayam terselamatkan per siklus"),
-            ("BROVER Kandang: Rp750.000/siklus, kontrak minimal 6 siklus", "Titik impas peternak 21–34 ekor; modal unit kembali dalam 9,7–13,5 siklus"),
-            ("Pembelian Unit: Rp11,5 jt/unit, termasuk cloud 6 siklus pertama", "Lalu iuran cloud opsional Rp75 rb/siklus; perawatan oleh pemilik setelah garansi"),
+        bmc_block(m + bot_w + gap, bot_y, bot_w, bot_h, "5 · Revenue Streams", "Dari mana pendapatan?", [
+            ("BROVER Saku: Rp75.000 per siklus", "Foto HP, tanpa perangkat, dibayar setelah panen"),
+            ("BROVER Kandang: Rp750.000 per siklus", "Rover per kandang, kontrak minimal 6 siklus"),
+            ("Pembelian Unit: Rp11,5 juta", "Termasuk cloud 6 siklus, lalu opsional Rp75 rb/siklus"),
         ], "#047857", "#ECFDF5", "#6EE7B7", "#059669", ic_coin),
     ])
 
@@ -674,12 +674,13 @@ def build_svg_07() -> str:
   </defs>
   <rect width="{w}" height="{h}" fill="#FFFFFF"/>
 
-  <text x="800" y="48" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="27" font-weight="800" fill="#0F172A">Business Model Canvas</text>
+  <text x="800" y="44" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="27" font-weight="800" fill="#0F172A">Business Model Canvas BROVER</text>
+  <text x="800" y="69" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13" fill="#475569">Baca dari kanan: untuk siapa dan nilai apa (1–2), lalu cara sampai dan menjaga pelanggan (3–4), pendapatan (5), sumber daya dan kegiatan (6–8), dan biaya (9)</text>
 
   {blocks}
 
   <rect x="36" y="892" width="1528" height="34" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="800" y="913.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Sumber: BPS 2025, paparan PT Zara dan PT Edura, riset harga 29 November 2026  |  Dasar asumsi: concept Bab 9.2 C</text>
+  <text x="800" y="913.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kerangka: Osterwalder &amp; Pigneur (2010)  |  Sumber angka: BPS 2025, paparan mitra, riset harga 29 November 2026, concept Bab 9.2</text>
 </svg>
 """
 
@@ -724,7 +725,7 @@ def build_svg_08() -> str:
         ("1", "Proposal, BMC & Video Purwarupa Tahap 1", 0, 3, "#0D9488", "Berkas & video purwarupa"),
         ("2", "Seleksi Administrasi & Substansi", 2, 4, "#0F766E", "Lolos tahap finalis"),
         ("3", "Bootcamp 4 Modul & Mentoring 3 Pilar", 4, 16, "#2563EB", "Validasi bisnis & teknologi"),
-        ("4", "Rover Tahap 2–3: Servo, Tiang Sensor, Dok", 4, 14, "#1D4ED8", "Unit fisik siap uji"),
+        ("4", "Rover Tahap 2–3: Servo, Sensor, Dok", 4, 14, "#1D4ED8", "Unit fisik siap uji"),
         ("5", "Model CV Feses Apache-2.0 → RKNN INT8", 4, 14, "#3B82F6", "Model ONNX & RKNN INT8"),
         ("6", "Data Uji Lokal Foto Rover & HP Berpasangan", 7, 14, "#0369A1", "Data berlabel dokter hewan"),
         ("7", "Dasbor Web, Catatan ABK & Laporan 1-Klik", 4, 14, "#0284C7", "Dasbor siap uji"),
@@ -896,15 +897,15 @@ def build_svg_08b() -> str:
     # (no, task, person in charge, first week, last week inclusive, workstream colour); mirrors Bab 9.7
     tasks = [
         ("1", "Pendampingan: 4 modul bootcamp & mentoring 3 pilar", "Seluruh tim", 1, 12, MENTOR),
-        ("2", "Rover Tahap 2: Raspberry Pi 4, servo kamera dua posisi, LED, tiang sensor", "Ahmad", 1, 3, HW),
-        ("3", "Firmware: perlambatan sensor jarak, jadwal putaran, mode stasiun", "Ahmad", 2, 6, HW),
+        ("2", "Rover Tahap 2: Raspberry Pi 4, servo kamera dua posisi, LED, dudukan sensor", "Ahmad", 1, 3, HW),
+        ("3", "Firmware: sensor jarak, pencatatan sensor 24 jam, pengingat putaran", "Ahmad", 2, 6, HW),
         ("4", "CV feses: bersihkan data, latih detektor Apache-2.0, ekspor ONNX, uji RPi 4", "Arya", 1, 6, AI),
         ("5", "Dasbor: standar umur, catatan ABK, ceklis, vaksin, triase, laporan 1-klik", "Aditya", 1, 10, SW),
         ("6", "Mekanik Tahap 3: motor, driver, baterai, ban, casing, carrier PCB", "Ahmad", 3, 8, HW),
         ("7", "Data uji lokal: foto rover & HP berpasangan, label dokter hewan, OPG", "Dr. drh. Atin, Arya", 4, 10, AI),
         ("8", "Migrasi Orange Pi 3B & RKNN INT8", "Arya", 7, 10, AI),
         ("9", "Uji bak sekam lembap", "Ahmad, Arya", 8, 9, HW),
-        ("10", "Dok, mode stasiun & uji baterai ≥3 jam", "Ahmad", 9, 10, HW),
+        ("10", "Dok, pencatatan 24 jam & uji baterai ≥3 jam", "Ahmad", 9, 10, HW),
         ("11", "Kalibrasi SEN0567 terhadap alat acuan", "Ahmad, Dr. drh. Atin", 9, 11, HW),
         ("12", "Jalur server BROVER Saku (setelah inferensi rover berjalan)", "Arya, Aditya", 10, 12, SW),
         ("13", "Integrasi, uji KPI & sesi pendek di kandang mitra", "Seluruh tim", 10, 12, SW),

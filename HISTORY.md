@@ -20,6 +20,32 @@
 
 ---
 
+## [2026-11-29 06:00 WIB] — `docs(brover): three daily rounds, 24-hour sensors, concise BMC, rubric fixes, and proposal docx`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: putaran rover 3 kali sehari, yaitu pagi, siang, dan sore, tanpa menulis jam; sensor memantau 24 jam dan putaran hanya untuk feses; posisi sensor tidak disebut karena panduan perakitan belum punya angka; BMC terlalu banyak teks; penilaian ulang tanpa *overclaim*; proposal dari template resmi.
+- **Ringkasan Perubahan:**
+  - **Concept:** jadwal 3 putaran dengan notifikasi dan aturan tunda saat panas; Fitur 2 menjadi Sensor yang Mencatat 24 Jam; semua frasa setinggi ayam dan tiang sensor dihapus; BMC 9.1 menjadi sembilan blok dengan pertanyaan penuntun dan definisi modal unit, biaya variabel, dan biaya tetap; HKI dipindah ke *Key Resources* dengan tarif PP 45/2024; Bab 12 entri 97 Osterwalder dan 98 PP 45/2024.
+  - **Diagram:** 03, 04a, 04b, 04c, 05, 06, 07, 08, 08b, dan 09 dirender ulang; BMC 07 ditulis ulang dengan nomor blok dan teks ringkas.
+  - **Proposal:**
+    - draf MD ditambah tabel posisi terhadap solusi yang ada, celah data feses broiler, kebutuhan mitra, alasan target F1, tabel risiko teknis, dan TA Ketua Tim;
+    - berkas baru `09_Proposal/sumber/build_docx.py` mengisi template resmi menjadi `Proposal_BROVER_HackathonDeepTech2026.docx` dan PDF 14 halaman tanpa data pribadi.
+  - **Dokumen pendukung:** README, MEMORY, aturan agent, konteks tim, panduan IoT 01 sampai 03, peta fitur, prompt Antigravity, dan evaluasi ulang dengan skor per rubrik.
+- **File Terdampak:**
+  - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`, `06_Project_Concept_BROVER/scripts/*.py`, dan `06_Project_Concept_BROVER/assets/03` sampai `09`
+  - `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx` dan `.pdf`, serta `09_Proposal/sumber/*`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `PETA_FITUR_DAN_BUKTI_BROVER.md`, `PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`, dan `tools/notes.py`
+  - `MEMORY.md`, `HISTORY.md`, `.agent/rules/hackathon-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, dan `07_IoT_Hardware_Guide/01` sampai `03`
+- **Alasan / Keputusan Penting:** laporan dan implementasi harus sama, sehingga spesifikasi yang belum ada di panduan perakitan tidak ditulis. Skor per rubrik adalah estimasi internal, kira-kira 3,3 menjadi 3,6 dari 5. Data wawancara peternak, video purwarupa, dan rekam jejak anggota belum ada dan tidak diisi dengan karangan.
+- **Verifikasi:**
+  - grep pola lama 0 di berkas aktif dan SVG;
+  - semua PNG yang berubah dilihat;
+  - validator docx lolos dan halaman PDF dilihat;
+  - batas kata proposal terpenuhi;
+  - `check_style` 0;
+  - 48 tautan evaluasi ulang diuji dua kali dengan hasil sama;
+  - README 0 tautan rusak.
+
+---
+
 ## [2026-11-29 05:00 WIB] — `docs(brover): ground business assumptions, plain-language concept, simpler diagrams, and proposal draft`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: bahasa concept masih kaku, istilah teknis bahasa Inggris jangan diterjemahkan paksa, setiap asumsi bisnis harus punya alasan objektif, dan diagram harus *to the point* untuk orang awam.
 - **Ringkasan Perubahan:**

@@ -3,7 +3,7 @@
 > **Status Kesiapan Hardware Tahap 1:** **`100% LENGKAP & SIAP RAKIT`** *(tinggal membawa `cable ties` & tang potong saat merakit).*  
 > **Posisi dalam Seri Panduan 3 Tahap `BROVER`:**  
 > 1. **Dokumen Ini (`Tahap 1`):** Fokus tunggal merakit **mobil 4WD agar bisa dikendalikan ke mana-mana lewat website di HP/laptop (`http://192.168.4.1`)** menggunakan komponen aktual yang sudah ada di tangan tim (`DOIT ESP32 DEVKIT V1 30-Pin`, `1× TB6612FNG`, `2× Breadboard 830`, `Wintonic INR 18650`, `BMS 2S 8A`, `3× PCT-223`, `Fuse Holder Putar 5×20 mm`, & `Kabel 22 AWG`).  
-> 2. **Lanjut ke [Tahap 2](./02_PANDUAN_TAHAP2_PROTOTYPE_LENGKAP_AI_SENSOR.md):** Menambahkan `Raspberry Pi 4 Model B`, Webcam USB pada `Servo Tilt` dua posisi, `LED 5V`, `SHT31` dan `DFRobot SEN0567` di tiang sensor, & `HC-SR04` terintegrasi penuh ke Website Dashboard.  
+> 2. **Lanjut ke [Tahap 2](./02_PANDUAN_TAHAP2_PROTOTYPE_LENGKAP_AI_SENSOR.md):** Menambahkan `Raspberry Pi 4 Model B`, Webcam USB pada `Servo Tilt` dua posisi, `LED 5V`, `SHT31` dan `DFRobot SEN0567` pada dudukan sensor, & `HC-SR04` terintegrasi penuh ke Website Dashboard.  
 > 3. **Lanjut ke [Tahap 3 (Final)](./03_PANDUAN_IOT_FINAL_FIELD_READY.md):** *Upgrade* perangkat keras siap medan kandang broiler nyata (`TKT 5–6+`).
 >
 > **Catatan:** Dokumen ini **tidak mencantumkan harga** dan **belum memuat blok kode program** — fokus penuh pada inventaris aktual terverifikasi, alasan objektif anti-*overclaim*, wiring warna kabel pin-ke-pin, dan **panduan perakitan fisik super lengkap (Fase 0 s.d. Fase 7)**.

@@ -176,4 +176,5 @@ NOTES = {
     "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.IDR.EUR.SP00.A": "Data ECB: kurs referensi 27 November 2026 Rp20.136,83 per euro.",
     "https://www.tokopedia.com/dc-motor-shop/smart-sensor-ar8500-ammonia-monitor-gas-detector-alat-ukur-amonia-nh3": "Laman produk dicek 29 November 2026: Smart Sensor AR8500 Rp2.750.000.",
     "https://doi.org/10.1186/s13567-020-00837-2": "Crossref judul cocok; abstrak: biaya koksidiosis global sekitar 10,4 miliar pound pada harga 2016, setara 0,16 pound per ekor.",
+    "https://peraturan.go.id/files/pp-no-45-tahun-2024.pdf": "Teks PDF Lampiran IV.A: pencatatan ciptaan Rp200.000 per permohonan; desain industri untuk lembaga pendidikan Rp250.000 per desain.",
 }

@@ -28,15 +28,15 @@
 1. **Judul tetap.** Frasa *Skrining Gejala Penyakit* dipertahankan, karena BROVER bukan alat diagnosis.
 2. **AI hanya satu:** CV feses, yaitu Model #1.
 3. **Dihapus:** AI audio, CV fisik dan perilaku ayam, deteksi bangkai, serta sensor CO2 pada MVP.
-4. **SHT31 dan SEN0567 tetap di rover**, dipasang di tiang setinggi ayam. Node sensor tetap tidak dipakai.
-5. **Mode stasiun:** saat tidak berkeliling, termasuk malam hari dan hari ke-0 sampai 6, rover parkir di dok di dalam kandang dan terus mencatat suhu, kelembapan, dan amonia setiap menit.
+4. **SHT31 dan SEN0567 tetap di rover** dan mencatat 24 jam. Node sensor tetap tidak dipakai.
+5. **Pencatatan 24 jam:** sensor mencatat suhu, kelembapan, dan amonia setiap menit tanpa henti. Saat rover parkir di dok, yaitu malam hari, di antara putaran, dan hari ke-0 sampai 6, data menjadi garis dasar dok atau mode stasiun.
 6. **Amonia disajikan sebagai tren** terhadap garis dasar per zona dan per jam yang sama. SEN0567 dikalibrasi terhadap alat acuan saat pilot.
 7. **Foto feses diambil oleh rover** dengan sudut dan lampu seragam.
    - **Kamera:** kamera USB IMX291 dipasang pada servo tahan air DS3218 dengan dua posisi:
      - posisi depan sekitar 0 sampai 15 derajat untuk tampilan FPV saat operator menyetir, dan kelak untuk CV navigasi;
      - posisi bawah sekitar 45 derajat untuk foto feses.
    - **Dua peran foto HP:** cadangan saat rover tidak bisa masuk pada paket BROVER Kandang, dan jalur utama pada paket BROVER Saku.
-8. **Rover beroperasi setiap hari dari hari ke-7 sampai panen**, dinaikkan bertahap dengan kriteria berhenti. Jadwalnya 2 putaran di MVP, yaitu pagi dan sore pukul 15.00 sampai 16.00, lalu 3 putaran setelah otomatisasi. Rover tidak berkeliling terus-menerus.
+8. **Rover beroperasi setiap hari dari hari ke-7 sampai panen**, dinaikkan bertahap dengan kriteria berhenti. Jadwalnya 3 putaran foto feses per hari, yaitu pagi, siang, dan sore, dengan jam yang diatur peternak dan notifikasi ke HP ABK. Rover tidak berkeliling terus-menerus.
 9. **Kamera termal** hanya untuk riset lanjutan.
 10. **Kasus Hari Farm**, yang merupakan peternakan ayam petelur, diganti dengan sumber broiler.
 11. **Sinkronisasi dokumen dikerjakan pada 28 November 2026.**
@@ -65,13 +65,13 @@
 | Fitur | Masalah yang Dijawab | Alat Utama | Jenis |
 | :--- | :--- | :--- | :--- |
 | F1 Rover Inspeksi dan Foto HP | Foto feses yang seragam di titik zona yang sama setiap hari | Rover dengan kamera IMX291 pada servo DS3218 dua posisi, lampu LED, dan dok di dalam kandang. Aplikasi web untuk unggah foto HP, yang menjadi jalur utama paket BROVER Saku. | Platform |
-| F2 Sensor Mikroklimat di Rover | Cekaman panas dan faktor pemicu penyakit pernapasan, yaitu amonia dan kelembapan | SHT31 dan SEN0567 di tiang rover, aktif saat putaran dan saat parkir di dok | Aturan standar umur Cobb dan Ross |
+| F2 Sensor Mikroklimat di Rover | Cekaman panas dan faktor pemicu penyakit pernapasan, yaitu amonia dan kelembapan | SHT31 dan SEN0567 di rover, mencatat 24 jam, termasuk saat parkir di dok | Aturan standar umur Cobb dan Ross |
 | F3 CV Feses | Skrining tanda penyakit pencernaan pada feses | Orange Pi 3B dengan detektor INT8 | **AI** |
 | F4 Dasbor | Menyatukan semua data menjadi daftar tindakan dan laporan ke dokter hewan | Aplikasi web dan server cloud | Aturan dan tampilan |
 
 **Alur kerja harian:**
 1. **Di luar jam putaran,** rover parkir di dok di dalam kandang dan mencatat suhu, kelembapan, dan tren amonia setiap menit. Pada hari ke-0 sampai 6, rover hanya berada di dok.
-2. **Pagi dan sore pukul 15.00 sampai 16.00,** operator menjalankan rover ke titik zona tetap. Di setiap titik, rover berhenti, mencatat mikroklimat zona, menyalakan lampu, lalu memotret feses. Saat rover tidak bisa masuk, ABK memotret dengan HP.
+2. **Pagi, siang, dan sore,** operator menerima notifikasi lalu menjalankan rover ke titik zona tetap. Di setiap titik, rover berhenti, menyalakan lampu, lalu memotret feses; sensor tetap mencatat sepanjang jalan. Saat rover tidak bisa masuk, ABK memotret dengan HP.
 3. **Orange Pi** menjalankan CV feses. Pada paket BROVER Saku, foto HP diproses di server pusat dengan model yang sama. Feses yang tampak abnormal masuk daftar triase.
 4. **ABK mengisi catatan harian:** ayam mati dan afkir, pakan terpakai, angka meteran air, dan ceklis gejala pernapasan seperti ngorok atau bersin.
 5. **Dasbor** menampilkan status per parameter, tren harian, dan daftar triase dengan 3 tombol: *Akan Saya Cek*, *Terlihat Normal*, dan *Laporkan ke Dokter Hewan*.
@@ -86,10 +86,10 @@
 - **Masalah yang dijawab:** model CV butuh foto feses yang seragam. Foto acak dari HP berbeda sudut, jarak, dan cahaya. Rover memberi titik zona, sudut, dan lampu yang sama setiap hari.
 - **Fungsi:** membawa kamera menyusuri lorong kandang untuk memotret feses di titik zona tetap.
 - **Cara kerja:**
-  1. Setiap hari ada 2 putaran di MVP, yaitu pagi dan sore pukul 15.00 sampai 16.00. Operator menyetir rover lewat halaman web di HP. *Dead-man switch* 500 ms menghentikan motor bila sinyal putus.
+  1. Setiap hari ada 3 putaran, yaitu pagi, siang, dan sore, dengan jam yang diatur peternak. Operator menyetir rover lewat halaman web di HP. *Dead-man switch* 500 ms menghentikan motor bila sinyal putus.
   2. Di setiap titik zona, rover berhenti, mencatat mikroklimat zona untuk F2, dan menyalakan LED 5000K. Lalu servo memiringkan kamera ke posisi bawah sekitar 45 derajat untuk memotret sekam. Selama berjalan, kamera berada di posisi depan sekitar 0 sampai 15 derajat untuk tampilan FPV operator.
   3. Foto langsung diproses F3 di Orange Pi.
-  4. Selesai putaran, rover kembali ke dok di dalam kandang untuk diisi daya sambil tetap mencatat mikroklimat. Ini mode stasiun.
+  4. Selesai putaran, rover kembali ke dok di dalam kandang untuk diisi daya sambil sensor tetap mencatat.
   5. Bila rover tidak bisa masuk, ABK mengunggah foto HP lewat aplikasi web yang sama. Foto itu dikirim lewat Wi-Fi lokal ke Orange Pi. Pada paket BROVER Saku, foto HP adalah jalur utama dan diproses di server pusat.
 - **Alat dan harga eceran dari BOM concept:**
   - Orange Pi 3B, Rp1.950.000;
@@ -107,13 +107,13 @@
   3. Panduan Cobb 2021 menyebut periode gelap penting bagi kekebalan dan konversi pakan, sehingga rover tidak berkeliling pada malam hari.
   4. Penulis SmartEars memilih alat yang diam karena lebih sedikit menimbulkan stres dibanding robot yang berkeliling.
   5. Baterai rover hanya tahan 3 sampai 4 jam.
-  6. Data terus-menerus sudah didapat dari mode stasiun, dan cakupan zona dari putaran.
+  6. Data udara 24 jam sudah didapat dari sensor yang terus mencatat, dan cakupan zona dari putaran.
 
   Setelah otomatisasi, putaran bisa naik menjadi 3 per hari, ditambah putaran khusus bila THI atau amonia di dok melewati ambang.
 
 | Jurnal Rujukan | Isi | Status |
 | :--- | :--- | :-: |
-| [Dennis dkk. 2020](https://doi.org/10.1080/00071668.2020.1759785) | Robot dikemudikan manual untuk mengukur iklim setinggi ayam, hari 3 sampai 37, pada 1.597 Ross 308. Gangguan perilaku terbatas, kematian dan produksi tetap wajar. | Terverifikasi dari abstrak |
+| [Dennis dkk. 2020](https://doi.org/10.1080/00071668.2020.1759785) | Robot dikemudikan manual untuk mengukur iklim kandang, hari 3 sampai 37, pada 1.597 Ross 308. Gangguan perilaku terbatas, kematian dan produksi tetap wajar. | Terverifikasi dari abstrak |
 | [Marin dkk. 2024](https://doi.org/10.1016/j.psj.2024.103710) | Robot 6,2 kg dengan *ground clearance* 4 sampai 8 cm, hari 7 sampai 42, kandang komersial Cobb 500 sampai 32 kg per m2. Gangguan terbesar terjadi pada minggu pertama. | Terverifikasi |
 | [Parajuli dkk. 2020](https://doi.org/10.13031/trans.13644) | Ayam umur 2 sampai 8 minggu. Robot tidak menimbulkan stres lebih besar daripada manusia. | Terverifikasi dari abstrak |
 | [Balthazar dkk. 2024](https://doi.org/10.3390/ani14071014) | Robot terlalu lambat, yaitu 0,04 m/s menurut [teks penuhnya](https://pmc.ncbi.nlm.nih.gov/articles/PMC11011048/), membuat ayam tidak menyingkir sehingga terjadi benturan | Terverifikasi |
@@ -132,27 +132,27 @@
   - kecepatan awal 0,07 sampai 0,1 m/s;
   - tambahkan fitur unggah foto HP;
   - tempatkan dok di dalam kandang, di area *brooding* atau tengah kandang, lengkap dengan stopkontak;
-  - buat jadwal putaran dan mode stasiun di firmware dan dasbor;
+  - buat pengingat jadwal putaran di dasbor dan pencatatan sensor 24 jam di firmware;
   - pasang kamera IMX291 pada servo DS3218 dengan dua posisi, yaitu depan untuk FPV dan bawah untuk feses. Dua kamera USB tetap, satu menghadap depan dan satu menghadap bawah, hanya cadangan bila servo bermasalah saat uji lapangan.
 
 ### F2. Sensor Mikroklimat di Rover: Suhu, Kelembapan, dan Tren Amonia
 
 - **Masalah yang dijawab:**
-  - **Cekaman panas.** Suhu di atas 32,8 derajat dan THI di atas 79 pada pukul 16.00 memprediksi kematian broiler, menurut [Mohammadi dkk. 2026](https://doi.org/10.17582/journal.aavs/2026/14.5.1100.1111).
+  - **Cekaman panas.** Suhu di atas 32,8 derajat dan THI di atas 79 pada pengukuran sore hari memprediksi kematian broiler, menurut [Mohammadi dkk. 2026](https://doi.org/10.17582/journal.aavs/2026/14.5.1100.1111).
   - **Pemicu penyakit pernapasan.** Menurut [Medion 2026](https://www.medion.co.id/en/info-medion/overview-of-poultry-disease-analysis-2025-disease-projection-2026/), penyakit pernapasan bakterial dipicu ventilasi buruk, kepadatan, amonia tinggi, dan fluktuasi cuaca. Penyakit yang disebut adalah CRD, CRD kompleks, colibacillosis, coryza, dan fowl cholera. Amonia tinggi juga disebut memicu ILT.
-- **Fungsi:** mengukur kondisi udara setinggi ayam di setiap zona saat putaran, dan terus-menerus di satu titik saat rover parkir di dok, lalu memberi status dan rekomendasi tindakan.
+- **Fungsi:** mencatat kondisi udara kandang selama 24 jam, di dok saat rover parkir dan per zona saat rover berkeliling, lalu memberi status dan rekomendasi tindakan.
 - **Cara kerja:**
-  1. SHT31 dan SEN0567 dipasang di tiang rover setinggi ayam, jauh dari panas Orange Pi dan motor supaya bacaan suhu tidak bias.
+  1. SHT31 dan SEN0567 dipasang di rover dan mencatat setiap menit.
   2. **Saat putaran,** rover berhenti di titik zona tetap, misalnya dekat inlet, tengah, dan dekat kipas, sampai bacaan stabil. Lama berhenti ditentukan saat pilot.
-  3. **Saat parkir di dok,** rover mencatat setiap menit. Ini mode stasiun. Pada hari ke-0 sampai 6, rover hanya berada di dok.
+  3. **Saat parkir di dok,** sensor tetap mencatat setiap menit. Ini mode stasiun. Pada hari ke-0 sampai 6, rover hanya berada di dok.
   4. Suhu dan kelembapan dibandingkan dengan tabel standar umur Cobb atau Ross, lalu THI dihitung.
   5. Amonia ditampilkan sebagai tren. Data per zona dibandingkan dengan data jam yang sama di hari-hari sebelumnya, dan data dok dibandingkan dengan garis dasarnya. Saat pilot, SEN0567 dikalibrasi terhadap alat acuan pinjaman, supaya ambang 10 dan 25 ppm bisa dipakai.
   6. Dasbor menampilkan status per parameter, yaitu Normal, Waspada, atau Bahaya, beserta tindakan yang disarankan. Tidak ada skor 0 sampai 100.
 - **Alat dan biaya:** tidak ada tambahan biaya. Probe SHT31 Rp325.000 dan SEN0567 Rp230.000 sudah ada di BOM concept, begitu pula dok sebagai *Cleaning Dock*. Yang perlu disiapkan hanya stopkontak di dalam kandang.
 - **Kenapa tidak memakai node sensor tetap:**
-  - [Dennis dkk. 2020](https://doi.org/10.1080/00071668.2020.1759785) menulis bahwa kandang broiler besar hanya punya sedikit sensor tetap, letaknya sering jauh di atas zona ayam, dan memasang jaringan sensor tetap yang rapat tidak hemat biaya. Robot yang berkeliling bisa mengukur iklim setinggi ayam di banyak lokasi.
+  - [Dennis dkk. 2020](https://doi.org/10.1080/00071668.2020.1759785) menulis bahwa kandang broiler besar hanya punya sedikit sensor tetap, letaknya sering jauh di atas zona ayam, dan memasang jaringan sensor tetap yang rapat tidak hemat biaya. Robot yang berkeliling bisa mengukur iklim kandang di banyak lokasi.
   - [Octopus XO](https://www.octopusbiosafety.com/en/faq/xo-en/) juga mencatat suhu, kelembapan, dan amonia sambil bekerja.
-  - Celah waktu di antara putaran ditutup oleh mode stasiun. Alarm kipas mati atau listrik padam tetap menjadi tugas kontroler closed house, yang di Indonesia sudah memakai kontrol lingkungan otomatis menurut [Rosyida dkk. 2026](https://doi.org/10.48084/etasr.17149).
+  - Celah waktu di antara putaran ditutup oleh sensor yang mencatat 24 jam. Alarm kipas mati atau listrik padam tetap menjadi tugas kontroler closed house, yang di Indonesia sudah memakai kontrol lingkungan otomatis menurut [Rosyida dkk. 2026](https://doi.org/10.48084/etasr.17149).
 - **Data dan model:** tidak memakai AI. Fitur ini memakai aturan dari panduan resmi dan jurnal.
 
 | Parameter | Target atau Ambang | Sumber |
@@ -202,7 +202,7 @@
   - Kepekaan SEN0567 terhadap gas lain tidak dicantumkan.
   - CO2 tidak diukur pada MVP. Alasannya ada di Bab 4.3.
 - **Pekerjaan tim:**
-  - pasang tiang sensor setinggi ayam, jauh dari sumber panas rover;
+  - pasang dudukan sensor di rover;
   - tempatkan dok di dalam kandang dengan stopkontak, di area *brooding* atau tengah kandang;
   - lapisi papan sirkuit agar tahan disinfektan, belajar dari pengalaman SmartEars;
   - tentukan lama berhenti per zona dan kalibrasi SEN0567 saat pilot;
@@ -375,7 +375,7 @@
 
 **Usulan kalimat pembuka Ringkasan di concept:**
 
-> BROVER memantau amonia, kelembapan, dan suhu setinggi ayam sebagai faktor pemicu penyakit pernapasan, menskrining tanda penyakit pencernaan pada feses dengan computer vision, dan meneruskan bukti ke dokter hewan, tanpa mengklaim diagnosis.
+> BROVER memantau amonia, kelembapan, dan suhu kandang selama 24 jam sebagai faktor pemicu penyakit pernapasan, menskrining tanda penyakit pencernaan pada feses dengan computer vision, dan meneruskan bukti ke dokter hewan, tanpa mengklaim diagnosis.
 
 ---
 
@@ -421,12 +421,12 @@
 | No | Tindakan | Berkas atau Area | Prioritas | Kriteria Selesai |
 | :-: | :--- | :--- | :-: | :--- |
 | 1 | Hapus Model #2 CV fisik termasuk kata *carcass*, hapus Fitur 4 audio, dan ubah kategori Panel 2 menjadi CV feses dan ceklis ABK | Concept Bab 4, 5, dan 6 | P0 | Tidak ada lagi klaim AI audio, CV fisik, atau bangkai |
-| 2 | Pertahankan SHT31 dan SEN0567 di rover pada tiang setinggi ayam. Tambahkan mode stasiun, dok di dalam kandang, dan jadwal 2 putaran per hari. Hapus mikrofon dari BOM. Servo DS3218 tetap dipakai untuk dua posisi kamera. | Concept Bab 4.1, 6, 7, dan 8.2 | P0 | Fitur 1, Fitur 2, dan BOM sesuai desain baru |
+| 2 | Pertahankan SHT31 dan SEN0567 di rover yang mencatat 24 jam. Tambahkan dok di dalam kandang dan jadwal 3 putaran foto feses per hari, pagi, siang, dan sore. Hapus mikrofon dari BOM. Servo DS3218 tetap dipakai untuk dua posisi kamera. | Concept Bab 4.1, 6, 7, dan 8.2 | P0 | Fitur 1, Fitur 2, dan BOM sesuai desain baru |
 | 3 | Ganti kasus Hari Farm dengan Hartady 2026 dan Sunandar 2024 | Concept Bab 3.1 | P0 | Semua kasus latar belakang berasal dari broiler |
 | 4 | Tulis kalimat pembuka Ringkasan dari Bab 5 dokumen ini | Concept Ringkasan dan Bab 4 | P0 | Hubungan dengan penyakit pernapasan terlihat sejak kalimat pertama |
 | 5 | Koreksi tabel dataset: Zenodo 5801834 tanpa label YOLO, serta hapus dataset audio, fisik, dan bangkai | Concept Bab 11A, panduan IoT Tahap 2 dan 3 | P0 | Setiap dataset sesuai fitur yang tersisa |
 | 6 | Tambah unggah foto HP ke Fitur 1 dan tech stack, sebagai cadangan paket BROVER Kandang dan jalur utama paket BROVER Saku | Concept Bab 4.1 dan 5 | P0 | Kedua peran foto HP dan jalur server Saku tertulis |
-| 7 | Pasang tiang sensor, uji lama berhenti per zona, dan kalibrasi SEN0567 saat pilot | Prototipe | P1 | Ambang 10 dan 25 ppm bisa dipakai |
+| 7 | Pasang dudukan sensor, uji kelengkapan data 24 jam, dan kalibrasi SEN0567 saat pilot | Prototipe | P1 | Ambang 10 dan 25 ppm bisa dipakai |
 | 8 | Kumpulkan data uji lokal feses broiler di atas sekam | Model #1 | P1 | Ada data uji berlabel dokter hewan dan OPG |
 | 9 | Panel tren deplesi, pakan, dan air, ceklis gejala pernapasan, dan catatan vaksin | Dasbor | P1 | Peringatan teruji |
 | 10 | Bumper lunak, aturan sensor jarak, dan uji rover bertahap mulai hari ke-7 | Rover | P1 | Data sentuhan dan waktu putaran tercatat |

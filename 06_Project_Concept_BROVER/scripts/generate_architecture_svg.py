@@ -321,7 +321,7 @@ def build_svg() -> str:
     # Sensor rows in Zone 1
     sensor_specs = [
         (296, "Kamera IMX291 + Servo", "Depan: FPV | Bawah 45°: foto feses", icon_camera, "#99F6E4", "#CCFBF1", "#0F766E"),
-        (386, "Sensor di Tiang Setinggi Ayam", "Suhu, RH & tren NH₃ per zona + dok", icon_thermo_air, "#99F6E4", "#CCFBF1", "#0F766E"),
+        (386, "Sensor Udara 24 Jam", "Suhu, RH & tren NH₃ di dok + per zona", icon_thermo_air, "#99F6E4", "#CCFBF1", "#0F766E"),
         (476, "BROVER Saku: Foto HP", "Peternak kecil memotret feses di HP", icon_camera, "#FCD34D", "#FEF3C7", "#B45309"),
     ]
     sensor_cards_svg = []
@@ -339,7 +339,7 @@ def build_svg() -> str:
         (296, "1. Udara vs Umur Ayam", "Normal, Waspada, atau Bahaya", "vs Cobb/Ross + THI & tren NH₃", icon_gauge),
         (416, "2. Triase 3 Tombol", "Feses abnormal & ceklis gejala", "Akan Dicek / Normal / Lapor", icon_alert_scan),
         (536, "3. Tren Harian ABK", "Deplesi, pakan, air & vaksin", "peringatan saat berubah tajam", icon_clipboard),
-        (656, "4. Kendali Rover & Laporan", "Kendali rover (paket Kandang)", "& Laporan 1-Klik dokter hewan", icon_map_control),
+        (656, "4. Jadwal & Notifikasi", "Putaran pagi, siang, sore (Kandang)", "& Laporan 1-Klik dokter hewan", icon_map_control),
     ]
     panel_cards_svg = []
     for py, ptitle, pl1, pl2, picon_fn in panel_specs:
@@ -449,8 +449,8 @@ def build_svg() -> str:
   <rect x="{z1_in_x}" y="186" width="{z1_in_w}" height="96" rx="14" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.5" filter="url(#cardShadow)"/>
   {icon_rover(z1_in_x + 12, 205)}
   <text x="{z1_in_x + 108}" y="216" font-family="'Montserrat', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Rover Inspeksi (Kandang)</text>
-  <text x="{z1_in_x + 108}" y="236" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">Berhenti di titik zona, 2×/hari;</text>
-  <text x="{z1_in_x + 108}" y="253" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">parkir di dok = mode stasiun</text>
+  <text x="{z1_in_x + 108}" y="236" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">Foto feses 3×/hari: pagi, siang,</text>
+  <text x="{z1_in_x + 108}" y="253" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">sore; lalu parkir di dok</text>
   <rect x="{z1_in_x + 108}" y="260" width="168" height="17" rx="8.5" fill="#F0FDFA" stroke="#99F6E4" stroke-width="0.9"/>
   <text x="{z1_in_x + 192}" y="272" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="9.6" font-weight="600" fill="#0F766E">1 unit = 1 kandang</text>
 

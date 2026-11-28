@@ -73,8 +73,8 @@
       <rect x="476.8" y="170" width="210" height="94" rx="14" fill="#FFFFFF" stroke="#10B981" stroke-width="1.8"/>
       <circle cx="498.8" cy="194" r="12.5" fill="#059669"/>
       <text x="498.8" y="198.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">2</text>
-      <text x="518.8" y="198" font-family="'Montserrat', sans-serif" font-size="12.4" font-weight="700" fill="#0F172A">Ambil Data 2×/Hari</text>
-      <text x="492.8" y="224" font-family="'Open Sans', sans-serif" font-size="11.4" fill="#475569">Kandang: setir rover via web</text>
+      <text x="518.8" y="198" font-family="'Montserrat', sans-serif" font-size="12.4" font-weight="700" fill="#0F172A">Foto Feses 3×/Hari</text>
+      <text x="492.8" y="224" font-family="'Open Sans', sans-serif" font-size="11.4" fill="#475569">Kandang: notifikasi, setir rover</text>
       <text x="492.8" y="242" font-family="'Open Sans', sans-serif" font-size="11.4" fill="#475569">Saku: foto feses dari HP</text>
     </g>
 
@@ -119,8 +119,8 @@
       <circle cx="743.6" cy="400" r="12.5" fill="#1D4ED8"/>
       <text x="743.6" y="404.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">5</text>
       <text x="763.6" y="404" font-family="'Montserrat', sans-serif" font-size="12.4" font-weight="700" fill="#0F172A">Evaluasi &amp; Bukti</text>
-      <text x="737.6" y="430" font-family="'Open Sans', sans-serif" font-size="11.4" fill="#475569">Udara vs standar umur, cuaca</text>
-      <text x="737.6" y="448" font-family="'Open Sans', sans-serif" font-size="11.4" fill="#475569">BMKG &amp; catatan harian ABK</text>
+      <text x="737.6" y="430" font-family="'Open Sans', sans-serif" font-size="11.4" fill="#475569">Udara 24 jam vs standar umur,</text>
+      <text x="737.6" y="448" font-family="'Open Sans', sans-serif" font-size="11.4" fill="#475569">cuaca BMKG &amp; catatan ABK</text>
     </g>
 
     <g filter="url(#softShadow)">

@@ -35,7 +35,7 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
     - kecepatan 0,07 sampai 0,1 m/s;
     - kamera IMX291 pada servo DS3218 dua posisi;
     - LED 5000K.
-  - **F2, mikroklimat:** SHT31 dan SEN0567 dipasang di tiang setinggi ayam, ditambah mode stasiun di dok dalam kandang.
+  - **F2, mikroklimat:** SHT31 dan SEN0567 di rover mencatat 24 jam, termasuk saat parkir di dok. Posisi sensor tidak ditulis di dokumen.
   - **F3, CV feses sebagai satu-satunya AI:**
     - detektor Apache-2.0, YOLOX atau RT-DETR;
     - berjalan sebagai RKNN INT8 di Orange Pi 3B dan ONNX di server;
@@ -48,8 +48,8 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
     - laporan 1-klik ke dokter hewan;
     - cuaca BMKG dan Open-Meteo.
 - **Operasi:**
-  - Hari 0 sampai 6: mode stasiun.
-  - Hari ke-7 sampai panen: 2 putaran per hari, pagi dan pukul 15.00 sampai 16.00, dengan kriteria berhenti sesi.
+  - Sensor mencatat 24 jam sejak hari 0.
+  - Hari ke-7 sampai panen: 3 putaran foto feses per hari, pagi, siang, dan sore, dengan jam diatur peternak dan notifikasi ke HP ABK. Jam tidak ditulis di dokumen.
 - **Paket:**
   - **BROVER Saku:** Rp75 ribu per siklus, memakai foto HP.
   - **BROVER Kandang:** Rp750 ribu per siklus, minimal 6 siklus, satu unit untuk satu kandang.

@@ -15,7 +15,7 @@
   <rect x="486" y="16" width="308" height="24" rx="12" fill="#CCFBF1"/>
   <text x="640" y="32" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#0F766E">DENAH OPERASI KANDANG BROILER</text>
   <text x="640" y="69" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="25" font-weight="800" fill="#0F172A">Pola Jalur Inspeksi Rover di Kandang Broiler</text>
-  <text x="640" y="95" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.5" fill="#475569">Rover berhenti di titik zona tetap, 2 putaran per hari (pagi &amp; 15.00–16.00); hari 0–6 dan di luar putaran parkir di dok sebagai mode stasiun</text>
+  <text x="640" y="95" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.5" fill="#475569">Rover memotret feses di titik zona tetap 3 kali sehari, pagi, siang, dan sore; sensor udara mencatat 24 jam, juga saat rover parkir di dok</text>
 
   <!-- ================= BARN FLOORPLAN ================= -->
   <rect x="44" y="112" width="872" height="676" rx="22" fill="#FFFBEB" stroke="#B45309" stroke-width="2.6" filter="url(#softShadow)"/>
@@ -89,7 +89,7 @@
       <circle cx="200.0" cy="515" r="2.6" fill="#7C3AED"/>
     </g>
           <text x="219.0" y="511" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona A1</text>
-          <text x="219.0" y="528" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Cek feses &amp; udara</text>
+          <text x="219.0" y="528" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Foto feses</text>
         </g>
         <g filter="url(#softShadow)">
           <rect x="180.0" y="291" width="146" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
@@ -100,7 +100,7 @@
       <circle cx="200.0" cy="315" r="2.6" fill="#7C3AED"/>
     </g>
           <text x="219.0" y="311" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona A2</text>
-          <text x="219.0" y="328" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Cek feses &amp; udara</text>
+          <text x="219.0" y="328" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Foto feses</text>
         </g>
         <g filter="url(#softShadow)">
           <rect x="422.0" y="291" width="146" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
@@ -111,7 +111,7 @@
       <circle cx="442.0" cy="315" r="2.6" fill="#7C3AED"/>
     </g>
           <text x="461.0" y="311" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona B2</text>
-          <text x="461.0" y="328" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Cek feses &amp; udara</text>
+          <text x="461.0" y="328" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Foto feses</text>
         </g>
         <g filter="url(#softShadow)">
           <rect x="422.0" y="598" width="146" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
@@ -122,7 +122,7 @@
       <circle cx="442.0" cy="622" r="2.6" fill="#7C3AED"/>
     </g>
           <text x="461.0" y="618" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona B1</text>
-          <text x="461.0" y="635" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Cek feses &amp; udara</text>
+          <text x="461.0" y="635" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Foto feses</text>
         </g>
         <g filter="url(#softShadow)">
           <rect x="656.0" y="396" width="146" height="48" rx="11" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
@@ -133,7 +133,7 @@
       <circle cx="676.0" cy="420" r="2.6" fill="#7C3AED"/>
     </g>
           <text x="695.0" y="416" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="700" fill="#4C1D95">Zona C1</text>
-          <text x="695.0" y="433" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Cek feses &amp; udara</text>
+          <text x="695.0" y="433" font-family="'Open Sans', sans-serif" font-size="10.2" font-weight="600" fill="#6D28D9">Foto feses</text>
         </g>
   
     <g filter="url(#softShadow)">
@@ -158,8 +158,8 @@
   <rect x="960" y="186" width="260" height="74" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
   <line x1="972" y1="223" x2="1012" y2="223" stroke="#0D9488" stroke-width="3.5" stroke-dasharray="7,4" marker-end="url(#pathArrow)"/>
   <text x="1028" y="213" font-family="'Montserrat', sans-serif" font-size="12.2" font-weight="700" fill="#0F172A">Jalur Putaran (Huruf U)</text>
-  <text x="1028" y="232" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">0,07–0,1 m/s, 2 putaran/hari:</text>
-  <text x="1028" y="247" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">pagi &amp; pukul 15.00–16.00</text>
+  <text x="1028" y="232" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">0,07–0,1 m/s, 3 putaran/hari:</text>
+  <text x="1028" y="247" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">pagi, siang, sore (jam diatur)</text>
 
   <!-- Legend Item 2: Nipple & Pan Feeder -->
   <rect x="960" y="274" width="260" height="80" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
@@ -177,8 +177,8 @@
       <circle cx="988" cy="409" r="2.6" fill="#7C3AED"/>
     </g>
   <text x="1016" y="397" font-family="'Montserrat', sans-serif" font-size="12.2" font-weight="700" fill="#4C1D95">Titik Zona Tetap</text>
-  <text x="1016" y="416" font-family="'Open Sans', sans-serif" font-size="11.1" fill="#475569">Berhenti: foto feses + LED</text>
-  <text x="1016" y="432" font-family="'Open Sans', sans-serif" font-size="11.1" fill="#475569">+ baca suhu, RH &amp; tren NH&#8323;</text>
+  <text x="1016" y="416" font-family="'Open Sans', sans-serif" font-size="11.1" fill="#475569">Berhenti untuk foto feses</text>
+  <text x="1016" y="432" font-family="'Open Sans', sans-serif" font-size="11.1" fill="#475569">dengan lampu LED seragam</text>
 
   <!-- Legend Item 4: Visual Finding -->
   <rect x="960" y="464" width="260" height="82" rx="12" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
@@ -197,14 +197,14 @@
   <rect x="972" y="582" width="34" height="30" rx="7" fill="#0F766E"/>
   <text x="989" y="601" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8.5" font-weight="800" fill="#FFFFFF">DOK</text>
   <text x="1018" y="588" font-family="'Montserrat', sans-serif" font-size="12.2" font-weight="700" fill="#0F766E">Dok di Dalam Kandang</text>
-  <text x="1018" y="606" font-family="'Open Sans', sans-serif" font-size="11.1" fill="#334155">Mode stasiun: catat per menit,</text>
+  <text x="1018" y="606" font-family="'Open Sans', sans-serif" font-size="11.1" fill="#334155">Sensor tetap mencatat 24 jam,</text>
   <text x="1018" y="621" font-family="'Open Sans', sans-serif" font-size="11.1" fill="#334155">isi daya &amp; sanitasi roda</text>
 
   <!-- Compact Mode Info Strip -->
   <rect x="960" y="654" width="260" height="114" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
   <text x="976" y="680" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="800" fill="#1E40AF">MODE PENGENDALIAN</text>
   <text x="976" y="704" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Saat Ini:</text>
-  <text x="976" y="721" font-family="'Open Sans', sans-serif" font-size="11.3" fill="#334155">Disetir lewat web (Wi-Fi lokal)</text>
+  <text x="976" y="721" font-family="'Open Sans', sans-serif" font-size="11.3" fill="#334155">Disetir lewat web + notifikasi jadwal</text>
   <text x="976" y="743" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Kelak:</text>
   <text x="976" y="760" font-family="'Open Sans', sans-serif" font-size="11.3" fill="#334155">CV navigasi + jadwal otomatis</text>
 
