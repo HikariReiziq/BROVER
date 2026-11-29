@@ -75,7 +75,7 @@ Rumusan masalah yang dijawab BROVER adalah sebagai berikut:
 
 ### 2.2. Solusi dan Teknologi
 
-BROVER adalah kendaraan inspeksi beroda pembawa kamera dan sensor udara yang berkeliling lorong kandang sesuai jadwal peternak [13]. Saat berkeliling, BROVER memotret kotoran ayam yang ditemukan dengan cahaya seragam untuk diskrining kecerdasan buatan sekaligus memantau suhu, kelembapan, dan tren gas amonia di tiap zona, lalu tetap mencatat udara 24 jam saat parkir di dok. Seluruh hasil dikirim ke aplikasi website untuk evaluasi standar umur dan laporan dokter hewan. Tahap awal memakai kendali web nirkabel dan diarahkan menuju pergerakan otomatis.
+BROVER adalah kendaraan inspeksi beroda pembawa kamera dan seperangkat sensor yang berkeliling lorong kandang sesuai jadwal peternak [13]. Saat berkeliling, BROVER memotret kotoran ayam yang ditemukan dengan cahaya seragam untuk diskrining kecerdasan buatan sekaligus memantau suhu, kelembapan, dan tren gas amonia di tiap zona, lalu tetap mencatat udara 24 jam saat parkir di dok. Seluruh hasil dikirim ke aplikasi website untuk evaluasi standar umur dan laporan dokter hewan. Tahap awal memakai kendali web nirkabel dan diarahkan menuju pergerakan otomatis.
 
 Agar tetap berjalan saat sinyal putus, BROVER menerapkan arsitektur *edge-cloud*. Komputer mini Raspberry Pi atau Orange Pi di rover mengolah foto dan menyimpan data lokal tanpa internet, lalu menyinkronkannya ke server *cloud* dan aplikasi website saat koneksi pulih. BROVER Saku memproses foto ponsel di *cloud*.
 
@@ -238,7 +238,7 @@ Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada T
 
 | Jenis Luaran | Luaran | Indikator Keberhasilan | Waktu |
 | :--- | :--- | :--- | :--- |
-| Produk fisik | Purwarupa BROVER Kandang: rover, sensor udara, dan dok | Lulus KPI keselamatan, *runtime* minimal 3 jam, uji bak sekam, dan sesi pendek di kandang | Akhir Bulan 3 |
+| Produk fisik | Purwarupa BROVER Kandang: rover, seperangkat sensor, dan dok | Lulus KPI keselamatan, *runtime* minimal 3 jam, uji bak sekam, dan sesi pendek di kandang | Akhir Bulan 3 |
 | Produk digital | Dasbor PWA dan halaman kendali rover | Panel standar umur, tren harian, triase, dan laporan satu klik berjalan | Akhir Bulan 3 |
 | Model AI | Detektor feses Apache-2.0 dalam format ONNX dan INT8 untuk NPU | F1 pada data uji lokal dilaporkan per sumber foto | Akhir Bulan 3 |
 | Data | Data uji lokal feses broiler di atas sekam dengan label yang divalidasi dokter hewan | Jumlah sampel dan sebaran kelas dilaporkan | Bulan 2 |

@@ -20,6 +20,20 @@
 
 ---
 
+## [2026-11-29 12:00 WIB] — `docs(proposal): use seperangkat sensor in section 2.2 and table 10`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: pada kalimat pembuka Bab 2.2 dan luaran produk fisik Tabel 10, frasa *"sensor udara"* diganti menjadi **"seperangkat sensor"** agar mencakup seluruh sensor rover (suhu, kelembapan, gas amonia, jarak, dan arus baterai) serta selaras dengan kata *Multisensor* di judul.
+- **Ringkasan Perubahan:**
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`: mengubah *"kamera dan sensor udara"* (Bab 2.2) dan *"rover, sensor udara, dan dok"* (Tabel 10) menjadi **"seperangkat sensor"**.
+  - `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `Proposal_BROVER_HackathonDeepTech2026.docx`, dan `.pdf` (14 halaman) dibangun ulang.
+- **File Terdampak:**
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`, `HISTORY.md`
+- **Alasan / Keputusan Penting:**
+  - Rover membawa lebih dari sekadar sensor udara (juga sensor jarak dan arus daya), sehingga *"seperangkat sensor"* lebih akurat dan konsisten dengan judul multisensor.
+- **Verifikasi:**
+  - Hitungan kata proposal tetap sama (ES 480/500, Bab 2 992/1.000, Bab 4.2 246/250); validator OOXML docx lolos; PDF tetap 14 halaman; `check_style.py` = 0 masalah.
+
+---
+
 ## [2026-11-29 11:45 WIB] — `docs(proposal): focus section 2.2 on rover inspection workflow and remove default schedule from proposal`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: pada bagian solusi proposal tidak perlu menyebut jadwal bawaan (*pagi, siang, dan sore setelah masa brooding*) dan tidak perlu menonjolkan pekerja menyetir rover; fokuskan pada cara kerja BROVER berkeliling, memotret kotoran yang ditemukan, memantau suhu, kelembapan, dan gas amonia, lalu mengirimnya ke aplikasi website menuju pergerakan otomatis.
 - **Ringkasan Perubahan:**
