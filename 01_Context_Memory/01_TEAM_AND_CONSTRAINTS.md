@@ -17,7 +17,7 @@
 | 2 | **Ahmad Syauqi Reza** | **Hacker** *(Arsitektur, IoT, Website, & Backend)* | Mahasiswa Teknologi Informasi **ITS** — arsitektur sistem, IoT dan firmware `ESP32`, website `Next.js` PWA, & *backend* `Golang`. |
 | 3 | **Arya Bisma Putra Refman** | **Hacker** *(Deep Learning & Computer Vision)* | Mahasiswa Teknologi Informasi **ITS** — *deep learning* dan *computer vision* feses: data, pelatihan, kuantisasi INT8, evaluasi per sumber foto, & inferensi BROVER Saku. |
 | 4 | **Aditya Reza Daffansyah** | **Hipster** *(Desain, BMC, & Proposal)* | Mahasiswa Teknologi Informasi **ITS** — desain UI/UX dasbor dan casing, *Business Model Canvas*, & penyusunan proposal. |
-| 5 | **Dr. drh. Atin Supiyani, M.Si.** | **Anggota Tim — Pakar Domain Veteriner** | **Dosen Aktif Biologi UNJ (Dokter Hewan)** — bidang **Fisiologi & Kesehatan Hewan**. Memenuhi syarat wajib legal-administratif `[Pedoman, Hal. 3]` sekaligus menjadi validator biologi: validasi label data uji lokal, kamus gejala, ambang THI dan amonia, validasi klinis, & pengawalan etika uji lapangan. |
+| 5 | **Dr. drh. Atin Supiyani, M.Si.** | **Anggota Tim — Pakar Domain Veteriner** | **Dosen Aktif Biologi UNJ (Dokter Hewan)** — bidang **Fisiologi & Kesehatan Hewan**. Memenuhi syarat wajib legal-administratif `[Pedoman, Hal. 3]` sekaligus menjalankan validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan. |
 
 ---
 

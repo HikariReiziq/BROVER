@@ -20,6 +20,24 @@
 
 ---
 
+## [2026-11-29 08:46 WIB] — `docs(team): generalize veterinarian domain expert role across proposal, concept, and memory`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Penyelarasan deskripsi tugas **Dr. drh. Atin Supiyani, M.Si.** antara formulir portal Hackathon Deep Tech UNJ 2026 dan seluruh dokumen aktif agar lebih ringkas, umum, dan tidak merinci istilah internal seperti *kamus gejala* atau *ambang THI dan amonia* di kolom peran tim.
+- **Ringkasan Perubahan:**
+  - Memperbarui deskripsi peran **Dr. drh. Atin Supiyani, M.Si.** menjadi: **"validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan"** pada:
+    - `09_Proposal/sumber/PROPOSAL_SOURCE.md` (Bab 4 Profil Tim)
+    - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md` (Tabel Identitas Tim & Bab 9.6)
+    - `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md` (Tabel Susunan Tim)
+    - `MEMORY.md` & `.agent/rules/hackathon-context.md`
+  - Membangun ulang `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`, dan menyinkronkan `README.md`.
+- **File Terdampak:**
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`, `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, `HISTORY.md`
+- **Alasan / Keputusan Penting:**
+  - Menjaga konsistensi 100% antara isian kolom *Deskripsi Tugas Spesifik Anggota* di portal pendaftaran UNJ dan tabel Profil Tim di proposal serta dokumen konsep.
+- **Verifikasi:**
+  - Hitungan kata proposal tetap dalam batas (`ES 480/500`, `Bab 2 992/1.000`, `Bab 4.2 246/250`, `38` rujukan); validasi OOXML docx lolos (`All validations PASSED!`); PDF tetap `14` halaman A4 dan halaman 12 (Profil Tim) terverifikasi visual; `sync_readme.py` (`30` tautan lokal, `0` rusak).
+
+---
+
 ## [2026-11-29 12:00 WIB] — `docs(proposal): use seperangkat sensor in section 2.2 and table 10`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: pada kalimat pembuka Bab 2.2 dan luaran produk fisik Tabel 10, frasa *"sensor udara"* diganti menjadi **"seperangkat sensor"** agar mencakup seluruh sensor rover (suhu, kelembapan, gas amonia, jarak, dan arus baterai) serta selaras dengan kata *Multisensor* di judul.
 - **Ringkasan Perubahan:**
