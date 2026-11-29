@@ -2,7 +2,7 @@
 
 > **Posisi dalam Seri Panduan 3 Tahap `BROVER`:**  
 > 1. **Prasyarat Wajib — [Tahap 1](./01_PANDUAN_TAHAP1_ROVER_KONTROL_WEB.md):** Mobil 4WD (`DOIT ESP32 DEVKIT V1 30-Pin` + `1× TB6612FNG` + `2× 18650` + `2× Breadboard 830`) **wajib sudah lulus** tes jalan pelan `0,07–0,1 m/s`, kontrol website HP, dan rem darurat `500 ms`.  
-> 2. **Dokumen Ini (`Tahap 2`):** Memasang **`Raspberry Pi 4 Model B`**, Webcam USB pada **`Servo Tilt`** dua posisi, `LED 5V`, **`SHT31`** dan **`DFRobot SEN0567`** pada dudukan sensor, dan **`HC-SR04`** agar **CV feses + sensor mikroklimat terintegrasi penuh ke Website Dashboard** (target **M1, akhir Desember 2026**).  
+> 2. **Dokumen Ini (`Tahap 2`):** Memasang **`Raspberry Pi 4 Model B`**, Webcam USB pada **`Servo Tilt`** dua posisi, `LED 5V`, **`SHT31`** dan **`DFRobot SEN0567`** pada dudukan sensor, dan **`HC-SR04`** agar **CV feses + sensor mikroklimat terintegrasi penuh ke Website Dashboard** (target **M1, akhir Bulan 1**).  
 > 3. **Lanjut ke [Tahap 3 (Final)](./03_PANDUAN_IOT_FINAL_FIELD_READY.md):** *Upgrade* mekanik, baterai `LiFePO₄`, komputer *edge* ber-NPU, & casing `IP65` siap kandang broiler nyata (`TKT 5–6+`).
 >
 > **Catatan:** Dokumen ini **tidak mencantumkan harga** (cek manual di e-commerce lokal RI) dan **belum memuat kode program** — fokus 100% pada alasan objektif pemilihan komponen, anti-*overclaim*, daftar komponen tambahan berfoto `.jpg`, dan panduan wiring warna kabel pin-ke-pin.
@@ -78,7 +78,7 @@ Agar tidak terjadi *overclaim* kemampuan motor TT `1:48` di sasis akrilik, berik
 
 | No | Foto Referensi | Nama Komponen | Qty | Fungsi Utama (*To The Point*) | Alasan Objektif Dipilih | Spesifikasi Wajib | Status |
 | :-: | :---: | :--- | :-: | :--- | :--- | :--- | :--- |
-| 1 | <img src="./assets/poc/02_raspberry_pi_4.jpg" width="110" alt="Raspberry Pi 4 Model B"> | **`Raspberry Pi 4 Model B`** + *Heatsink* + MicroSD 32GB A2 | 1 | **Otak AI, pemancar FPV, & penyimpan data *offline*:** menjalankan detektor CV feses (Apache-2.0, `NCNN`/`ONNX`), Wi-Fi lokal `192.168.4.1`, & `SQLite WAL`. | Sudah dimiliki tim; ekosistem driver kamera USB, `NCNN`, dan `ONNX Runtime` matang untuk mengejar M1 (akhir Desember 2026). | Suplai bersih **`5V 3A`** via USB-C, *heatsink* aluminium, MicroSD Class 10 **A2** (tahan tulis `SQLite`). | **Sudah Dimiliki** |
+| 1 | <img src="./assets/poc/02_raspberry_pi_4.jpg" width="110" alt="Raspberry Pi 4 Model B"> | **`Raspberry Pi 4 Model B`** + *Heatsink* + MicroSD 32GB A2 | 1 | **Otak AI, pemancar FPV, & penyimpan data *offline*:** menjalankan detektor CV feses (Apache-2.0, `NCNN`/`ONNX`), Wi-Fi lokal `192.168.4.1`, & `SQLite WAL`. | Sudah dimiliki tim; ekosistem driver kamera USB, `NCNN`, dan `ONNX Runtime` matang untuk mengejar M1 (akhir Bulan 1). | Suplai bersih **`5V 3A`** via USB-C, *heatsink* aluminium, MicroSD Class 10 **A2** (tahan tulis `SQLite`). | **Sudah Dimiliki** |
 | 2 | <img src="./assets/poc/14_powerbank_5v_3a.jpg" width="110" alt="Powerbank 5V 3A Slim"> | **Powerbank `5V 3A` (`10.000 mAh` *Slim*)** *(Rail 1)* | 1 | **Baterai khusus `Raspberry Pi 4 Model B`:** menyuplai daya terpisah dari jalur motor agar `RPi 4B` tidak *brownout/reboot* saat roda mulai berjalan. | Pemisahan *Dual-Rail* mencegah drop tegangan motor mematikan `RPi 4B`; versi *slim* `10.000 mAh` (~37 Wh) menjaga bobot tetap `≤220 g`. | Wajib tertulis output **`5V ⎓ 3A`** (USB-C PD/QC); hindari powerbank lama mentok `5V/2A`. | **Perlu Dibeli** *(kecuali sudah punya)* |
 | 3 | <img src="./assets/poc/15_usb_c_cable_3a.jpg" width="110" alt="Kabel USB-C 3A Pendek"> | **Kabel Daya USB-C `3A` Pendek (`25–30 cm`)** | 1 | **Penghubung daya Powerbank → `RPi 4B`:** mengalirkan `5V 3A` stabil tanpa rugi tegangan di kabel dan tanpa gulungan kabel berlebih di atas mobil. | Kabel charger murah `1 meter` sering menimbulkan peringatan petir (*undervoltage*) di `Raspberry Pi 4 Model B`. | Panjang `25–30 cm`, rating arus minimal **`3A`**. | **Perlu Dibeli** |
 
@@ -161,7 +161,7 @@ Pasang dan uji **satu per satu di meja terlebih dahulu** (jangan sambungkan semu
 5. **Uji Mode Stasiun:** Parkirkan rover di meja, pastikan `ESP32` mencatat `SHT31` & `SEN0567` setiap menit dan data muncul di dasbor tanpa celah.
 6. **Gabung `RPi 4B` ↔ `ESP32` & Pindah ke *Perfboard*:** Setelah semua lulus di `2× Breadboard 830`, pindahkan rangkaian `ESP32` + `1× TB6612FNG` + resistor/kapasitor ke **`Perfboard`** (`item #13–#15`) agar ringan (`≤800–1.000 g`) dan tahan getaran saat demo.
 
-### Kriteria Lulus Tahap 2 (*Target M1, Akhir Desember 2026*)
+### Kriteria Lulus Tahap 2 (*Target M1, Akhir Bulan 1*)
 - [ ] Halaman FPV lokal `http://192.168.4.1` dari `RPi 4B` menampilkan video *live* (`<400 ms`), kontrol gerak pelan `0,07–0,1 m/s`, dan *Dead-Man's Switch 500 ms* tetap berfungsi saat internet mati total.
 - [ ] Saat rover berhenti di titik zona, servo menunduk `~45°`, LED `5000K` menyala, foto feses diambil, dan hasil detektor *baseline* Apache-2.0 tampil di daftar triase dasbor.
 - [ ] Data `SHT31` & `SEN0567` dari rover tercatat 24 jam dan tampil di Panel 1 Website, dievaluasi otomatis terhadap standar umur resmi **`Cobb 500` / `Ross 308`**, dan tetap tercatat per menit saat rover diparkir (mode stasiun).

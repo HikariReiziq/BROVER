@@ -3,8 +3,8 @@
 - 04c_user_flow_brover.svg / .png                  : 3-swimlane user flow for BROVER Kandang (rover) and BROVER Saku (phone photo)
 - 06_roadmap_tkt_dan_evolusi_brover.svg / .png     : TKT staircase roadmap (Permenristekdikti 42/2016 definitions)
 - 07_business_model_canvas_brover.svg / .png       : 9-block BMC with two subscription packages and a buy-out option
-- 08_project_timeline_brover.svg / .png            : 10-month Gantt timeline (Nov 2026 - Aug 2027, weeks 1-4 per month)
-- 08b_jadwal_purwarupa_3_bulan_brover.svg / .png   : 12-week prototype schedule (Dec 2026 - Feb 2027) with a month-end target row
+- 08_project_timeline_brover.svg / .png            : 10-month active-phase Gantt timeline (weeks 1-4 per month, without explicit calendar months)
+- 08b_jadwal_purwarupa_3_bulan_brover.svg / .png   : 12-week prototype schedule (Bulan 1 - Bulan 3) with a month-end target row
 - 09_titik_impas_paket_brover.svg / .png           : farmer break-even per package vs normal mortality, plus price comparison
 
 All SVGs are self-contained and rendered at 2x scale via Playwright Chromium. Old versions live in assets/history/.
@@ -354,7 +354,7 @@ def build_svg_06() -> str:
             "tkt": "TKT 3–4",
             "score": 4,
             "title": "Purwarupa Awal",
-            "period": "Nov 2026 (Saat Ini)",
+            "period": "Tahap Seleksi (Saat Ini)",
             "hdr": "#0D9488",
             "tint": "#F0FDFA",
             "border": "#5EEAD4",
@@ -374,7 +374,7 @@ def build_svg_06() -> str:
             "tkt": "TKT 5–6",
             "score": 6,
             "title": "Purwarupa Siap Kandang",
-            "period": "Des 2026 – Feb 2027",
+            "period": "Bootcamp (Bulan 1–3)",
             "hdr": "#2563EB",
             "tint": "#EFF6FF",
             "border": "#93C5FD",
@@ -394,7 +394,7 @@ def build_svg_06() -> str:
             "tkt": "TKT 7",
             "score": 7,
             "title": "Uji Kandang Mitra",
-            "period": "Mei – Agu 2027",
+            "period": "Tahap Hilirisasi (4 Bln)",
             "hdr": "#7C3AED",
             "tint": "#F5F3FF",
             "border": "#C4B5FD",
@@ -414,7 +414,7 @@ def build_svg_06() -> str:
             "tkt": "TKT 8–9",
             "score": 9,
             "title": "Produk Siap Pasar",
-            "period": "Setelah Agu 2027",
+            "period": "Pascaprogram",
             "hdr": "#059669",
             "tint": "#ECFDF5",
             "border": "#6EE7B7",
@@ -497,7 +497,7 @@ def build_svg_06() -> str:
         connectors_svg.append(
             f'<line x1="{cx:.1f}" y1="{card_bot}" x2="{cx:.1f}" y2="{axis_y - 4}" stroke="{st["hdr"]}" stroke-width="2" stroke-dasharray="4,4"/>'
             f'<circle cx="{cx:.1f}" cy="{axis_y}" r="6.5" fill="{st["hdr"]}" stroke="#FFFFFF" stroke-width="2.2"/>'
-            f'<rect x="{cx - 76:.1f}" y="{pill_y}" width="152" height="24" rx="12" fill="{st["pill_bg"]}" stroke="{st["border"]}" stroke-width="1.2"/>'
+            f'<rect x="{cx - 90:.1f}" y="{pill_y}" width="180" height="24" rx="12" fill="{st["pill_bg"]}" stroke="{st["border"]}" stroke-width="1.2"/>'
             f'<text x="{cx:.1f}" y="{pill_y + 16}" text-anchor="middle" font-family="\'Montserrat\', sans-serif" font-size="10.8" font-weight="700" fill="{st["pill_fg"]}">{escape(st["period"])}</text>'
         )
 
@@ -686,8 +686,9 @@ def build_svg_07() -> str:
 
 
 # ==============================================================================
-# DIAGRAM 08: Clean Project Timeline (no milestone diamonds, year strip, month names,
-#             weeks 1-4, one-line tasks; Dec-Feb detail lives in 08b)
+# DIAGRAM 08: Clean Project Timeline (no milestone diamonds, duration strip,
+#             phase/month labels without explicit calendar months, weeks 1-4;
+#             Bulan 1-3 detail lives in 08b)
 # ==============================================================================
 def build_svg_08() -> str:
     w = 1920
@@ -703,7 +704,7 @@ def build_svg_08() -> str:
     out_x = gantt_x + gantt_w  # 1672
     col_out_w = tw - col_no_w - col_task_w - gantt_w  # 220px -> 1672..1892
 
-    months = ["Nov", "Des", "Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu"]
+    months = ["Seleksi", "Bulan 1", "Bulan 2", "Bulan 3", "Demo", "Match", "Hilir 1", "Hilir 2", "Hilir 3", "Hilir 4"]
 
     # Clean phase headers WITHOUT phase numbers
     phase_bands = [
@@ -714,13 +715,16 @@ def build_svg_08() -> str:
         (6, 4, "PILOT TESTING & HILIRISASI", "#059669"),
     ]
 
-    # Year strip (Opsi A: thin 2026 | 2027 row)
+    # Phase duration strip (replaces explicit calendar year strip)
     year_bands = [
-        (0, 2, "2026"),
-        (2, 8, "2027"),
+        (0, 1, "1 Bln"),
+        (1, 3, "3 Bulan Purwarupa (Bulan 1–3)"),
+        (4, 1, "1 Bln"),
+        (5, 1, "1 Bln"),
+        (6, 4, "4 Bulan Hilirisasi & Pilot"),
     ]
 
-    # 13 one-line tasks in staircase order (start_week, end_week in [0..40], end exclusive); Dec-Feb rows match Bab 9.7
+    # 13 one-line tasks in staircase order (start_week, end_week in [0..40], end exclusive); Bulan 1-3 rows match Bab 9.7
     tasks = [
         ("1", "Proposal, BMC & Video Purwarupa Tahap 1", 0, 3, "#0D9488", "Berkas & video purwarupa"),
         ("2", "Seleksi Administrasi & Substansi", 2, 4, "#0F766E", "Lolos tahap finalis"),
@@ -873,13 +877,13 @@ def build_svg_08() -> str:
   {''.join(leg_svg)}
 
   <rect x="28" y="{foot_y}" width="1864" height="36" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="960" y="{foot_y + 22.5}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kolom 1-4 = Minggu ke-1 s.d. ke-4 Setiap Bulan  |  Rincian Desember–Februari: Gambar 08b (Bab 9.7)  |  Acuan Jadwal: Buku Pedoman Hackathon UNJ 2026, Hal. 4</text>
+  <text x="960" y="{foot_y + 22.5}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kolom 1-4 = Minggu ke-1 s.d. ke-4 Setiap Bulan  |  Rincian Bulan 1–3: Gambar 08b (Bab 9.7)  |  Acuan Durasi Tahap: Buku Pedoman Hackathon UNJ 2026, Hal. 4</text>
 </svg>
 """
 
 
 # ==============================================================================
-# DIAGRAM 08b: 12-week prototype schedule (Dec 2026 - Feb 2027) with a month-end target row
+# DIAGRAM 08b: 12-week prototype schedule (Bulan 1 - Bulan 3) with a month-end target row
 # ==============================================================================
 def build_svg_08b() -> str:
     w = 1920
@@ -909,7 +913,7 @@ def build_svg_08b() -> str:
         ("11", "Migrasi model INT8 ke komputer edge ber-NPU", "Arya", 6, 8, AI),
         ("12", "Uji bak sekam lembap", "Hikari, Reza", 7, 8, HW),
         ("13", "Dasbor tahap 2: triase 3 tombol dan laporan 1-klik", "Reza, Daffan", 7, 9, SW),
-        ("14", "Dok, uji baterai minimal 3 jam, dan kalibrasi SEN0567", "Hikari, Bu Atin", 9, 10, HW),
+        ("14", "Dok, uji baterai minimal 3 jam, dan kalibrasi sensor amonia", "Hikari, Bu Atin", 9, 10, HW),
         ("15", "Jalur server BROVER Saku", "Arya", 9, 11, SW),
         ("16", "Integrasi, uji KPI, dan sesi pendek di kandang mitra", "Seluruh tim", 10, 12, SW),
         ("17", "Pitch deck, BMC final, video demo", "Daffan, Hikari", 11, 12, SW),
@@ -921,7 +925,7 @@ def build_svg_08b() -> str:
     ms_y = ty + hdr_tot + len(tasks) * row_h
 
     hdr = []
-    for label, s in [("DESEMBER 2026", 0), ("JANUARI 2027", 4), ("FEBRUARI 2027", 8)]:
+    for label, s in [("BULAN 1", 0), ("BULAN 2", 4), ("BULAN 3", 8)]:
         mx = gantt_x + s * ww
         hdr.append(f'<rect x="{mx:.1f}" y="{ty}" width="{4 * ww:.1f}" height="{hdr_h1}" fill="#334155" stroke="#FFFFFF" stroke-width="1.2"/>'
                    f'<text x="{mx + 2 * ww:.1f}" y="{ty + 19.5}" text-anchor="middle" font-family="\'Montserrat\', sans-serif" font-size="11.2" font-weight="800" letter-spacing="0.6" fill="#FFFFFF">{label}</text>')
@@ -982,7 +986,7 @@ def build_svg_08b() -> str:
     </clipPath>
   </defs>
   <rect width="{w}" height="{h}" fill="#FFFFFF"/>
-  <text x="{w / 2}" y="50" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="27" font-weight="800" fill="#0F172A">Jadwal Pengembangan Purwarupa 3 Bulan (Desember 2026 – Februari 2027)</text>
+  <text x="{w / 2}" y="50" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="27" font-weight="800" fill="#0F172A">Jadwal Pengembangan Purwarupa 3 Bulan (Bulan 1 – Bulan 3)</text>
 
   <g filter="url(#tableShadow)">
     <rect x="{tx}" y="{ty}" width="{tw}" height="{table_h}" rx="14" fill="#FFFFFF"/>
@@ -1007,7 +1011,7 @@ def build_svg_08b() -> str:
   {''.join(leg)}
 
   <rect x="{tx}" y="{foot_y}" width="{tw}" height="34" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="{w / 2}" y="{foot_y + 21.5}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kolom 1–12 = minggu ke-1 sampai ke-12 masa bootcamp  |  Tanggal modul mengikuti pengumuman panitia  |  Acuan: Buku Pedoman Hackathon UNJ 2026 hal. 4</text>
+  <text x="{w / 2}" y="{foot_y + 21.5}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kolom 1–12 = minggu ke-1 sampai ke-12 masa bootcamp (Bulan 1–3)  |  Tanggal modul mengikuti pengumuman panitia  |  Acuan durasi: Buku Pedoman Hackathon UNJ 2026 hal. 4</text>
 </svg>
 """
 

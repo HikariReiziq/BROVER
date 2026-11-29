@@ -20,6 +20,42 @@
 
 ---
 
+## [2026-11-29 10:00 WIB] — `docs(brover): month 1-3 schedule without calendar months and layperson sensor terms in proposal`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Verifikasi `02 Buku Pedoman Hackathon 2026.pdf` hal. 4 menunjukkan jadwal resmi Pelaksanaan Hackathon adalah Desember 2026 – Februari 2027 dan Demo Day Maret 2027 (tidak mendukung pergeseran ke Januari–Maret 2027). Atas arahan user, jadwal purwarupa dan tahapan proyek tidak lagi mengeksplisitkan nama bulan kalender, melainkan memakai Bulan 1, Bulan 2, dan Bulan 3 untuk masa *bootcamp* serta nama tahap program untuk Demo Day, Business Matching, dan tahap hilirisasi; di proposal, kode sensor `SHT31` dan `SEN0567` diganti bahasa awam.
+- **Ringkasan Perubahan:**
+  - **Concept & README:**
+    - Ringkasan Eksekutif, Tabel KPI 4.4 B, Judul Bab 8, Rencana pembuktian 9.2 I (sekaligus mengoreksi rujukan baris wawancara ke baris 9), Risk Register R02, Bab 9.5 (timeline, tabel TKT, milestone M0–M5), Bab 9.6 (kesepakatan, tahapan uji, jalur hilirisasi), Bab 9.7 (Gantt 3 bulan Bulan 1–3, baris 14 menjadi kalibrasi sensor amonia, target akhir bulan), Bab 9.8 (tabel luaran; luaran Data diselaraskan ke Bulan 2), Bab 10, dan Bab 13 diperbarui tanpa nama bulan kalender eksplisit.
+    - `README.md` disinkronkan lewat `sync_readme.py`.
+  - **Diagram 06, 08, dan 08b:**
+    - `06_roadmap_tkt_dan_evolusi_brover`: periode pil diubah menjadi `Tahap Seleksi (Saat Ini)`, `Bootcamp (Bulan 1–3)`, `Tahap Hilirisasi (4 Bln)`, dan `Pascaprogram` (lebar pil dilebarkan agar rapi).
+    - `08_project_timeline_brover`: strip tahun diganti strip durasi fase, label kolom bulan menjadi `Seleksi`, `Bulan 1`–`Bulan 3`, `Demo`, `Match`, `Hilir 1`–`Hilir 4`, dan catatan kaki mengacu `Rincian Bulan 1–3: Gambar 08b (Bab 9.7)`.
+    - `08b_jadwal_purwarupa_3_bulan_brover`: judul dan header menjadi `BULAN 1`, `BULAN 2`, `BULAN 3`, dan baris 14 menjadi `Dok, uji baterai minimal 3 jam, dan kalibrasi sensor amonia`.
+  - **Proposal (`09_Proposal/`):**
+    - `PROPOSAL_SOURCE.md`: jadwal diubah ke Bulan 1–3 dan nama tahap pasca-*bootcamp*; `SHT31` dan `SEN0567` diganti menjadi sensor suhu, kelembapan, dan sensor amonia pada Executive Summary, Tabel 2, batasan 2.2 (sitasi DFRobot tetap dipertahankan), Tabel 7 Gantt baris 14, dan Tabel 9 risiko.
+    - `PROPOSAL_BROVER_DRAFT.md`, `Proposal_BROVER_HackathonDeepTech2026.docx`, dan `.pdf` (14 halaman) dibangun ulang.
+  - **Dokumen Pendukung & Memori:**
+    - Panduan IoT Tahap 2 dan Tahap 3, `EVALUASI_ULANG_BROVER.md` (termasuk Pembaruan keempat dan koreksi referensi baris Gantt), `PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`, `MEMORY.md`, dan `HISTORY.md` diselaraskan.
+- **File Terdampak:**
+  - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`
+  - `06_Project_Concept_BROVER/scripts/generate_business_timeline_svgs.py` serta aset 06, 08, dan 08b (SVG dan PNG)
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`
+  - `07_IoT_Hardware_Guide/02_PANDUAN_TAHAP2_PROTOTYPE_LENGKAP_AI_SENSOR.md`, `07_IoT_Hardware_Guide/03_PANDUAN_IOT_FINAL_FIELD_READY.md`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `08_Evaluasi_Proyek/PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`
+  - `MEMORY.md`, `HISTORY.md`
+- **Alasan / Keputusan Penting:**
+  - Memakai Bulan 1 sampai Bulan 3 dan nama tahap pasca-*bootcamp* menjaga konsistensi durasi terhadap Buku Pedoman hal. 4 sekaligus mencegah ketidaksesuaian apabila panitia menyesuaikan tanggal kalender pelaksanaan.
+  - Penulisan sensor secara awam di proposal memudahkan pembaca dan juri lintas bidang, sementara concept dan panduan IoT tetap menyimpan spesifikasi komponen teknis.
+- **Verifikasi:**
+  - Hitungan kata proposal: Executive Summary 497/500, Bab 2 998/1.000 (2.1: 240, 2.2: 376/500, 2.3: 152/250, 2.4: 230/250), 4.2: 247/250; 0 fakta dipangkas; 39 rujukan Vancouver.
+  - Validator OOXML docx lolos (`All validations PASSED!`), PDF 14 halaman dan halaman terdampak diinspeksi langsung.
+  - PNG diagram 06, 08, dan 08b diinspeksi langsung.
+  - 17 baris Gantt terverifikasi identik di concept 9.7, proposal 4.1, dan `build_svg_08b`, berpola tangga, maksimal 2 kegiatan bersamaan per orang.
+  - Grep pola jadwal lama di seluruh berkas aktif dan SVG: 0 kecocokan. Grep `SHT31`/`SEN0567` di proposal: 0 pada narasi dan tabel (hanya tersisa pada entri rujukan #20 DFRobot).
+  - `check_style.py` pada `EVALUASI_ULANG_BROVER.md` dan narasi proposal: `TOTAL MASALAH 0`.
+  - `sync_readme.py`: 30 tautan lokal, 0 rusak.
+
+---
+
 ## [2026-11-29 09:00 WIB] — `docs(brover): farmer-set rover schedule, generic edge computer, staircase Gantt, urgent research questions, and indented proposal`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026 setelah membaca proposal dan Gantt 08b:
   - paragraf proposal menjorok tanpa label di awal paragraf;

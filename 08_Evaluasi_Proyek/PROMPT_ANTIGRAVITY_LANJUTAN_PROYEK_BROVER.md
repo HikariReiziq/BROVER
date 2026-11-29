@@ -2,7 +2,7 @@
 
 **Cara memakai:**
 1. Buka workspace `/home/reiziqzip/Programmer/Hackathon-UNJ`.
-2. Pastikan berada di branch `docs/sinkronisasi-keputusan-28-nov-2026` atau branch turunan darinya.
+2. Pastikan berada di branch `main` atau branch turunan terbaru darinya.
 3. Salin seluruh isi mulai dari garis di bawah ke sesi agent baru.
 
 ---
@@ -63,8 +63,8 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
   - Rover Tahap 1 sudah lulus uji jalan lewat web dan uji rem 500 ms.
   - Dasbor web versi awal sudah ada.
   - Model CV belum dilatih.
-  - TKT sistem utuh 3. Target TKT 6 pada Februari 2027 dan TKT 7 pada Agustus 2027.
-- **Rencana pilot:** komunikasi awal dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan broiler milik keluarga salah satu anggota sudah dilakukan. Izin foto Desember 2026, kesepakatan tertulis Januari 2027, LoI April 2027.
+  - TKT sistem utuh 3. Target TKT 6 pada akhir *bootcamp* Bulan 3 dan TKT 7 pada akhir tahap hilirisasi.
+- **Rencana pilot:** komunikasi awal dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan broiler milik keluarga salah satu anggota sudah dilakukan. Izin foto Bulan 1, kesepakatan tertulis Bulan 2, LoI saat Business Matching.
 
 ## 3. Yang Sudah Selesai, Jangan Diulang
 - **Concept:** 13 bab, sudah mencakup semua bagian template, dengan 96 rujukan Vancouver di Bab 12. Pembaruan 29 November 2026: bahasa alami, label sumber singkat, Tabel Dasar Asumsi, titik impas lewat FCR, dasar harga Pembelian Unit, proyeksi adopsi 3 tahun, dan rancangan evaluasi efek pilot.
@@ -103,7 +103,7 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
 3. Nasib berkas `*_tmp.html` TOP5 dan RCA, yang masih terlacak git.
 4. Data kontak pribadi perwakilan PT Zara di `01_Context_Memory/04_MITRA_PT_ZARA_PROPERTIFARM.md`, padahal repo ini publik. Tanyakan apakah perlu dihapus.
 
-**D. Purwarupa sesuai jadwal Bab 9.7, Desember 2026 sampai Februari 2027 (P0 dan P1)**
+**D. Purwarupa sesuai jadwal Bab 9.7, Bulan 1 sampai Bulan 3 (P0 dan P1)**
 
 Usulkan struktur folder kode ke user sebelum membuatnya. Contoh:
 - `10_Prototype_Code/firmware_esp32/`
@@ -133,9 +133,9 @@ Urutan kerja:
 4. **Protokol data uji lokal** bersama Bu Atin: foto rover dan HP berpasangan, label yang divalidasi dokter hewan, dan persetujuan peternak.
 5. **Backend Golang + PostgreSQL** dan **dasbor Next.js PWA** dengan panel standar umur, tren harian, triase, dan laporan 1-klik.
 6. **Milestone:**
-   - M1 akhir Desember;
-   - M2 akhir Januari;
-   - M3 akhir Februari.
+   - M1 akhir Bulan 1;
+   - M2 akhir Bulan 2;
+   - M3 akhir Bulan 3.
 
    Indikatornya ada di Bab 9.5 B concept.
 

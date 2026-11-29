@@ -37,7 +37,7 @@
 >
 > Kebaruan `BROVER` terletak pada integrasi dan konteks, bukan pada satu algoritma baru: foto feses dengan sudut dan cahaya seragam di titik zona yang sama setiap hari, udara kandang yang dicatat 24 jam di dok dan per zona saat rover berkeliling, evaluasi otomatis terhadap standar umur, alur verifikasi dokter hewan, dan operasi inti tanpa internet. Biaya perangkatnya jauh di bawah robot impor seperti Octopus XO (20–34 ribu euro). Dua paket memperluas jangkauan: **BROVER Saku** (foto HP, Rp75 ribu per siklus) untuk peternak kecil, dan **BROVER Kandang** (rover per kandang, Rp750 ribu per siklus, atau Pembelian Unit Rp11,5 juta) untuk peternak menengah–besar.
 >
-> Pada akhir *bootcamp* (Februari 2027), target hasilnya adalah purwarupa terintegrasi yang didemonstrasikan di lingkungan relevan (target TKT 6), data uji lokal feses broiler berlabel dokter hewan, KPI terukur, dan kesepakatan uji coba tertulis dengan dua mitra yang ditandatangani Januari 2027. Pada akhir program (Agustus 2027), targetnya uji lapangan bersama Dinas Pangan dan Pertanian Kota Cimahi dan peternakan mitra (target TKT 7) serta draf HKI.
+> Pada akhir *bootcamp* (Bulan 3), target hasilnya adalah purwarupa terintegrasi yang didemonstrasikan di lingkungan relevan (target TKT 6), data uji lokal feses broiler berlabel dokter hewan, KPI terukur, dan kesepakatan uji coba tertulis dengan dua mitra yang ditandatangani pada Bulan 2. Pada akhir tahap hilirisasi program, targetnya uji lapangan bersama Dinas Pangan dan Pertanian Kota Cimahi dan peternakan mitra (target TKT 7) serta draf HKI.
 
 ---
 
@@ -281,7 +281,7 @@ Menjawab peringatan **Anti-*Fake Innovation*** dari mitra PT Zara Propertifarm I
 
 *(Catatan Anti-Fake Innovation: angka berikut adalah **target pengujian**, bukan klaim hasil uji yang sudah dilaksanakan).*
 
-| Dimensi Uji | Parameter / Metrik KPI | Target Fase PoC *(Seleksi Nov 2026, TKT 3–4)* | Target Fase Final *(Bootcamp Des 2026 – Feb 2027, TKT 5–6)* | Metode Verifikasi |
+| Dimensi Uji | Parameter / Metrik KPI | Target Fase PoC *(Tahap Seleksi, TKT 3–4)* | Target Fase Final *(Bootcamp Bulan 1–3, TKT 5–6)* | Metode Verifikasi |
 | :--- | :--- | :--- | :--- | :--- |
 | **Keselamatan & Kendali Web** | Latensi video FPV di browser HP + *Dead-Man's Switch* | Video `<400 ms`; rem aktif `≤500 ms` saat Wi-Fi diputus *(Tahap 1 sudah lulus uji rem)* | Video `100–300 ms`; kecepatan stabil `0,07–0,1 m/s`; 0 ayam terluka per putaran | Uji cabut Wi-Fi berulang, log `ESP32`, catatan sesi |
 | **Akurasi CV Feses per Sumber Foto** | Presisi, *recall*, F1 / mAP@0,5 | Baseline data publik dilaporkan apa adanya | F1 pada data uji lokal dilaporkan **terpisah untuk foto rover dan foto HP**; target F1 `≥0,80`, di atas akurasi lintas sumber 0,69 sampai 0,78 yang dilaporkan studi lain (Fitur 3) | *Confusion matrix* pada data uji terpisah dari data latih |
@@ -463,7 +463,7 @@ Sesuai fleksibilitas pendaftaran Hackathon Deep Tech UNJ 2026 (`TKT 3–4` diper
 
 ---
 
-## 8. Finalisasi (Rencana Final Komersial / *Field-Ready*: TKT 5–7+, Bootcamp Des 2026 – Feb 2027)
+## 8. Finalisasi (Rencana Final Komersial / *Field-Ready*: TKT 5–7+, Bootcamp Bulan 1–3)
 
 Fase **Finalisasi** dirancang untuk lolos uji lapangan kandang broiler Indonesia (**sekam setebal sekitar 1–10 cm dengan kadar air hingga 46,42%, suhu 30–36°C, RH 80–96%, debu bulu, dan uap amonia**), memanfaatkan fasilitas **Lab Robotika/IoT/Manufaktur UNJ** dan potensi dukungan *in-kind* **PT Edura Cipta Gemilang**.
 
@@ -726,7 +726,7 @@ Bagian ini menilai apakah dua paket, BROVER Saku dan BROVER Kandang, layak diper
 3. **Dua paket menambah beban tim.** Jalur server Saku dibangun setelah inferensi rover berjalan dan bukan syarat wajib M3.
 4. **Keputusan pembelian di pola kemitraan.** Pada pola inti–plasma, keputusan sarana produksi bisa berada di perusahaan inti, sehingga kanal penjualan juga lewat inti dan TSO. Angka nasional porsi peternak plasma tidak ditemukan, sehingga tidak ditulis.
 
-**Rencana pembuktian:** wawancara sekitar 10 peternak lewat Dinas dan peternakan mitra pada Desember 2026 – Januari 2027 (Gantt Bab 9.7 baris 17), memakai empat pertanyaan *Price Sensitivity Meter* (Van Westendorp, 1976), yaitu harga yang terlalu murah sampai diragukan, harga yang murah, harga yang mulai mahal, dan harga yang terlalu mahal, ditambah pilihan paket. **Aturan keputusan:** bila rentang harga yang dapat diterima mencakup Rp75 ribu dan Rp750 ribu, harga dipertahankan; bila tidak, harga atau isi paket disesuaikan sebelum Demo Day.
+**Rencana pembuktian:** wawancara sekitar 10 peternak lewat Dinas dan peternakan mitra pada Bulan 2 masa *bootcamp* (Gantt Bab 9.7 baris 9), memakai empat pertanyaan *Price Sensitivity Meter* (Van Westendorp, 1976), yaitu harga yang terlalu murah sampai diragukan, harga yang murah, harga yang mulai mahal, dan harga yang terlalu mahal, ditambah pilihan paket. **Aturan keputusan:** bila rentang harga yang dapat diterima mencakup Rp75 ribu dan Rp750 ribu, harga dipertahankan; bila tidak, harga atau isi paket disesuaikan sebelum Demo Day.
 
 **Putusan:** dua paket dipertahankan. **BROVER Kandang** menjadi produk inti untuk pilot, dan **BROVER Saku** menjadi versi masuk setelah syarat akurasi foto HP terpenuhi. Bukti terkuat saat ini adalah struktur pasar, struktur biaya, dan riset adopsi; yang masih kurang adalah bukti kesediaan membayar.
 
@@ -750,7 +750,7 @@ Bagian ini menilai apakah dua paket, BROVER Saku dan BROVER Kandang, layak diper
 | Kode | Kategori & Risiko Utama | Peluang | Dampak | Strategi Mitigasi Konkret |
 | :---: | :--- | :---: | :---: | :--- |
 | **R01** | **Harga Komponen Naik / Stok Kosong** *(HPP melampaui rencana)* | Sedang | Tinggi | Perjanjian grosir distributor lokal (`~Rp6,71 jt`), opsi substitusi `FS304-SHT30`, dukungan *in-kind* **PT Edura**, dan peninjauan harga paket per tahun. |
-| **R02** | **Kegagalan Traksi / Sasis Kandas di Sekam Lembap (`46,4%`)** | Sedang | Tinggi | Pisahkan PoC akrilik (uji meja) dari versi final *metal-gear* `JGB37-520` + ban `110–120 mm`; uji di bak sekam simulasi mulai Januari 2027. |
+| **R02** | **Kegagalan Traksi / Sasis Kandas di Sekam Lembap (`46,4%`)** | Sedang | Tinggi | Pisahkan PoC akrilik (uji meja) dari versi final *metal-gear* `JGB37-520` + ban `110–120 mm`; uji di bak sekam simulasi pada Bulan 2. |
 | **R03** | **Akurasi CV Turun di Kandang Baru atau pada Foto HP** | Tinggi | Tinggi | LED `5000K CRI >90`, data uji lokal dengan foto rover dan HP berpasangan, *fine-tuning* bersama Bu Atin, tombol **`Terlihat Normal`**, dan syarat sebelum BROVER Saku dirilis. |
 | **R04** | **`SEN0567` Kualitatif dan Bergeser di RH Tinggi** | Tinggi | Sedang | Tampilkan sebagai tren per zona pada putaran yang sama, kalibrasi terhadap alat acuan saat pilot, lindungi sensor dari embun, dan siapkan opsi sensor elektrokimia untuk varian Pro. |
 | **R05** | **Adopsi Rendah saat Harga Ayam di Bawah HPP** | Tinggi | Tinggi | Tagihan per siklus setelah panen, BROVER Saku seharga Rp75 ribu, antarmuka 3 tombol tanpa skor rancu, dan notifikasi lewat WhatsApp. |
@@ -761,18 +761,18 @@ Bagian ini menilai apakah dua paket, BROVER Saku dan BROVER Kandang, layak diper
 | **R10** | **Kontaminasi Silang saat Unit Dipindah** | Sedang | Tinggi | Protokol pemindahan unit (Bab 9.2 G) dan larangan sewa antarfarm jangka pendek. |
 | **R11** | **Respons Ayam terhadap Rover** *(menyingkir, sentuhan, stres)* | Sedang | Sedang | Jadwal bawaan dimulai setelah masa *brooding*, kecepatan `0,07–0,1 m/s`, bumper lunak, sensor jarak memperlambat laju, kriteria berhenti sesi, dan pencatatan sentuhan saat pilot. |
 
-### 9.5. *Project Timeline* (Nov 2026 – Agu 2027), Status TKT, Milestone, & Peta Jalan
+### 9.5. *Project Timeline* (10 Bulan Pelaksanaan Aktif), Status TKT, Milestone, & Peta Jalan
 
 Seluruh jadwal kerja Tim `Asprak` mengikuti **Tahap 3 sampai Tahap 7 `[02 Buku Pedoman Hackathon 2026.pdf, Hal. 4]`** selama 10 bulan pelaksanaan aktif:
 
 ![Jadwal Pelaksanaan Proyek BROVER](./assets/08_project_timeline_brover.png)
-*Sumber: jadwal Tim Asprak mengacu Buku Pedoman Hackathon Deep Tech UNJ 2026 hal. 4. Jadwal pelaksanaan proyek selama 10 bulan (Nov 2026 – Agu 2027) per minggu: seleksi, bootcamp dan prototyping (termasuk data uji lokal foto rover dan HP, kalibrasi sensor amonia, dan jalur BROVER Saku), kesepakatan uji coba tertulis Januari 2027, demo alat, Business Matching dan LoI April 2027, hingga uji lapangan siklus penuh dan pendaftaran HKI. Rincian 3 bulan masa bootcamp ada di Bab 9.7.*
+*Sumber: jadwal Tim Asprak mengacu durasi tahapan pada Buku Pedoman Hackathon Deep Tech UNJ 2026 hal. 4. Jadwal pelaksanaan proyek selama 10 bulan pelaksanaan aktif (1 bulan seleksi, 3 bulan bootcamp dan prototyping Bulan 1–3, 1 bulan Demo Day, 1 bulan Business Matching, dan 4 bulan pilot serta hilirisasi) per minggu: seleksi, bootcamp dan prototyping (termasuk data uji lokal foto rover dan HP, kalibrasi sensor amonia, dan jalur BROVER Saku), kesepakatan uji coba tertulis pada Bulan 2, demo alat, Business Matching dan LoI, hingga uji lapangan siklus penuh dan pendaftaran HKI. Rincian 3 bulan masa bootcamp (Bulan 1–3) ada di Bab 9.7.*
 
 #### A. Status TKT Saat Ini & Target
 
 Definisi tingkat mengikuti materi pengukuran TKT Kemenristekdikti ([LPPM Undip](https://lppm.undip.ac.id/wp-content/uploads/Materi-Sosialisasi-TRL1.pdf)) yang mengacu pada Permenristekdikti No. 42 Tahun 2016: **TKT 3** pembuktian konsep fungsi penting secara analitis dan eksperimental; **TKT 4** validasi komponen/subsistem di lingkungan laboratorium; **TKT 5** validasi komponen/subsistem di lingkungan yang relevan; **TKT 6** demonstrasi prototipe sistem/subsistem di lingkungan yang relevan; **TKT 7** demonstrasi prototipe sistem di lingkungan sebenarnya.
 
-| Subsistem | TKT Saat Ini (28 Nov 2026) | Bukti Saat Ini | Target Akhir *Bootcamp* (Feb 2027) | Target Akhir Program (Agu 2027) |
+| Subsistem | TKT Saat Ini (28 Nov 2026) | Bukti Saat Ini | Target Akhir *Bootcamp* (Bulan 3) | Target Akhir Program (Tahap Hilirisasi) |
 | :--- | :-: | :--- | :-: | :-: |
 | Gerak & kendali web + rem darurat | **4** | Rover Tahap 1 sudah dirakit, berjalan lewat web, dan rem 500 ms teruji di meja | 6 (bak sekam + sesi kandang) | 7 |
 | Dasbor website | **4** | Versi awal dasbor sudah berjalan | 6 | 7 |
@@ -784,12 +784,12 @@ Definisi tingkat mengikuti materi pengukuran TKT Kemenristekdikti ([LPPM Undip](
 
 | Milestone | Waktu | Indikator Keberhasilan Teknis |
 | :--- | :--- | :--- |
-| **M0** | Nov 2026 | Rover Tahap 1 lulus uji jalan lewat web dan rem `500 ms`; video purwarupa untuk berkas seleksi |
-| **M1** | Akhir Des 2026 | Rover Tahap 2 lulus uji meja: servo dua posisi dan sensor udara tampil di dasbor; model *baseline* berjalan di `Raspberry Pi 4`; komponen Tahap 3 tiba; izin foto dari peternakan mitra |
-| **M2** | Akhir Jan 2027 | Unit Tahap 3 melintasi bak sekam lembap tanpa kandas; model INT8 berjalan di komputer *edge* ber-NPU; data uji lokal terkumpul; wawancara kesediaan membayar selesai; **kesepakatan uji coba tertulis dengan dua mitra** |
-| **M3** | Akhir Feb 2027 | *Working prototype* terintegrasi didemonstrasikan di lingkungan relevan; KPI Bab 4.4 B terukur; *runtime* `≥3 jam`; jalur BROVER Saku berjalan bila siap; video demo |
-| **M4** | Mar – Apr 2027 | Demo Day: demo alat, *pitch deck*, dan BMC; Business Matching: LoI adopsi |
-| **M5** | Mei – Agu 2027 | Pilot 1–2 siklus di kandang mitra; laporan pilot dan evaluasi efek; draf HKI |
+| **M0** | Tahap seleksi | Rover Tahap 1 lulus uji jalan lewat web dan rem `500 ms`; video purwarupa untuk berkas seleksi |
+| **M1** | Akhir Bulan 1 | Rover Tahap 2 lulus uji meja: servo dua posisi dan sensor udara tampil di dasbor; model *baseline* berjalan di `Raspberry Pi 4`; komponen Tahap 3 tiba; izin foto dari peternakan mitra |
+| **M2** | Akhir Bulan 2 | Unit Tahap 3 melintasi bak sekam lembap tanpa kandas; model INT8 berjalan di komputer *edge* ber-NPU; data uji lokal terkumpul; wawancara kesediaan membayar selesai; **kesepakatan uji coba tertulis dengan dua mitra** |
+| **M3** | Akhir Bulan 3 | *Working prototype* terintegrasi didemonstrasikan di lingkungan relevan; KPI Bab 4.4 B terukur; *runtime* `≥3 jam`; jalur BROVER Saku berjalan bila siap; video demo |
+| **M4** | Demo Day & Business Matching | Demo Day: demo alat, *pitch deck*, dan BMC; Business Matching: LoI adopsi |
+| **M5** | Tahap Hilirisasi (4 bulan) | Pilot 1–2 siklus di kandang mitra; laporan pilot dan evaluasi efek; draf HKI |
 
 ![Peta Jalan Kesiapan Teknologi (TKT) BROVER](./assets/06_roadmap_tkt_dan_evolusi_brover.png)
 *Sumber: Permenristekdikti 42/2016 dan jurnal yang dikutip; olahan Tim Asprak. Peta jalan kenaikan Tingkat Kesiapterapan Teknologi (TKT) BROVER: Purwarupa Awal (TKT 3–4) → Purwarupa Siap Kandang (TKT 5–6) → Uji Kandang Mitra (TKT 7) → Produk Siap Pasar (TKT 8–9), dengan pengembangan lanjutan berupa CV navigasi, penjadwalan otomatis, modul CO₂, kamera termal, dan riset mikrofon tetap.*
@@ -838,7 +838,7 @@ Panggilan di tabel: Reza untuk Ahmad Syauqi Reza, Daffan untuk Aditya Reza Daffa
 
 ### 9.6. Rencana Pengujian Lapangan (Pilot) & Hilirisasi
 
-*Sumber: rencana Tim Asprak. Komunikasi awal dengan kedua calon mitra sudah dilakukan; kesepakatan tertulis ditargetkan Januari 2027, sebelum sesi kandang Februari.*
+*Sumber: rencana Tim Asprak. Komunikasi awal dengan kedua calon mitra sudah dilakukan; kesepakatan tertulis ditargetkan pada Bulan 2, sebelum sesi kandang pada Bulan 3.*
 
 **Calon Mitra Uji Lapangan:**
 1. **Dinas Pangan dan Pertanian Kota Cimahi**, yang membidangi urusan peternakan dan kesehatan hewan melalui Seksi Peternakan dan UPTD Pusat Kesehatan Hewan (Puskeswan) ([Renstra 2025–2029](https://ppid.cimahikota.go.id/image/document/dinas-pangan-dan-pertanian-rencana-strategis-dinas-pangan-dan-pertanian-tahun-2025-2029.pdf)). Peran yang diajukan: menghubungkan tim dengan peternak binaan, mendampingi validasi klinis, dan menjadi penerima laporan uji. Komunikasi awal sudah dilakukan.
@@ -848,21 +848,21 @@ Panggilan di tabel: Reza untuk Ahmad Syauqi Reza, Daffan untuk Aditya Reza Daffa
 
 | Dokumen | Pihak | Isi Pokok | Target |
 | :--- | :--- | :--- | :--- |
-| Izin pengambilan foto feses | Peternakan keluarga anggota | Foto feses dan sekam tanpa wajah orang; data dianonimkan | Desember 2026, sebelum data diambil |
-| Surat kesediaan mitra uji coba | Dinas Pangan dan Pertanian Kota Cimahi | Peran Dinas, jadwal uji, dan penerima laporan | Januari 2027 |
-| Surat persetujuan peternak | Peternakan keluarga anggota dan peternak binaan yang ikut | Izin akses kandang, pengambilan foto dan data, SOP biosekuriti, hak atas data, dan hak menghentikan uji | Januari 2027 |
-| LoI adopsi | Mitra yang berminat setelah Demo Day, misalnya PT Zara | Minat memakai `BROVER` setelah pilot | Business Matching, April 2027 |
+| Izin pengambilan foto feses | Peternakan keluarga anggota | Foto feses dan sekam tanpa wajah orang; data dianonimkan | Bulan 1, sebelum data diambil |
+| Surat kesediaan mitra uji coba | Dinas Pangan dan Pertanian Kota Cimahi | Peran Dinas, jadwal uji, dan penerima laporan | Bulan 2 |
+| Surat persetujuan peternak | Peternakan keluarga anggota dan peternak binaan yang ikut | Izin akses kandang, pengambilan foto dan data, SOP biosekuriti, hak atas data, dan hak menghentikan uji | Bulan 2 |
+| LoI adopsi | Mitra yang berminat setelah Demo Day, misalnya PT Zara | Minat memakai `BROVER` setelah pilot | Tahap Business Matching |
 
-Langkahnya: Desember 2026 mengirim ringkasan proyek dan draf surat serta meminta izin pengambilan foto; Januari 2027 berkunjung, menyesuaikan isi, dan menandatangani kesepakatan uji coba, sehingga sesi kandang Februari sudah punya dasar tertulis.
+Langkahnya: pada Bulan 1 mengirim ringkasan proyek dan draf surat serta meminta izin pengambilan foto; pada Bulan 2 berkunjung, menyesuaikan isi, dan menandatangani kesepakatan uji coba, sehingga sesi kandang pada Bulan 3 sudah punya dasar tertulis.
 
 **Tahapan Uji:**
 
 | Tahap | Waktu | Kegiatan | Lingkungan |
 | :--- | :--- | :--- | :--- |
-| Uji meja & bak sekam | Des 2026 – Jan 2027 | Uji gerak, rem, sensor, dan model; uji traksi di bak sekam lembap | Laboratorium & simulasi |
-| Data uji lokal | Des 2026 – Jan 2027 | Foto feses broiler di atas sekam dengan rover dan HP berpasangan, label yang divalidasi dokter hewan | Kandang mitra |
-| Sesi pendek rover | Akhir Feb 2027 | Putaran pendek sesuai jadwal bawaan dengan kriteria berhenti; kalibrasi `SEN0567` terhadap alat acuan | Lingkungan relevan |
-| Pilot siklus penuh | Mei – Agu 2027 | Sensor 24 jam sejak ayam masuk; putaran foto feses sesuai jadwal bawaan sampai panen, selama 1–2 siklus | Kandang mitra (lingkungan sebenarnya) |
+| Uji meja & bak sekam | Bulan 1 – Bulan 2 | Uji gerak, rem, sensor, dan model; uji traksi di bak sekam lembap | Laboratorium & simulasi |
+| Data uji lokal | Bulan 1 – Bulan 2 | Foto feses broiler di atas sekam dengan rover dan HP berpasangan, label yang divalidasi dokter hewan | Kandang mitra |
+| Sesi pendek rover | Akhir Bulan 3 | Putaran pendek sesuai jadwal bawaan dengan kriteria berhenti; kalibrasi `SEN0567` terhadap alat acuan | Lingkungan relevan |
+| Pilot siklus penuh | Tahap Hilirisasi (4 bulan) | Sensor 24 jam sejak ayam masuk; putaran foto feses sesuai jadwal bawaan sampai panen, selama 1–2 siklus | Kandang mitra (lingkungan sebenarnya) |
 
 **Rancangan Evaluasi Efek.** Bagian ini menjawab mengapa titik impas masih hipotesis.
 - **Pertanyaan:** apakah deplesi dan FCR pada siklus dengan `BROVER` lebih baik daripada pembanding, dan apakah selisihnya melewati titik impas di Bab 9.2 D?
@@ -883,15 +883,15 @@ Langkahnya: Desember 2026 mengirim ringkasan proyek dan draf surat serta meminta
 
 **Etika & Biosekuriti Pilot:** persetujuan tertulis peternak, SOP 1 unit untuk 1 kandang, sanitasi roda setiap putaran, data dianonimkan, dan tim tidak memberikan pengobatan. Keputusan klinis tetap di tangan dokter hewan.
 
-**Jalur Hilirisasi:** kesepakatan uji coba tertulis (Januari 2027) → TKT 7 di kandang mitra → pendaftaran HKI (hak cipta perangkat lunak dan desain *carrier PCB*, kajian paten sederhana) → LoI adopsi (April 2027) → produksi batch kecil dengan dukungan *in-kind* PT Edura → Pembelian Unit atau *bundling* bersama mitra pembangun kandang (rencana dengan PT Zara / KANOPIS) → BROVER Saku melalui kanal TSO, koperasi, dan Dinas.
+**Jalur Hilirisasi:** kesepakatan uji coba tertulis (Bulan 2) → TKT 7 di kandang mitra → pendaftaran HKI (hak cipta perangkat lunak dan desain *carrier PCB*, kajian paten sederhana) → LoI adopsi (tahap Business Matching) → produksi batch kecil dengan dukungan *in-kind* PT Edura → Pembelian Unit atau *bundling* bersama mitra pembangun kandang (rencana dengan PT Zara / KANOPIS) → BROVER Saku melalui kanal TSO, koperasi, dan Dinas.
 
-### 9.7. Jadwal Pengembangan Purwarupa 3 Bulan (Desember 2026 – Februari 2027)
+### 9.7. Jadwal Pengembangan Purwarupa 3 Bulan (Bulan 1 – Bulan 3)
 
-*Sumber: jadwal Tim Asprak untuk masa bootcamp dan prototyping sesuai Pedoman hal. 4.*
+*Sumber: jadwal Tim Asprak untuk masa bootcamp dan prototyping sesuai durasi 3 bulan pada Pedoman hal. 4.*
 
-Masa *bootcamp* dan *prototyping* berlangsung tepat 3 bulan. Jadwal berikut hanya memuat kegiatan pengembangan utama dan disusun bertangga menurut minggu mulai, dengan batang pendek berbasis keluaran. Pendampingan, yaitu 4 modul *bootcamp* (*Ideation & Feasibility*, *Technical Deep-Dive*, *Commercialization/BMC/BPOM/SNI/Bapanas*, dan *Rapid Prototyping & Pitching*) serta mentoring 3 pilar, berjalan sepanjang 3 bulan sesuai pengumuman panitia, sedangkan manajemen proyek dijelaskan di Bab 9.5 E; keduanya tidak dimasukkan ke grafik. Kolom Mg1–Mg12 adalah minggu ke-1 sampai ke-12. Setiap orang memegang paling banyak dua kegiatan pada minggu yang sama.
+Masa *bootcamp* dan *prototyping* berlangsung tepat 3 bulan (Bulan 1 sampai Bulan 3). Jadwal berikut hanya memuat kegiatan pengembangan utama dan disusun bertangga menurut minggu mulai, dengan batang pendek berbasis keluaran. Pendampingan, yaitu 4 modul *bootcamp* (*Ideation & Feasibility*, *Technical Deep-Dive*, *Commercialization/BMC/BPOM/SNI/Bapanas*, dan *Rapid Prototyping & Pitching*) serta mentoring 3 pilar, berjalan sepanjang 3 bulan sesuai pengumuman panitia, sedangkan manajemen proyek dijelaskan di Bab 9.5 E; keduanya tidak dimasukkan ke grafik. Kolom Mg1–Mg12 adalah minggu ke-1 sampai ke-12, yaitu Mg1–Mg4 untuk Bulan 1, Mg5–Mg8 untuk Bulan 2, dan Mg9–Mg12 untuk Bulan 3. Setiap orang memegang paling banyak dua kegiatan pada minggu yang sama.
 
-| No | Kegiatan | Penanggung Jawab | Des Mg1 | Mg2 | Mg3 | Mg4 | Jan Mg5 | Mg6 | Mg7 | Mg8 | Feb Mg9 | Mg10 | Mg11 | Mg12 |
+| No | Kegiatan | Penanggung Jawab | Bln 1 Mg1 | Mg2 | Mg3 | Mg4 | Bln 2 Mg5 | Mg6 | Mg7 | Mg8 | Bln 3 Mg9 | Mg10 | Mg11 | Mg12 |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | 1 | Rover Tahap 2: Raspberry Pi 4, servo kamera, LED, dudukan sensor | Reza | ■ | ■ |  |  |  |  |  |  |  |  |  |  |
 | 2 | Pengadaan komponen Tahap 3 dan desain casing | Hikari, Daffan | ■ | ■ | ■ |  |  |  |  |  |  |  |  |  |
@@ -906,32 +906,32 @@ Masa *bootcamp* dan *prototyping* berlangsung tepat 3 bulan. Jadwal berikut hany
 | 11 | Migrasi model INT8 ke komputer *edge* ber-NPU | Arya |  |  |  |  |  | ■ | ■ | ■ |  |  |  |  |
 | 12 | Uji bak sekam lembap | Hikari, Reza |  |  |  |  |  |  | ■ | ■ |  |  |  |  |
 | 13 | Dasbor tahap 2: triase 3 tombol dan laporan 1-klik | Reza, Daffan |  |  |  |  |  |  | ■ | ■ | ■ |  |  |  |
-| 14 | Dok, uji baterai minimal 3 jam, dan kalibrasi SEN0567 | Hikari, Bu Atin |  |  |  |  |  |  |  |  | ■ | ■ |  |  |
+| 14 | Dok, uji baterai minimal 3 jam, dan kalibrasi sensor amonia | Hikari, Bu Atin |  |  |  |  |  |  |  |  | ■ | ■ |  |  |
 | 15 | Jalur server BROVER Saku | Arya |  |  |  |  |  |  |  |  | ■ | ■ | ■ |  |
 | 16 | Integrasi, uji KPI, dan sesi pendek di kandang mitra | Seluruh tim |  |  |  |  |  |  |  |  |  | ■ | ■ | ■ |
 | 17 | *Pitch deck*, BMC final, video demo | Daffan, Hikari |  |  |  |  |  |  |  |  |  |  | ■ | ■ |
 
 **Target akhir bulan:**
-- **Desember 2026 (M1):** rover Tahap 2 dan model *baseline* berjalan, komponen Tahap 3 tiba, dan izin foto ditandatangani.
-- **Januari 2027 (M2):** rover lolos uji bak sekam, model berjalan di komputer *edge*, data uji lokal terkumpul, wawancara harga selesai, dan kesepakatan uji coba ditandatangani.
-- **Februari 2027 (M3):** purwarupa utuh siap demo, KPI terukur, dan video demo.
+- **Bulan 1 (M1):** rover Tahap 2 dan model *baseline* berjalan, komponen Tahap 3 tiba, dan izin foto ditandatangani.
+- **Bulan 2 (M2):** rover lolos uji bak sekam, model berjalan di komputer *edge*, data uji lokal terkumpul, wawancara harga selesai, dan kesepakatan uji coba ditandatangani.
+- **Bulan 3 (M3):** purwarupa utuh siap demo, KPI terukur, dan video demo selesai.
 
 ![Jadwal Pengembangan Purwarupa 3 Bulan BROVER](./assets/08b_jadwal_purwarupa_3_bulan_brover.png)
-*Sumber: jadwal Tim Asprak. Gantt 12 minggu masa bootcamp (Desember 2026 – Februari 2027) berisi kegiatan pengembangan utama yang disusun bertangga, dengan baris target akhir bulan untuk Desember, Januari, dan Februari.*
+*Sumber: jadwal Tim Asprak. Gantt 12 minggu masa bootcamp (Bulan 1 – Bulan 3) berisi kegiatan pengembangan utama yang disusun bertangga, dengan baris target akhir bulan untuk Bulan 1, Bulan 2, dan Bulan 3.*
 
 ### 9.8. Target Luaran & Indikator Keberhasilan
 
 | Jenis Luaran | Luaran yang Diserahkan | Indikator Keberhasilan | Cara Verifikasi | Waktu |
 | :--- | :--- | :--- | :--- | :--- |
-| **Produk fisik** | Purwarupa BROVER Kandang: rover, sensor udara, dan dok | Lulus KPI keselamatan, *runtime* `≥3 jam`, uji bak sekam, dan sesi pendek di kandang | Video uji, log `ESP32` dan `INA219` | Feb 2027 |
-| **Produk digital** | Dasbor `Next.js` PWA + halaman kendali rover | Panel standar umur, tren harian, triase, dan laporan 1-klik berjalan | Demo langsung | Feb 2027 |
-| **Model AI** | Detektor feses Apache-2.0 dalam format ONNX dan INT8 untuk NPU | F1 pada data uji lokal dilaporkan terpisah untuk foto rover dan HP | Laporan evaluasi model | Feb 2027 |
-| **Layanan BROVER Saku** | Layanan inferensi server + antrean unggah foto HP | Berjalan bila inferensi rover sudah stabil; akurasi foto HP diukur | Demo dan laporan evaluasi | Feb 2027 bila siap, atau saat pilot |
-| **Data** | Data uji lokal feses broiler di atas sekam (foto rover & HP berpasangan, label yang divalidasi dokter hewan) | Jumlah sampel dan sebaran kelas dilaporkan | Lembar deskripsi dataset | Feb 2027 |
-| **Dokumentasi** | Laporan uji fungsi, spesifikasi teknis, SOP sanitasi, protokol pemindahan unit | Dokumen lengkap dan dipakai saat pilot | Repositori proyek | Feb – Mar 2027 |
-| **HKI** | Draf hak cipta perangkat lunak dan desain *carrier PCB*; kajian paten sederhana | Draf diajukan | Bukti pendaftaran | Mei – Agu 2027 |
-| **Kesiapan adopsi** | *Pitch deck*, BMC, kesepakatan uji coba tertulis dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan mitra, dan LoI adopsi | Dokumen bertanda tangan | Arsip kesepakatan | Kesepakatan Jan 2027; LoI Apr 2027 |
-| **Pilot** | Data 1–2 siklus penuh | Metrik Bab 9.6 terkumpul | Laporan pilot | Agu 2027 |
+| **Produk fisik** | Purwarupa BROVER Kandang: rover, sensor udara, dan dok | Lulus KPI keselamatan, *runtime* `≥3 jam`, uji bak sekam, dan sesi pendek di kandang | Video uji, log `ESP32` dan `INA219` | Akhir Bulan 3 |
+| **Produk digital** | Dasbor `Next.js` PWA + halaman kendali rover | Panel standar umur, tren harian, triase, dan laporan 1-klik berjalan | Demo langsung | Akhir Bulan 3 |
+| **Model AI** | Detektor feses Apache-2.0 dalam format ONNX dan INT8 untuk NPU | F1 pada data uji lokal dilaporkan terpisah untuk foto rover dan HP | Laporan evaluasi model | Akhir Bulan 3 |
+| **Layanan BROVER Saku** | Layanan inferensi server + antrean unggah foto HP | Berjalan bila inferensi rover sudah stabil; akurasi foto HP diukur | Demo dan laporan evaluasi | Bulan 3 bila siap, atau saat pilot |
+| **Data** | Data uji lokal feses broiler di atas sekam (foto rover & HP berpasangan, label yang divalidasi dokter hewan) | Jumlah sampel dan sebaran kelas dilaporkan | Lembar deskripsi dataset | Bulan 2 |
+| **Dokumentasi** | Laporan uji fungsi, spesifikasi teknis, SOP sanitasi, protokol pemindahan unit | Dokumen lengkap dan dipakai saat pilot | Repositori proyek | Bulan 3 – Demo Day |
+| **HKI** | Draf hak cipta perangkat lunak dan desain *carrier PCB*; kajian paten sederhana | Draf diajukan | Bukti pendaftaran | Tahap hilirisasi |
+| **Kesiapan adopsi** | *Pitch deck*, BMC, kesepakatan uji coba tertulis dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan mitra, dan LoI adopsi | Dokumen bertanda tangan | Arsip kesepakatan | Kesepakatan Bulan 2; LoI saat Business Matching |
+| **Pilot** | Data 1–2 siklus penuh | Metrik Bab 9.6 terkumpul | Laporan pilot | Akhir tahap hilirisasi |
 
 ---
 
@@ -941,7 +941,7 @@ Masa *bootcamp* dan *prototyping* berlangsung tepat 3 bulan. Jadwal berikut hany
 
 1. **Kebaruan & Kelayakan Teknis:** `BROVER` memadukan `Rover Inspeksi` yang memotret feses berstandar di titik zona tetap sesuai jadwal yang diatur peternak, sensor suhu, RH, dan tren amonia yang mencatat 24 jam, dok di dalam kandang, **model CV feses berlisensi Apache-2.0** yang berjalan di *edge*, serta dasbor berbasis standar umur `Cobb 500` dan `Ross 308`. Keluarannya adalah skrining dengan verifikasi manusia, bukan diagnosis. Penyakit pernapasan ditangani lewat pemantauan faktor pemicunya, ceklis ABK, dan dokter hewan.
 2. **Keberlanjutan Bisnis & Tata Kelola:** dua paket yang ditagih per siklus setelah panen, **BROVER Saku Rp75 ribu** dan **BROVER Kandang Rp750 ribu** (atau Pembelian Unit Rp11,5 juta), menjangkau peternak kecil sampai besar. Titik impasnya setara 2,1–3,4 ekor ayam terselamatkan per siklus untuk BROVER Saku dan 21–34 ekor untuk BROVER Kandang, atau setara perbaikan FCR sekitar 0,004 pada kandang 10.000 ekor. HPP rover **Rp8,18 juta** (eceran) atau **~Rp6,71 juta** (grosir) kembali dalam 9,7–13,5 siklus, jauh sebelum umur ekonomis 4 tahun berakhir, dan setiap asumsi biaya punya dasar objektif (Bab 9.2 C). Tata kelola mencakup persetujuan eksplisit, pencegahan *overtrust* dan penyalahgunaan antibiotik, lisensi Apache-2.0, serta protokol pemindahan unit berbasis WOAH dan jurnal *peer-reviewed*.
-3. **Kesiapan Hilirisasi:** tim multidisiplin **4 mahasiswa Teknologi Informasi ITS + 1 dokter hewan Biologi UNJ** sudah menyelesaikan rover Tahap 1 dan dasbor awal, memiliki jadwal purwarupa 3 bulan pada masa *bootcamp*, KPI terukur, dan rencana uji lapangan bersama Dinas Pangan dan Pertanian Kota Cimahi dan peternakan mitra, dengan kesepakatan tertulis pada Januari 2027, menuju TKT 7 pada Agustus 2027.
+3. **Kesiapan Hilirisasi:** tim multidisiplin **4 mahasiswa Teknologi Informasi ITS + 1 dokter hewan Biologi UNJ** sudah menyelesaikan rover Tahap 1 dan dasbor awal, memiliki jadwal purwarupa 3 bulan pada masa *bootcamp* (Bulan 1–3), KPI terukur, dan rencana uji lapangan bersama Dinas Pangan dan Pertanian Kota Cimahi dan peternakan mitra, dengan kesepakatan tertulis pada Bulan 2, menuju TKT 7 pada akhir tahap hilirisasi.
 
 ---
 
@@ -1146,9 +1146,9 @@ Bab ini memetakan setiap bagian *Template Proposal Peserta Kegiatan HackAthon 20
 | 2.1 Deskripsi permasalahan & target pengguna | Bagian dari 1.000 kata | Bab 2, 3.1–3.2, **3.3 Rumusan Masalah**, **3.4 Calon Pengguna** | Pakai angka terverifikasi; tandai simulasi HPAI sebagai simulasi margin kotor. |
 | 2.2 Solusi dan teknologi | 500 kata | Bab 4.1, matriks paket, **4.5 Komponen *Deeptech*, Spesifikasi, & Keunggulan**, Bab 5 | Jangan klaim waktu skrining lebih cepat sebelum diukur di pilot. |
 | 2.3 Arsitektur & cara kerja prototype | 250 kata | Gambar 03, Bab 6, diagram blok 8.3, **9.5 A Status TKT** | Sertakan TKT saat ini (sistem utuh TKT 3; gerak & kendali web TKT 4) dan target (TKT 6 akhir *bootcamp*, TKT 7 akhir program). |
-| 2.4 Potensi pasar, model bisnis, & rencana hilirisasi | 250 kata | Bab 9.2 A–H termasuk **proyeksi adopsi 3 tahun**, **9.6 Rencana Pengujian Lapangan & Hilirisasi** | Komunikasi awal dengan kedua mitra sudah dilakukan; kesepakatan tertulis ditargetkan Januari 2027. |
+| 2.4 Potensi pasar, model bisnis, & rencana hilirisasi | 250 kata | Bab 9.2 A–H termasuk **proyeksi adopsi 3 tahun**, **9.6 Rencana Pengujian Lapangan & Hilirisasi** | Komunikasi awal dengan kedua mitra sudah dilakukan; kesepakatan tertulis ditargetkan pada Bulan 2. |
 | **3. Business Model Canvas** | Tidak ada | Bab 9.1 dan Gambar 07 | Pakai versi singkat 9 blok. |
-| **4.1 Jadwal Pengembangan Purwarupa** | Maksimal 3 bulan, tabel atau chart | **Bab 9.7** dan Gambar 08b | Desember 2026 – Februari 2027, berisi kegiatan pengembangan utama yang disusun bertangga, dengan target akhir bulan. |
+| **4.1 Jadwal Pengembangan Purwarupa** | Maksimal 3 bulan, tabel atau chart | **Bab 9.7** dan Gambar 08b | Bulan 1 – Bulan 3 (tanpa mengeksplisitkan nama bulan kalender), berisi kegiatan pengembangan utama yang disusun bertangga, dengan target akhir bulan. |
 | **4.2 Peta Jalan & Target TKT** | 250 kata | **Bab 9.5 A–B** dan Gambar 06 | Tabel TKT per subsistem dan milestone M0–M5 dengan indikator teknis. |
 | **4.3 Target Luaran & Indikator Keberhasilan** | Tidak ada | **Bab 9.8** | Produk fisik/digital, model AI, data, dokumentasi, HKI, kesiapan adopsi, dan pilot. |
 | **Profil Tim** *(bernomor 4 kedua di template)* | Tabel | Bab 1, tabel profil tim, dan 9.5 D | Kolom: nomor, nama, program studi/keahlian, dan peran. Rekam jejak diisi setelah data anggota dikirim. |
