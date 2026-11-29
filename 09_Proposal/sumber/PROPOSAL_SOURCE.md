@@ -50,11 +50,11 @@ Populasi broiler Indonesia mencapai 3,32 miliar ekor per tahun [@bps], dan sekit
 
 Karena itu, BROVER bertujuan membantu anak kandang atau ABK dan peternak memeriksa feses dan kondisi udara setiap hari secara tercatat, menemukan yang menyimpang dari standar umur, lalu meneruskan bukti ke dokter hewan.
 
-Solusi *deeptech* BROVER terdiri atas empat bagian. Pertama, `Rover Inspeksi` dikendalikan lewat web di Wi-Fi lokal, berkeliling sesuai jadwal yang diatur peternak, lalu memotret feses di titik zona tetap dengan kamera pada servo dua posisi dan lampu LED yang seragam. Jadwal bawaan dari tim adalah pagi, siang, dan sore. Kedua, sensor SHT31 dan SEN0567 di rover mencatat udara setiap menit selama 24 jam, baik saat rover parkir di dok maupun saat berkeliling. Ketiga, model CV feses berlisensi Apache-2.0 dikuantisasi INT8 dan berjalan di komputer *edge* ber-NPU, sehingga inti sistem tetap berjalan tanpa internet. Keempat, dasbor web menampilkan standar umur Cobb 500 dan Ross 308, tren deplesi, pakan, dan air, triase tiga tombol, serta laporan satu klik ke dokter hewan.
+Solusi *deeptech* BROVER terdiri atas empat bagian. Pertama, `Rover Inspeksi` dikendalikan lewat web di Wi-Fi lokal, berkeliling sesuai jadwal yang diatur peternak, lalu memotret feses di titik zona tetap dengan kamera pada servo dua posisi dan lampu LED yang seragam. Jadwal bawaan dari tim adalah pagi, siang, dan sore. Kedua, sensor suhu, kelembapan, dan sensor amonia di rover mencatat udara setiap menit selama 24 jam, baik saat rover parkir di dok maupun saat berkeliling. Ketiga, model CV feses berlisensi Apache-2.0 dikuantisasi INT8 dan berjalan di komputer *edge* ber-NPU, sehingga inti sistem tetap berjalan tanpa internet. Keempat, dasbor web menampilkan standar umur Cobb 500 dan Ross 308, tren deplesi, pakan, dan air, triase tiga tombol, serta laporan satu klik ke dokter hewan.
 
 Kebaruan BROVER ada pada integrasi untuk kandang Indonesia: foto feses seragam di titik zona yang sama setiap hari, udara yang tercatat 24 jam, data uji lokal feses broiler di atas sekam yang belum tersedia di data publik [@machuve], dan alur verifikasi dokter hewan. Biayanya jauh di bawah robot impor seperti Octopus XO yang dijual 20 sampai 34 ribu euro [@octopus]. BROVER Saku berbasis foto HP seharga Rp75 ribu per siklus melayani peternak kecil, sedangkan BROVER Kandang dengan rover per kandang seharga Rp750 ribu per siklus atau Pembelian Unit Rp11,5 juta melayani peternak menengah dan besar. Biaya paket tertutup bila 21 sampai 34 ekor ayam terselamatkan per siklus untuk BROVER Kandang, atau 2,1 sampai 3,4 ekor untuk BROVER Saku.
 
-Pada akhir *bootcamp* Februari 2027, tim menargetkan purwarupa terintegrasi yang didemonstrasikan di lingkungan relevan dengan target TKT 6, data uji lokal feses broiler berlabel dokter hewan, dan KPI terukur. Kesepakatan uji coba tertulis dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan mitra ditargetkan Januari 2027, sebelum sesi di kandang mitra. Pada akhir program Agustus 2027, targetnya uji lapangan satu sampai dua siklus dengan target TKT 7, evaluasi efek terhadap deplesi dan FCR, dan draf HKI.
+Pada akhir *bootcamp* Bulan 3, tim menargetkan purwarupa terintegrasi yang didemonstrasikan di lingkungan relevan dengan target TKT 6, data uji lokal feses broiler berlabel dokter hewan, dan KPI terukur. Kesepakatan uji coba tertulis dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan mitra ditargetkan Bulan 2, sebelum sesi di kandang mitra. Pada akhir tahap hilirisasi, targetnya uji lapangan satu sampai dua siklus dengan target TKT 7, evaluasi efek terhadap deplesi dan FCR, dan draf HKI.
 <!-- /WORDS -->
 
 ---
@@ -91,7 +91,7 @@ BROVER terdiri atas `Rover Inspeksi`, sensor udara 24 jam di rover, dok di dalam
 | Komponen | Isi | Alasan |
 | :--- | :--- | :--- |
 | *Computer vision* di *edge* | Detektor feses Apache-2.0, INT8 di NPU komputer *edge* | Tetap berjalan saat internet mati; lisensi memungkinkan produk dijual |
-| IoT dan *embedded system* | ESP32 untuk gerak dan rem darurat otomatis 500 ms; sensor SHT31 dan SEN0567 | Kendali *real-time* terpisah dari komputer AI |
+| IoT dan *embedded system* | ESP32 untuk gerak dan rem darurat otomatis 500 ms; sensor suhu, kelembapan, dan sensor amonia | Kendali *real-time* terpisah dari komputer AI |
 | Robotika lapangan | Rover 4WD, servo kamera dua posisi, dok pengisian | Foto feses seragam dan udara di banyak zona dengan satu set sensor |
 | *Edge-cloud* | SQLite di rover, sinkronisasi ke server, PWA Next.js | Data tetap tersimpan saat sinyal putus |
 
@@ -118,7 +118,7 @@ Kebaruan BROVER ada pada integrasi untuk kandang Indonesia:
 - data uji lokal feses broiler di atas sekam berlabel dokter hewan, yang belum ada di data publik [@machuve];
 - evaluasi otomatis terhadap standar umur dengan verifikasi dokter hewan, tanpa diagnosis.
 
-Batasannya, SEN0567 bersifat kualitatif [@dfrobot], sehingga amonia ditampilkan sebagai tren. Akurasi model dapat turun pada foto dari sumber berbeda [@chidzi], sehingga akurasi dilaporkan terpisah untuk foto rover dan foto HP.
+Batasannya, sensor amonia bersifat kualitatif [@dfrobot], sehingga amonia ditampilkan sebagai tren. Akurasi model dapat turun pada foto dari sumber berbeda [@chidzi], sehingga akurasi dilaporkan terpisah untuk foto rover dan foto HP.
 <!-- /WORDS -->
 
 ### 2.3. Arsitektur dan Cara Kerja Prototype
@@ -157,7 +157,7 @@ Satu ekor ayam terselamatkan bernilai Rp22.100 sampai Rp36.400, yaitu harga ayam
 
 Biaya kunjungan tim dihitung dari UMK Kota Cimahi [@umk] per jam [@pp35] dan umur alat 4 tahun [@pmk], sehingga modal unit kembali dalam 9,7 sampai 13,5 siklus. Pembelian Unit berada di atas batas bawah biaya Rp8,5 sampai 9,4 juta, dan cicilan KUR [@kur] per siklusnya lebih rendah daripada langganan.
 
-Hilirisasi dimulai dengan izin foto Desember 2026, wawancara harga sekitar 10 peternak dan kesepakatan uji coba tertulis Januari 2027, lalu pilot satu sampai dua siklus Mei sampai Agustus 2027. Tahun 2027 ditargetkan dua unit pilot; 2028 delapan sampai sebelas unit bila LoI PT Zara terwujud; 2029 sepuluh sampai lima belas unit agar tim impas, hanya 0,29 persen produksi Jawa Barat [@rogers].
+Hilirisasi dimulai dengan izin foto Bulan 1, wawancara harga sekitar 10 peternak dan kesepakatan uji coba tertulis Bulan 2, lalu pilot satu sampai dua siklus pada tahap hilirisasi. Tahun 2027 ditargetkan dua unit pilot; 2028 delapan sampai sebelas unit bila LoI PT Zara terwujud; 2029 sepuluh sampai lima belas unit agar tim impas, hanya 0,29 persen produksi Jawa Barat [@rogers].
 <!-- /WORDS -->
 
 ---
@@ -198,9 +198,9 @@ Unit hanya melayani satu kandang selama kontrak. Bila dipindahkan, unit menjalan
 
 ### 4.1. Jadwal Pengembangan Purwarupa
 
-Masa *bootcamp* dan *prototyping* berlangsung Desember 2026 sampai Februari 2027. Kolom Mg1 sampai Mg12 adalah minggu ke-1 sampai ke-12. Kegiatan diurutkan menurut minggu mulai, dan setiap anggota memegang paling banyak dua kegiatan pada minggu yang sama. Pendampingan *bootcamp* dan manajemen proyek berjalan sepanjang masa ini sehingga tidak ditulis sebagai baris. Penanggung jawab ditulis dengan nama panggilan, yaitu Reza untuk Ahmad Syauqi Reza, Daffan untuk Aditya Reza Daffansyah, dan Bu Atin untuk Dr. drh. Atin Supiyani, M.Si.
+Masa *bootcamp* dan *prototyping* berlangsung tiga bulan, yaitu Bulan 1 sampai Bulan 3. Kolom Mg1 sampai Mg12 adalah minggu ke-1 sampai ke-12, yaitu Mg1 sampai Mg4 untuk Bulan 1, Mg5 sampai Mg8 untuk Bulan 2, dan Mg9 sampai Mg12 untuk Bulan 3. Kegiatan diurutkan menurut minggu mulai, dan setiap anggota memegang paling banyak dua kegiatan pada minggu yang sama. Pendampingan *bootcamp* dan manajemen proyek berjalan sepanjang masa ini sehingga tidak ditulis sebagai baris. Penanggung jawab ditulis dengan nama panggilan, yaitu Reza untuk Ahmad Syauqi Reza, Daffan untuk Aditya Reza Daffansyah, dan Bu Atin untuk Dr. drh. Atin Supiyani, M.Si.
 
-*Tabel 7. Jadwal pengembangan purwarupa Desember 2026 sampai Februari 2027.*
+*Tabel 7. Jadwal pengembangan purwarupa 3 bulan, Bulan 1 sampai Bulan 3.*
 
 | No | Kegiatan | Penanggung Jawab | Mg1 | Mg2 | Mg3 | Mg4 | Mg5 | Mg6 | Mg7 | Mg8 | Mg9 | Mg10 | Mg11 | Mg12 |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -217,38 +217,38 @@ Masa *bootcamp* dan *prototyping* berlangsung Desember 2026 sampai Februari 2027
 | 11 | Migrasi model INT8 ke komputer *edge* ber-NPU | Arya |  |  |  |  |  | ■ | ■ | ■ |  |  |  |  |
 | 12 | Uji bak sekam lembap | Hikari, Reza |  |  |  |  |  |  | ■ | ■ |  |  |  |  |
 | 13 | Dasbor tahap 2: triase 3 tombol dan laporan 1-klik | Reza, Daffan |  |  |  |  |  |  | ■ | ■ | ■ |  |  |  |
-| 14 | Dok, uji baterai minimal 3 jam, dan kalibrasi SEN0567 | Hikari, Bu Atin |  |  |  |  |  |  |  |  | ■ | ■ |  |  |
+| 14 | Dok, uji baterai minimal 3 jam, dan kalibrasi sensor amonia | Hikari, Bu Atin |  |  |  |  |  |  |  |  | ■ | ■ |  |  |
 | 15 | Jalur server BROVER Saku | Arya |  |  |  |  |  |  |  |  | ■ | ■ | ■ |  |
 | 16 | Integrasi, uji KPI, dan sesi pendek di kandang mitra | Seluruh tim |  |  |  |  |  |  |  |  |  | ■ | ■ | ■ |
 | 17 | *Pitch deck*, BMC final, video demo | Daffan, Hikari |  |  |  |  |  |  |  |  |  |  | ■ | ■ |
 
 Target akhir setiap bulan mengikuti batang pada Tabel 7.
-- **Desember 2026:** rover Tahap 2 dan model *baseline* berjalan, komponen Tahap 3 tiba, dan izin foto dari peternakan mitra ditandatangani.
-- **Januari 2027:** rover lolos uji bak sekam, model berjalan di komputer *edge* ber-NPU, data uji lokal terkumpul, wawancara harga selesai, dan kesepakatan uji coba tertulis ditandatangani.
-- **Februari 2027:** purwarupa utuh siap demo, KPI terukur, dan video demo selesai.
+- **Bulan 1:** rover Tahap 2 dan model *baseline* berjalan, komponen Tahap 3 tiba, dan izin foto dari peternakan mitra ditandatangani.
+- **Bulan 2:** rover lolos uji bak sekam, model berjalan di komputer *edge* ber-NPU, data uji lokal terkumpul, wawancara harga selesai, dan kesepakatan uji coba tertulis ditandatangani.
+- **Bulan 3:** purwarupa utuh siap demo, KPI terukur, dan video demo selesai.
 
 ### 4.2. Peta Jalan dan Target Kesiapterapan Teknologi
 
 <!-- WORDS:s42 -->
-Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada TKT 4. Targetnya TKT 6 pada akhir *bootcamp* Februari 2027, yaitu demonstrasi purwarupa di lingkungan relevan, dan TKT 7 pada akhir program Agustus 2027, yaitu demonstrasi di kandang mitra. Kenaikan dibuat bertahap karena uji di lingkungan relevan harus mendahului uji di lingkungan sebenarnya [@mankins], dan teknologi peternakan presisi unggas belum banyak menjadi produk komersial [@rowe]. Target F1 0,80 dipilih karena akurasi model feses turun ke 0,69 sampai 0,78 saat diuji pada data dari sumber berbeda [@chidzi] [@henomaly].
+Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada TKT 4. Targetnya TKT 6 pada akhir *bootcamp* Bulan 3, yaitu demonstrasi purwarupa di lingkungan relevan, dan TKT 7 pada akhir tahap hilirisasi, yaitu demonstrasi di kandang mitra. Kenaikan dibuat bertahap karena uji di lingkungan relevan harus mendahului uji di lingkungan sebenarnya [@mankins], dan teknologi peternakan presisi unggas belum banyak menjadi produk komersial [@rowe]. Target F1 0,80 dipilih karena akurasi model feses turun ke 0,69 sampai 0,78 saat diuji pada data dari sumber berbeda [@chidzi] [@henomaly].
 
 *Tabel 8. Milestone teknis.*
 
 | Milestone | Waktu | Indikator Keberhasilan Teknis |
 | :--- | :--- | :--- |
-| M1 | Akhir Desember 2026 | Servo kamera dan sensor tampil di dasbor; model *baseline* berjalan di Raspberry Pi 4 |
-| M2 | Akhir Januari 2027 | Rover melintasi bak sekam lembap tanpa kandas; model INT8 berjalan di komputer *edge* ber-NPU; kesepakatan uji coba tertulis |
-| M3 | Akhir Februari 2027 | Video FPV di bawah 400 ms; rem aktif paling lama 500 ms; *runtime* minimal 3 jam; data sensor 24 jam minimal 95 persen lengkap; F1 per sumber foto dengan target 0,80 |
-| M4 | Maret sampai April 2027 | Demo Day dan LoI adopsi saat Business Matching |
-| M5 | Mei sampai Agustus 2027 | Pilot satu sampai dua siklus, laporan evaluasi efek, draf HKI |
+| M1 | Akhir Bulan 1 | Servo kamera dan sensor tampil di dasbor; model *baseline* berjalan di Raspberry Pi 4 |
+| M2 | Akhir Bulan 2 | Rover melintasi bak sekam lembap tanpa kandas; model INT8 berjalan di komputer *edge* ber-NPU; kesepakatan uji coba tertulis |
+| M3 | Akhir Bulan 3 | Video FPV di bawah 400 ms; rem aktif paling lama 500 ms; *runtime* minimal 3 jam; data sensor 24 jam minimal 95 persen lengkap; F1 per sumber foto dengan target 0,80 |
+| M4 | Demo Day dan Business Matching | Demo alat dan LoI adopsi |
+| M5 | Tahap hilirisasi, 4 bulan | Pilot satu sampai dua siklus, laporan evaluasi efek, draf HKI |
 
 *Tabel 9. Risiko dan mitigasi.*
 
 | Risiko Teknis | Mitigasi |
 | :--- | :--- |
-| Rover kandas di sekam lembap | Ban besar dan motor *metal-gear*; uji bak sekam Januari 2027 |
+| Rover kandas di sekam lembap | Ban besar dan motor *metal-gear*; uji bak sekam Bulan 2 |
 | Akurasi turun pada foto HP | Data uji berpasangan rover dan HP; Saku dirilis setelah akurasi terukur |
-| SEN0567 kualitatif | Ditampilkan sebagai tren; kalibrasi terhadap alat acuan saat pilot |
+| Sensor amonia kualitatif | Ditampilkan sebagai tren; kalibrasi terhadap alat acuan saat pilot |
 <!-- /WORDS -->
 
 ### 4.3. Target Luaran dan Indikator Keberhasilan
@@ -257,14 +257,14 @@ Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada T
 
 | Jenis Luaran | Luaran | Indikator Keberhasilan | Waktu |
 | :--- | :--- | :--- | :--- |
-| Produk fisik | Purwarupa BROVER Kandang: rover, sensor udara, dan dok | Lulus KPI keselamatan, *runtime* minimal 3 jam, uji bak sekam, dan sesi pendek di kandang | Februari 2027 |
-| Produk digital | Dasbor PWA dan halaman kendali rover | Panel standar umur, tren harian, triase, dan laporan satu klik berjalan | Februari 2027 |
-| Model AI | Detektor feses Apache-2.0 dalam format ONNX dan INT8 untuk NPU | F1 pada data uji lokal dilaporkan per sumber foto | Februari 2027 |
-| Data | Data uji lokal feses broiler di atas sekam dengan label yang divalidasi dokter hewan | Jumlah sampel dan sebaran kelas dilaporkan | Januari 2027 |
-| Dokumentasi | Laporan uji fungsi, spesifikasi teknis, SOP sanitasi, protokol pemindahan unit | Dokumen lengkap dan dipakai saat pilot | Februari sampai Maret 2027 |
-| HKI | Draf hak cipta perangkat lunak dan desain *carrier PCB*, kajian paten sederhana | Draf diajukan | Mei sampai Agustus 2027 |
-| Kesiapan adopsi | *Pitch deck*, BMC, kesepakatan uji coba tertulis, LoI adopsi | Dokumen bertanda tangan | Kesepakatan Januari 2027; LoI April 2027 |
-| Pilot | Data satu sampai dua siklus penuh | Deplesi dan FCR dibandingkan dengan pembanding dan titik impas | Agustus 2027 |
+| Produk fisik | Purwarupa BROVER Kandang: rover, sensor udara, dan dok | Lulus KPI keselamatan, *runtime* minimal 3 jam, uji bak sekam, dan sesi pendek di kandang | Akhir Bulan 3 |
+| Produk digital | Dasbor PWA dan halaman kendali rover | Panel standar umur, tren harian, triase, dan laporan satu klik berjalan | Akhir Bulan 3 |
+| Model AI | Detektor feses Apache-2.0 dalam format ONNX dan INT8 untuk NPU | F1 pada data uji lokal dilaporkan per sumber foto | Akhir Bulan 3 |
+| Data | Data uji lokal feses broiler di atas sekam dengan label yang divalidasi dokter hewan | Jumlah sampel dan sebaran kelas dilaporkan | Bulan 2 |
+| Dokumentasi | Laporan uji fungsi, spesifikasi teknis, SOP sanitasi, protokol pemindahan unit | Dokumen lengkap dan dipakai saat pilot | Bulan 3 sampai Demo Day |
+| HKI | Draf hak cipta perangkat lunak dan desain *carrier PCB*, kajian paten sederhana | Draf diajukan | Tahap hilirisasi |
+| Kesiapan adopsi | *Pitch deck*, BMC, kesepakatan uji coba tertulis, LoI adopsi | Dokumen bertanda tangan | Kesepakatan Bulan 2; LoI saat Business Matching |
+| Pilot | Data satu sampai dua siklus penuh | Deplesi dan FCR dibandingkan dengan pembanding dan titik impas | Akhir tahap hilirisasi |
 
 ---
 
