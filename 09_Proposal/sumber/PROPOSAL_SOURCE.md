@@ -64,12 +64,12 @@ Pada akhir *bootcamp* Bulan 3, tim menargetkan purwarupa terintegrasi yang didem
 ### 2.1. Deskripsi Permasalahan dan Target Pengguna
 
 <!-- WORDS:s21 -->
-Margin kotor normal peternakan broiler kecil di Jawa Barat hanya sekitar Rp5,28 juta per siklus [@pramu], sehingga kematian tambahan 150 sampai 240 ekor sudah menghapus margin satu siklus. Empat masalah berikut mendasari inovasi ini.
+Rumusan masalah yang dijawab BROVER adalah sebagai berikut:
 
-1. Keputusan antibiotik di peternakan mandiri hampir selalu diambil tanpa dokter hewan [@sunandar], padahal penyakit broiler sering muncul sebagai koinfeksi [@hartady]. Bagaimana peternak dan ABK memiliki catatan harian feses dan udara yang langsung dipakai dokter hewan?
-2. Sebagian besar titik ukur di kandang Jawa Barat berada pada zona THI *severe discomfort* [@wilcox], dan amonia 50 sampai 75 ppm menurunkan bobot akhir 6 sampai 9 persen [@miles]. Bagaimana udara kandang dapat dipantau 24 jam tanpa bergantung pada internet?
-3. Peternak kecil dan menengah menopang sekitar 40 persen pasokan broiler [@sumiati], tetapi umumnya tidak punya modal untuk alat. Seberapa andal skrining feses dari foto HP dibanding foto rover?
-4. Harga ayam hidup sedang berada di bawah biaya produksi peternak [@detik_okt]. Apakah biaya pemantauan BROVER tertutup oleh ayam yang terselamatkan atau perbaikan FCR?
+1. Bagaimana merancang sistem inspeksi berbasis rover, *computer vision* feses, dan sensor udara 24 jam agar menghasilkan catatan harian terstandar untuk diverifikasi dokter hewan?
+2. Bagaimana menjaga pemantauan suhu, kelembapan, tren amonia 24 jam, dan skrining feses tetap andal di kandang tanpa bergantung pada internet?
+3. Seberapa andal skrining feses pada foto HP dibanding foto kamera rover untuk melayani peternak kecil tanpa perangkat tambahan?
+4. Apakah biaya pemantauan BROVER per siklus tertutup oleh ayam yang terselamatkan atau perbaikan FCR dibanding siklus sebelumnya?
 
 *Tabel 1. Calon pengguna dan kebutuhannya.*
 
@@ -84,7 +84,7 @@ Margin kotor normal peternakan broiler kecil di Jawa Barat hanya sekitar Rp5,28 
 ### 2.2. Solusi dan Teknologi
 
 <!-- WORDS:s22 -->
-BROVER terdiri atas `Rover Inspeksi`, sensor udara 24 jam di rover, dok di dalam kandang, model CV feses, dan dasbor web. Rover berkeliling sesuai jadwal yang diatur peternak, dengan notifikasi ke HP ABK. Jadwal bawaan dari tim adalah pagi, siang, dan sore setelah masa *brooding* [@cobb]; robot bergerak serupa sudah diuji tiga kali sehari sepanjang siklus broiler komersial [@dennis].
+BROVER terdiri atas `Rover Inspeksi`, sensor udara 24 jam di rover, dok di dalam kandang, model CV feses, dan dasbor web. Rover berkeliling sesuai jadwal yang diatur peternak, dengan notifikasi ke HP ABK. Jadwal bawaan dari tim adalah pagi, siang, dan sore setelah masa *brooding* [@cobb]; robot bergerak serupa sudah diuji tiga kali sehari sepanjang siklus broiler komersial [@dennis]. Arsitektur *edge-cloud* menjalankan CV feses dan penyimpanan lokal di komputer *edge* rover menggunakan Raspberry Pi 4 atau Orange Pi 3B, lalu menyinkronkannya ke server *cloud*.
 
 *Tabel 2. Komponen deeptech.*
 
@@ -93,7 +93,7 @@ BROVER terdiri atas `Rover Inspeksi`, sensor udara 24 jam di rover, dok di dalam
 | *Computer vision* di *edge* | Detektor feses Apache-2.0, INT8 di NPU komputer *edge* | Tetap berjalan saat internet mati; lisensi memungkinkan produk dijual |
 | IoT dan *embedded system* | ESP32 untuk gerak dan rem darurat otomatis 500 ms; sensor suhu, kelembapan, dan sensor amonia | Kendali *real-time* terpisah dari komputer AI |
 | Robotika lapangan | Rover 4WD, servo kamera dua posisi, dok pengisian | Foto feses seragam dan udara di banyak zona dengan satu set sensor |
-| *Edge-cloud* | SQLite di rover, sinkronisasi ke server, PWA Next.js | Data tetap tersimpan saat sinyal putus |
+| *Edge-cloud* | Komputer *edge* Orange Pi 3B atau Raspberry Pi 4 dengan SQLite di rover, sinkronisasi ke server *cloud*, PWA Next.js | Tetap berjalan saat sinyal putus; *cloud* melayani arsip dan BROVER Saku |
 
 *Tabel 3. BROVER dibanding cara konvensional.*
 

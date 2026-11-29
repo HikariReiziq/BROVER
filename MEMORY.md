@@ -2,7 +2,7 @@
 
 > **WAJIB DIBACA PERTAMA KALI** oleh setiap anggota tim maupun AI agent pada sesi baru sebelum membaca file lain atau melakukan perubahan di repository ini.  
 > **ATURAN WAJIB:** Setiap perubahan pada repository **WAJIB** dicatat di [`HISTORY.md`](./HISTORY.md), dan apabila ada keputusan teknis/produk/tim yang berubah, **WAJIB** diperbarui juga pada file `MEMORY.md` ini.  
-> **Pembaruan terakhir:** 29 November 2026, penulisan jadwal purwarupa tanpa bulan kalender eksplisit (Bulan 1 sampai Bulan 3 serta nama tahap pasca-*bootcamp*), sensor bahasa awam di proposal (tanpa kode `SHT31` dan `SEN0567`), diagram 06/08/08b diperbarui, serta proposal docx dan PDF 14 halaman dibangun ulang. Rincian perubahan dan sisa risiko ada di [`EVALUASI_ULANG_BROVER.md`](./08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md).
+> **Pembaruan terakhir:** 29 November 2026, rumusan masalah *to the point* tanpa pengulangan latar belakang di proposal 2.1 dan concept 3.3, penyebutan *edge-cloud* dengan `Raspberry Pi 4` dan `Orange Pi 3B` di bagian Solusi dan Teknologi, jadwal Bulan 1–3 tanpa bulan kalender eksplisit, sensor bahasa awam di proposal, serta pembangunan ulang docx dan PDF 14 halaman. Rincian perubahan dan sisa risiko ada di [`EVALUASI_ULANG_BROVER.md`](./08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md).
 
 ---
 
@@ -37,7 +37,7 @@
 
 ### B. Arsitektur & Biaya
 - ***Edge-cloud*, *offline* dulu:** BROVER Kandang berjalan di Wi-Fi lokal + `SQLite WAL` tanpa internet. BROVER Saku mengantre foto di PWA saat tidak ada sinyal, lalu diproses di server pusat (`Golang` + `PostgreSQL` + ONNX Runtime; VPS kelas 2 vCPU / 4 GB sekitar Rp139 ribu/bulan dibagi banyak peternak). Jalur server Saku dibangun setelah inferensi rover berjalan.
-- **Perangkat final:** komputer *edge* ber-NPU dengan kriteria minimal NPU untuk INT8, RAM 4 GB, eMMC, Wi-Fi, dan dukungan ONNX. Nama papan tidak ditulis di narasi; `Orange Pi 3B` hanya acuan harga BOM dan HPP serta kandidat saat ini di panduan Tahap 3. Komponen lain: `ESP32`, *custom carrier PCB* + *conformal coating*, `LiFePO₄` 4S 12,8 V 6 Ah + charger 14,6 V di dok, `4× JGB37-520`, `2× BTS7960`, `A02YYUW`, `FS304-SHT31`, `SEN0567`, `IMX291` + `DS3218`.
+- **Perangkat final:** komputer *edge* ber-NPU dengan kriteria minimal NPU untuk INT8, RAM 4 GB, eMMC, Wi-Fi, dan dukungan ONNX. Pada narasi umum ditulis generik, sedangkan pada bagian Solusi & Teknologi proposal (2.2) dan Concept 4.5 A menyebut `Raspberry Pi 4` (purwarupa awal) dan `Orange Pi 3B` (acuan versi final) untuk arsitektur *edge-cloud*; `Orange Pi 3B` juga menjadi acuan harga BOM/HPP dan kandidat saat ini di panduan Tahap 3. Komponen lain: `ESP32`, *custom carrier PCB* + *conformal coating*, `LiFePO₄` 4S 12,8 V 6 Ah + charger 14,6 V di dok, `4× JGB37-520`, `2× BTS7960`, `A02YYUW`, `FS304-SHT31`, `SEN0567`, `IMX291` + `DS3218`.
 - **BOM 18 item (tanpa `INMP441`):** subtotal Rp5.395.000–9.620.000; titik eceran **Rp7.230.000**, grosir **Rp5.864.000**. **HPP unit:** eceran **Rp8.180.000**, grosir **Rp6.714.000**. Pengadaan 100% e-commerce dan distributor lokal Indonesia.
 
 ### C. Paket & Bisnis (Titik Impas, Tanpa ROI)

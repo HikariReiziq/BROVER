@@ -61,12 +61,12 @@ Pada akhir *bootcamp* Bulan 3, tim menargetkan purwarupa terintegrasi yang didem
 
 ### 2.1. Deskripsi Permasalahan dan Target Pengguna
 
-Margin kotor normal peternakan broiler kecil di Jawa Barat hanya sekitar Rp5,28 juta per siklus [11], sehingga kematian tambahan 150 sampai 240 ekor sudah menghapus margin satu siklus. Empat masalah berikut mendasari inovasi ini.
+Rumusan masalah yang dijawab BROVER adalah sebagai berikut:
 
-1. Keputusan antibiotik di peternakan mandiri hampir selalu diambil tanpa dokter hewan [5], padahal penyakit broiler sering muncul sebagai koinfeksi [4]. Bagaimana peternak dan ABK memiliki catatan harian feses dan udara yang langsung dipakai dokter hewan?
-2. Sebagian besar titik ukur di kandang Jawa Barat berada pada zona THI *severe discomfort* [6], dan amonia 50 sampai 75 ppm menurunkan bobot akhir 6 sampai 9 persen [7]. Bagaimana udara kandang dapat dipantau 24 jam tanpa bergantung pada internet?
-3. Peternak kecil dan menengah menopang sekitar 40 persen pasokan broiler [2], tetapi umumnya tidak punya modal untuk alat. Seberapa andal skrining feses dari foto HP dibanding foto rover?
-4. Harga ayam hidup sedang berada di bawah biaya produksi peternak [8]. Apakah biaya pemantauan BROVER tertutup oleh ayam yang terselamatkan atau perbaikan FCR?
+1. Bagaimana merancang sistem inspeksi berbasis rover, *computer vision* feses, dan sensor udara 24 jam agar menghasilkan catatan harian terstandar untuk diverifikasi dokter hewan?
+2. Bagaimana menjaga pemantauan suhu, kelembapan, tren amonia 24 jam, dan skrining feses tetap andal di kandang tanpa bergantung pada internet?
+3. Seberapa andal skrining feses pada foto HP dibanding foto kamera rover untuk melayani peternak kecil tanpa perangkat tambahan?
+4. Apakah biaya pemantauan BROVER per siklus tertutup oleh ayam yang terselamatkan atau perbaikan FCR dibanding siklus sebelumnya?
 
 *Tabel 1. Calon pengguna dan kebutuhannya.*
 
@@ -74,12 +74,12 @@ Margin kotor normal peternakan broiler kecil di Jawa Barat hanya sekitar Rp5,28 
 | :--- | :--- | :--- |
 | Peternak kecil 3.000 sampai 5.000 ekor, umumnya kandang terbuka | Murah dan tanpa perangkat | BROVER Saku |
 | Peternak menengah dan besar mulai 10.000 ekor | Data per zona yang tetap tercatat tanpa internet | BROVER Kandang |
-| Mitra pembangun kandang seperti PT Zara Propertifarm Indonesia | Peta jalannya menyebut AI dan IoT untuk pemantauan kesehatan ayam dan FCR [12] | Pembelian Unit |
-| Dokter hewan, TSO, dan Dinas Pangan dan Pertanian Kota Cimahi lewat UPTD Puskeswan [13] | Laporan dengan bukti yang rapi | Penerima laporan |
+| Mitra pembangun kandang seperti PT Zara Propertifarm Indonesia | Peta jalannya menyebut AI dan IoT untuk pemantauan kesehatan ayam dan FCR [11] | Pembelian Unit |
+| Dokter hewan, TSO, dan Dinas Pangan dan Pertanian Kota Cimahi lewat UPTD Puskeswan [12] | Laporan dengan bukti yang rapi | Penerima laporan |
 
 ### 2.2. Solusi dan Teknologi
 
-BROVER terdiri atas `Rover Inspeksi`, sensor udara 24 jam di rover, dok di dalam kandang, model CV feses, dan dasbor web. Rover berkeliling sesuai jadwal yang diatur peternak, dengan notifikasi ke HP ABK. Jadwal bawaan dari tim adalah pagi, siang, dan sore setelah masa *brooding* [14]; robot bergerak serupa sudah diuji tiga kali sehari sepanjang siklus broiler komersial [15].
+BROVER terdiri atas `Rover Inspeksi`, sensor udara 24 jam di rover, dok di dalam kandang, model CV feses, dan dasbor web. Rover berkeliling sesuai jadwal yang diatur peternak, dengan notifikasi ke HP ABK. Jadwal bawaan dari tim adalah pagi, siang, dan sore setelah masa *brooding* [13]; robot bergerak serupa sudah diuji tiga kali sehari sepanjang siklus broiler komersial [14]. Arsitektur *edge-cloud* menjalankan CV feses dan penyimpanan lokal di komputer *edge* rover menggunakan Raspberry Pi 4 atau Orange Pi 3B, lalu menyinkronkannya ke server *cloud*.
 
 *Tabel 2. Komponen deeptech.*
 
@@ -88,7 +88,7 @@ BROVER terdiri atas `Rover Inspeksi`, sensor udara 24 jam di rover, dok di dalam
 | *Computer vision* di *edge* | Detektor feses Apache-2.0, INT8 di NPU komputer *edge* | Tetap berjalan saat internet mati; lisensi memungkinkan produk dijual |
 | IoT dan *embedded system* | ESP32 untuk gerak dan rem darurat otomatis 500 ms; sensor suhu, kelembapan, dan sensor amonia | Kendali *real-time* terpisah dari komputer AI |
 | Robotika lapangan | Rover 4WD, servo kamera dua posisi, dok pengisian | Foto feses seragam dan udara di banyak zona dengan satu set sensor |
-| *Edge-cloud* | SQLite di rover, sinkronisasi ke server, PWA Next.js | Data tetap tersimpan saat sinyal putus |
+| *Edge-cloud* | Komputer *edge* Orange Pi 3B atau Raspberry Pi 4 dengan SQLite di rover, sinkronisasi ke server *cloud*, PWA Next.js | Tetap berjalan saat sinyal putus; *cloud* melayani arsip dan BROVER Saku |
 
 *Tabel 3. BROVER dibanding cara konvensional.*
 
@@ -96,24 +96,24 @@ BROVER terdiri atas `Rover Inspeksi`, sensor udara 24 jam di rover, dok di dalam
 | :--- | :--- | :--- |
 | Pengamatan feses | Dilihat sekilas saat berkeliling, tidak tercatat | Foto berstandar per zona sesuai jadwal, ditandai CV, dan diarsipkan |
 | Udara | Termometer di satu titik dinding, dibaca sesekali | Suhu, RH, dan tren amonia dicatat 24 jam |
-| Standar umur | Tabel kertas | Evaluasi otomatis terhadap Cobb 500 dan Ross 308 [14, 16] |
+| Standar umur | Tabel kertas | Evaluasi otomatis terhadap Cobb 500 dan Ross 308 [13, 15] |
 | Laporan | Foto lewat pesan singkat | Paket bukti satu klik |
 
 *Tabel 4. Posisi terhadap solusi yang ada.*
 
 | Solusi | Fungsi Menurut Sumber Resmi | Perbedaan BROVER |
 | :--- | :--- | :--- |
-| ChickenBoy [17] | Robot di rel atas ayam dengan kamera dan sensor iklim; harga tidak dicantumkan | Tanpa rel, dibayar per siklus |
+| ChickenBoy [16] | Robot di rel atas ayam dengan kamera dan sensor iklim; harga tidak dicantumkan | Tanpa rel, dibayar per siklus |
 | Octopus XO [10] | Robot penggaru sekam yang mencatat iklim; 20 sampai 34 ribu euro | Fokus skrining feses; Rp750 ribu per siklus |
-| BroilerX dan Chickin [18] | Kontrol iklim IoT dan pencatatan harian | Skrining feses per zona tidak ditemukan di laman resminya |
-| Henomaly [19] | Kamera tetap untuk CV feses | Akurasinya turun ke 74,6 sampai 78,2 persen pada data PCR |
+| BroilerX dan Chickin [17] | Kontrol iklim IoT dan pencatatan harian | Skrining feses per zona tidak ditemukan di laman resminya |
+| Henomaly [18] | Kamera tetap untuk CV feses | Akurasinya turun ke 74,6 sampai 78,2 persen pada data PCR |
 
 Kebaruan BROVER ada pada integrasi untuk kandang Indonesia:
 - foto feses seragam per zona dan udara 24 jam dalam satu alat;
 - data uji lokal feses broiler di atas sekam berlabel dokter hewan, yang belum ada di data publik [9];
 - evaluasi otomatis terhadap standar umur dengan verifikasi dokter hewan, tanpa diagnosis.
 
-Batasannya, sensor amonia bersifat kualitatif [20], sehingga amonia ditampilkan sebagai tren. Akurasi model dapat turun pada foto dari sumber berbeda [21], sehingga akurasi dilaporkan terpisah untuk foto rover dan foto HP.
+Batasannya, sensor amonia bersifat kualitatif [19], sehingga amonia ditampilkan sebagai tren. Akurasi model dapat turun pada foto dari sumber berbeda [20], sehingga akurasi dilaporkan terpisah untuk foto rover dan foto HP.
 
 ### 2.3. Arsitektur dan Cara Kerja Prototype
 
@@ -128,7 +128,7 @@ BROVER bekerja dalam empat langkah.
 3. **Tampilkan:** dasbor menyajikan peringatan, tren harian, dan triase tiga tombol.
 4. **Tindak lanjut:** ABK memeriksa zona, dan laporan satu klik dikirim ke dokter hewan hanya atas persetujuan peternak.
 
-Tabel 5 mengacu pada Permenristekdikti Nomor 42 Tahun 2016 [22].
+Tabel 5 mengacu pada Permenristekdikti Nomor 42 Tahun 2016 [21].
 
 *Tabel 5. TKT per subsistem.*
 
@@ -142,13 +142,13 @@ Tabel 5 mengacu pada Permenristekdikti Nomor 42 Tahun 2016 [22].
 
 ### 2.4. Potensi Pasar, Model Bisnis, dan Rencana Hilirisasi
 
-Jawa Barat memproduksi 765,74 juta ekor broiler per tahun [1]. Target awal adalah peternak binaan Dinas Pangan dan Pertanian Kota Cimahi, peternakan mitra pilot, dan 6 farm mitra PT Zara di Bogor dengan 85.000 ekor. Model dan dasbor yang sama dijual dalam dua paket untuk dua segmen [23]. Survei 100 peternak broiler menunjukkan pengetahuan, bukan biaya, yang paling menentukan kesiapan adopsi IoT [24], sehingga BROVER Saku menjadi jalur coba sebelum BROVER Kandang.
+Jawa Barat memproduksi 765,74 juta ekor broiler per tahun [1]. Target awal adalah peternak binaan Dinas Pangan dan Pertanian Kota Cimahi, peternakan mitra pilot, dan 6 farm mitra PT Zara di Bogor dengan 85.000 ekor. Model dan dasbor yang sama dijual dalam dua paket untuk dua segmen [22]. Survei 100 peternak broiler menunjukkan pengetahuan, bukan biaya, yang paling menentukan kesiapan adopsi IoT [23], sehingga BROVER Saku menjadi jalur coba sebelum BROVER Kandang.
 
-Satu ekor ayam terselamatkan bernilai Rp22.100 sampai Rp36.400, yaitu harga ayam hidup [25, 26] dikurangi sisa pakan pada FCR 1,61 [27] dan harga pakan GPMT [28]. BROVER Kandang impas bagi peternak pada 21 sampai 34 ekor per siklus atau perbaikan FCR sekitar 0,004 pada kandang 10.000 ekor. Tagihan dibayar setelah panen karena RHPP kemitraan terbit 3 sampai 7 hari setelah panen [29].
+Satu ekor ayam terselamatkan bernilai Rp22.100 sampai Rp36.400, yaitu harga ayam hidup [24, 25] dikurangi sisa pakan pada FCR 1,61 [26] dan harga pakan GPMT [27]. BROVER Kandang impas bagi peternak pada 21 sampai 34 ekor per siklus atau perbaikan FCR sekitar 0,004 pada kandang 10.000 ekor. Tagihan dibayar setelah panen karena RHPP kemitraan terbit 3 sampai 7 hari setelah panen [28].
 
-Biaya kunjungan tim dihitung dari UMK Kota Cimahi [30] per jam [31] dan umur alat 4 tahun [32], sehingga modal unit kembali dalam 9,7 sampai 13,5 siklus. Pembelian Unit berada di atas batas bawah biaya Rp8,5 sampai 9,4 juta, dan cicilan KUR [33] per siklusnya lebih rendah daripada langganan.
+Biaya kunjungan tim dihitung dari UMK Kota Cimahi [29] per jam [30] dan umur alat 4 tahun [31], sehingga modal unit kembali dalam 9,7 sampai 13,5 siklus. Pembelian Unit berada di atas batas bawah biaya Rp8,5 sampai 9,4 juta, dan cicilan KUR [32] per siklusnya lebih rendah daripada langganan.
 
-Hilirisasi dimulai dengan izin foto Bulan 1, wawancara harga sekitar 10 peternak dan kesepakatan uji coba tertulis Bulan 2, lalu pilot satu sampai dua siklus pada tahap hilirisasi. Tahun 2027 ditargetkan dua unit pilot; 2028 delapan sampai sebelas unit bila LoI PT Zara terwujud; 2029 sepuluh sampai lima belas unit agar tim impas, hanya 0,29 persen produksi Jawa Barat [34].
+Hilirisasi dimulai dengan izin foto Bulan 1, wawancara harga sekitar 10 peternak dan kesepakatan uji coba tertulis Bulan 2, lalu pilot satu sampai dua siklus pada tahap hilirisasi. Tahun 2027 ditargetkan dua unit pilot; 2028 delapan sampai sebelas unit bila LoI PT Zara terwujud; 2029 sepuluh sampai lima belas unit agar tim impas, hanya 0,29 persen produksi Jawa Barat [33].
 
 ---
 
@@ -158,7 +158,7 @@ Hilirisasi dimulai dengan izin foto Bulan 1, wawancara harga sekitar 10 peternak
 
 *Gambar 2. Business Model Canvas BROVER. Sumber: BPS 2025, paparan PT Zara dan PT Edura, dan riset harga 29 November 2026; olahan Tim Asprak.*
 
-BMC dibaca dari kanan, yaitu untuk siapa dan nilai apa yang diberikan, lalu ke kiri, yaitu cara menghasilkannya, lalu ke bawah, yaitu biaya dan pendapatan [35]. Isi setiap blok dirangkum pada Tabel 6.
+BMC dibaca dari kanan, yaitu untuk siapa dan nilai apa yang diberikan, lalu ke kiri, yaitu cara menghasilkannya, lalu ke bawah, yaitu biaya dan pendapatan [34]. Isi setiap blok dirangkum pada Tabel 6.
 
 *Tabel 6. Isi Business Model Canvas BROVER.*
 
@@ -178,9 +178,9 @@ Arti setiap biaya pada blok *Cost Structure* dan posisi HKI dijelaskan berikut i
 - **Modal unit:** HPP Rp8,18 juta eceran atau sekitar Rp6,71 juta grosir, kembali dari langganan dalam 9,7 sampai 13,5 siklus.
 - **Biaya variabel:** biaya yang bertambah setiap ada satu unit lagi yang dilayani, yaitu kunjungan teknisi 2 sampai 4 jam sesuai upah UMK per jam, BBM, dan cadangan sensor, sebesar Rp54.600 sampai 120.500 per unit per siklus.
 - **Biaya tetap:** biaya yang dibayar berapa pun jumlah unitnya, yaitu server Rp139.000 per bulan. Mulai 10 sampai 15 unit, usaha menggaji satu teknisi tetap.
-- **HKI** masuk *Key Resources* sebagai sumber daya intelektual. Biayanya kecil dan sekali, yaitu Rp200.000 per pencatatan ciptaan dan Rp250.000 per desain industri untuk lembaga pendidikan [36].
+- **HKI** masuk *Key Resources* sebagai sumber daya intelektual. Biayanya kecil dan sekali, yaitu Rp200.000 per pencatatan ciptaan dan Rp250.000 per desain industri untuk lembaga pendidikan [35].
 
-Unit hanya melayani satu kandang selama kontrak. Bila dipindahkan, unit menjalani protokol pembersihan dan disinfeksi delapan langkah yang mengacu pada WOAH Bab 6.5 [37].
+Unit hanya melayani satu kandang selama kontrak. Bila dipindahkan, unit menjalani protokol pembersihan dan disinfeksi delapan langkah yang mengacu pada WOAH Bab 6.5 [36].
 
 ---
 
@@ -219,7 +219,7 @@ Target akhir setiap bulan mengikuti batang pada Tabel 7.
 
 ### 4.2. Peta Jalan dan Target Kesiapterapan Teknologi
 
-Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada TKT 4. Targetnya TKT 6 pada akhir *bootcamp* Bulan 3, yaitu demonstrasi purwarupa di lingkungan relevan, dan TKT 7 pada akhir tahap hilirisasi, yaitu demonstrasi di kandang mitra. Kenaikan dibuat bertahap karena uji di lingkungan relevan harus mendahului uji di lingkungan sebenarnya [38], dan teknologi peternakan presisi unggas belum banyak menjadi produk komersial [39]. Target F1 0,80 dipilih karena akurasi model feses turun ke 0,69 sampai 0,78 saat diuji pada data dari sumber berbeda [19, 21].
+Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada TKT 4. Targetnya TKT 6 pada akhir *bootcamp* Bulan 3, yaitu demonstrasi purwarupa di lingkungan relevan, dan TKT 7 pada akhir tahap hilirisasi, yaitu demonstrasi di kandang mitra. Kenaikan dibuat bertahap karena uji di lingkungan relevan harus mendahului uji di lingkungan sebenarnya [37], dan teknologi peternakan presisi unggas belum banyak menjadi produk komersial [38]. Target F1 0,80 dipilih karena akurasi model feses turun ke 0,69 sampai 0,78 saat diuji pada data dari sumber berbeda [18, 20].
 
 *Tabel 8. Milestone teknis.*
 
@@ -306,35 +306,34 @@ Portofolio ketua dan anggota tim dilampirkan pada salinan docx di luar repositor
 8. detikFinance. Harga ayam di kandang anjlok lagi [Internet]. Jakarta: detikcom; 4 Okt 2026 [dikutip 28 Nov 2026]. Tersedia dari: https://finance.detik.com/berita-ekonomi-bisnis/d-8691259/harga-ayam-di-kandang-anjlok-lagi
 9. Machuve D, Nwankwo E, Mduma N, Mbelwa J. Poultry diseases diagnostics models using deep learning. Front Artif Intell. 2022;5:733345. doi:10.3389/frai.2022.733345
 10. Octopus Biosafety. FAQ: XO broiler robot [Internet] [dikutip 28 Nov 2026]. Tersedia dari: https://www.octopusbiosafety.com/en/faq/xo-en/
-11. Pramuwidyatama MG, Indrawan D, Boeters M, Poetri ON, Saatkamp HW, Hogeveen H. Economic impact of highly pathogenic avian influenza outbreaks in Western Java smallholder broiler farms. Prev Vet Med. 2023;212:105833. doi:10.1016/j.prevetmed.2022.105833
-12. PT Zara Propertifarm Indonesia. Bedah syarat dan tuntas proposal Hackathon 2026: case study in poultry business industry [materi sosialisasi]. Jakarta: Hackathon Deep Tech UNJ 2026; 2026. hal. 11.
-13. Dinas Pangan dan Pertanian Kota Cimahi. Rencana strategis Dinas Pangan dan Pertanian tahun 2025-2029 [Internet]. Cimahi: Pemerintah Kota Cimahi; 2025 [dikutip 28 Nov 2026]. Tersedia dari: https://ppid.cimahikota.go.id/image/document/dinas-pangan-dan-pertanian-rencana-strategis-dinas-pangan-dan-pertanian-tahun-2025-2029.pdf
-14. Cobb-Vantress. Cobb broiler management guide [Internet]. Siloam Springs: Cobb; 2021 [dikutip 28 Nov 2026]. Tersedia dari: https://www.cobbgenetics.com/assets/Cobb-Files/Broiler-Guide_English-2021-min.pdf
-15. Dennis IC, Abeyesinghe SM, Demmers TGM. The behaviour of commercial broilers in response to a mobile robot. Br Poult Sci. 2020;61(5):483-492. doi:10.1080/00071668.2020.1759785
-16. Aviagen. Ross broiler management handbook [Internet]. Huntsville: Aviagen; 2025 [dikutip 28 Nov 2026]. Tersedia dari: https://aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-Handbook-EN.pdf
-17. Big Dutchman. ChickenBoy [brosur] [dikutip 28 Nov 2026]. Tersedia dari: https://cdn.bigdutchman.com/fileadmin/content/poultry/products/en/Poultry-growing-ChickenBoy-Big-Dutchman-en.pdf
-18. BroilerX. Smartfarm IoT [Internet]. Yogyakarta: BroilerX [dikutip 28 Nov 2026]. Tersedia dari: https://www.broilerx.com/teknologi/iot
-19. Rai R. Henomaly dan dasbor aremyhens.fit [perangkat lunak]. GitHub; 2026 [dikutip 28 Nov 2026]. Tersedia dari: https://github.com/RishitRai/Henomaly
-20. DFRobot. SEN0567 NH3 sensor wiki [Internet] [dikutip 28 Nov 2026]. Tersedia dari: https://wiki.dfrobot.com/sen0567/
-21. Chidziwisano G, Samikwa E, Daka C. Deep learning methods for poultry disease prediction using images. Comput Electron Agric. 2025;230:109765. doi:10.1016/j.compag.2024.109765
-22. Kementerian Riset, Teknologi, dan Pendidikan Tinggi RI. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 42 Tahun 2016 tentang Pengukuran dan Penetapan Tingkat Kesiapterapan Teknologi. Berita Negara RI Tahun 2016 Nomor 1010.
-23. Shapiro C, Varian HR. Versioning: the smart way to sell information. Harv Bus Rev. 1998;76(6):106-114.
-24. Sutanto A, Tonda R, Rahayu ID, Widodo W, Saadu M, Rahmawati A, et al. Analysis of Readiness Factors Influencing IoT Adoption in the Broiler Industry: Economic Implications in Malang Raya. BIO Web Conf. 2025;201:04001. doi:10.1051/bioconf/202520104001
-25. detikFinance. Alasan harga ayam di peternak dipatok paling murah Rp 19.500/kg [Internet]. Jakarta: detikcom; 7 Jul 2026 [dikutip 28 Nov 2026]. Tersedia dari: https://finance.detik.com/berita-ekonomi-bisnis/d-8562724/alasan-harga-ayam-di-peternak-dipatok-paling-murah-rp-19-500-kg
-26. Badan Pangan Nasional. Peraturan Badan Pangan Nasional Nomor 6 Tahun 2024 tentang Harga Acuan Pembelian di Tingkat Produsen dan Harga Acuan Penjualan di Tingkat Konsumen Komoditas Jagung, Telur Ayam Ras, dan Daging Ayam Ras. Jakarta: Bapanas; 2024.
-27. Zulfan, Daud M, Ikram F. Performance comparison of broiler chickens reared in closed versus stage slatted-floor open-sided houses: a case study of broiler farmers under an inti-plasma partnership model in Indonesia. Acta Sci Anim Sci. 2025;48:e74435. doi:10.4025/actascianimsci.v48i1.74435
-28. Kontan. Harga pakan naik, peternak ayam hadapi tekanan margin [Internet]. 2026 Sep 19 [dikutip 29 Nov 2026]. Tersedia dari: https://industri.kontan.co.id/news/harga-pakan-naik-peternak-ayam-hadapi-tekanan-margin
-29. Amam, Harsita PA. Evaluasi usaha ternak ayam broiler sistem kemitraan inti plasma berbasis index performance (IP). Jurnal Peternakan. 2024;21(1):48-57.
-30. Hukumonline. Besaran UMP dan UMK Jawa Barat 2026 [Internet]. 2026 Jan 2 [dikutip 29 Nov 2026]. Tersedia dari: https://www.hukumonline.com/berita/a/ump-dan-umk-jabar-2026-lt695805af72d43
-31. Pemerintah Republik Indonesia. Peraturan Pemerintah Nomor 35 Tahun 2021 tentang Perjanjian Kerja Waktu Tertentu, Alih Daya, Waktu Kerja dan Waktu Istirahat, dan Pemutusan Hubungan Kerja. Jakarta; 2021.
-32. Kementerian Keuangan RI. Peraturan Menteri Keuangan Nomor 72 Tahun 2023 tentang Penyusutan Harta Berwujud dan/atau Amortisasi Harta Tak Berwujud untuk Keperluan Perpajakan. Jakarta: Kementerian Keuangan; 2023.
-33. Kontan. Pemerintah gelontorkan penyaluran kredit program Rp 332 triliun pada 2026 [Internet]. 2026 Jan 27 [dikutip 29 Nov 2026]. Tersedia dari: https://nasional.kontan.co.id/news/pemerintah-gelontorkan-penyaluran-kredit-program-rp-332-triliun-pada-2026
-34. Rogers EM. Diffusion of innovations. 5th ed. New York: Free Press; 2003.
-35. Osterwalder A, Pigneur Y. Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers. Hoboken: John Wiley & Sons; 2010.
-36. Pemerintah Republik Indonesia. Peraturan Pemerintah Nomor 45 Tahun 2024 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Hukum dan Hak Asasi Manusia. Jakarta; 2024. Tersedia dari: https://peraturan.go.id/files/pp-no-45-tahun-2024.pdf
-37. World Organisation for Animal Health. Terrestrial Animal Health Code: Chapter 6.5 Biosecurity procedures in poultry production [Internet]. Paris: WOAH [dikutip 28 Nov 2026]. Tersedia dari: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf
-38. Mankins JC. Technology readiness assessments: A retrospective. Acta Astronaut. 2009;65(9-10):1216-1223. doi:10.1016/j.actaastro.2009.03.058
-39. Rowe E, Dawkins MS, Gebhardt-Henrich SG. A Systematic Review of Precision Livestock Farming in the Poultry Sector: Is Technology Focussed on Improving Bird Welfare? Animals. 2019;9(9):614. doi:10.3390/ani9090614
+11. PT Zara Propertifarm Indonesia. Bedah syarat dan tuntas proposal Hackathon 2026: case study in poultry business industry [materi sosialisasi]. Jakarta: Hackathon Deep Tech UNJ 2026; 2026. hal. 11.
+12. Dinas Pangan dan Pertanian Kota Cimahi. Rencana strategis Dinas Pangan dan Pertanian tahun 2025-2029 [Internet]. Cimahi: Pemerintah Kota Cimahi; 2025 [dikutip 28 Nov 2026]. Tersedia dari: https://ppid.cimahikota.go.id/image/document/dinas-pangan-dan-pertanian-rencana-strategis-dinas-pangan-dan-pertanian-tahun-2025-2029.pdf
+13. Cobb-Vantress. Cobb broiler management guide [Internet]. Siloam Springs: Cobb; 2021 [dikutip 28 Nov 2026]. Tersedia dari: https://www.cobbgenetics.com/assets/Cobb-Files/Broiler-Guide_English-2021-min.pdf
+14. Dennis IC, Abeyesinghe SM, Demmers TGM. The behaviour of commercial broilers in response to a mobile robot. Br Poult Sci. 2020;61(5):483-492. doi:10.1080/00071668.2020.1759785
+15. Aviagen. Ross broiler management handbook [Internet]. Huntsville: Aviagen; 2025 [dikutip 28 Nov 2026]. Tersedia dari: https://aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-Handbook-EN.pdf
+16. Big Dutchman. ChickenBoy [brosur] [dikutip 28 Nov 2026]. Tersedia dari: https://cdn.bigdutchman.com/fileadmin/content/poultry/products/en/Poultry-growing-ChickenBoy-Big-Dutchman-en.pdf
+17. BroilerX. Smartfarm IoT [Internet]. Yogyakarta: BroilerX [dikutip 28 Nov 2026]. Tersedia dari: https://www.broilerx.com/teknologi/iot
+18. Rai R. Henomaly dan dasbor aremyhens.fit [perangkat lunak]. GitHub; 2026 [dikutip 28 Nov 2026]. Tersedia dari: https://github.com/RishitRai/Henomaly
+19. DFRobot. SEN0567 NH3 sensor wiki [Internet] [dikutip 28 Nov 2026]. Tersedia dari: https://wiki.dfrobot.com/sen0567/
+20. Chidziwisano G, Samikwa E, Daka C. Deep learning methods for poultry disease prediction using images. Comput Electron Agric. 2025;230:109765. doi:10.1016/j.compag.2024.109765
+21. Kementerian Riset, Teknologi, dan Pendidikan Tinggi RI. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 42 Tahun 2016 tentang Pengukuran dan Penetapan Tingkat Kesiapterapan Teknologi. Berita Negara RI Tahun 2016 Nomor 1010.
+22. Shapiro C, Varian HR. Versioning: the smart way to sell information. Harv Bus Rev. 1998;76(6):106-114.
+23. Sutanto A, Tonda R, Rahayu ID, Widodo W, Saadu M, Rahmawati A, et al. Analysis of Readiness Factors Influencing IoT Adoption in the Broiler Industry: Economic Implications in Malang Raya. BIO Web Conf. 2025;201:04001. doi:10.1051/bioconf/202520104001
+24. detikFinance. Alasan harga ayam di peternak dipatok paling murah Rp 19.500/kg [Internet]. Jakarta: detikcom; 7 Jul 2026 [dikutip 28 Nov 2026]. Tersedia dari: https://finance.detik.com/berita-ekonomi-bisnis/d-8562724/alasan-harga-ayam-di-peternak-dipatok-paling-murah-rp-19-500-kg
+25. Badan Pangan Nasional. Peraturan Badan Pangan Nasional Nomor 6 Tahun 2024 tentang Harga Acuan Pembelian di Tingkat Produsen dan Harga Acuan Penjualan di Tingkat Konsumen Komoditas Jagung, Telur Ayam Ras, dan Daging Ayam Ras. Jakarta: Bapanas; 2024.
+26. Zulfan, Daud M, Ikram F. Performance comparison of broiler chickens reared in closed versus stage slatted-floor open-sided houses: a case study of broiler farmers under an inti-plasma partnership model in Indonesia. Acta Sci Anim Sci. 2025;48:e74435. doi:10.4025/actascianimsci.v48i1.74435
+27. Kontan. Harga pakan naik, peternak ayam hadapi tekanan margin [Internet]. 2026 Sep 19 [dikutip 29 Nov 2026]. Tersedia dari: https://industri.kontan.co.id/news/harga-pakan-naik-peternak-ayam-hadapi-tekanan-margin
+28. Amam, Harsita PA. Evaluasi usaha ternak ayam broiler sistem kemitraan inti plasma berbasis index performance (IP). Jurnal Peternakan. 2024;21(1):48-57.
+29. Hukumonline. Besaran UMP dan UMK Jawa Barat 2026 [Internet]. 2026 Jan 2 [dikutip 29 Nov 2026]. Tersedia dari: https://www.hukumonline.com/berita/a/ump-dan-umk-jabar-2026-lt695805af72d43
+30. Pemerintah Republik Indonesia. Peraturan Pemerintah Nomor 35 Tahun 2021 tentang Perjanjian Kerja Waktu Tertentu, Alih Daya, Waktu Kerja dan Waktu Istirahat, dan Pemutusan Hubungan Kerja. Jakarta; 2021.
+31. Kementerian Keuangan RI. Peraturan Menteri Keuangan Nomor 72 Tahun 2023 tentang Penyusutan Harta Berwujud dan/atau Amortisasi Harta Tak Berwujud untuk Keperluan Perpajakan. Jakarta: Kementerian Keuangan; 2023.
+32. Kontan. Pemerintah gelontorkan penyaluran kredit program Rp 332 triliun pada 2026 [Internet]. 2026 Jan 27 [dikutip 29 Nov 2026]. Tersedia dari: https://nasional.kontan.co.id/news/pemerintah-gelontorkan-penyaluran-kredit-program-rp-332-triliun-pada-2026
+33. Rogers EM. Diffusion of innovations. 5th ed. New York: Free Press; 2003.
+34. Osterwalder A, Pigneur Y. Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers. Hoboken: John Wiley & Sons; 2010.
+35. Pemerintah Republik Indonesia. Peraturan Pemerintah Nomor 45 Tahun 2024 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Hukum dan Hak Asasi Manusia. Jakarta; 2024. Tersedia dari: https://peraturan.go.id/files/pp-no-45-tahun-2024.pdf
+36. World Organisation for Animal Health. Terrestrial Animal Health Code: Chapter 6.5 Biosecurity procedures in poultry production [Internet]. Paris: WOAH [dikutip 28 Nov 2026]. Tersedia dari: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf
+37. Mankins JC. Technology readiness assessments: A retrospective. Acta Astronaut. 2009;65(9-10):1216-1223. doi:10.1016/j.actaastro.2009.03.058
+38. Rowe E, Dawkins MS, Gebhardt-Henrich SG. A Systematic Review of Precision Livestock Farming in the Poultry Sector: Is Technology Focussed on Improving Bird Welfare? Animals. 2019;9(9):614. doi:10.3390/ani9090614
 
 ---
 
@@ -345,10 +344,10 @@ Dihitung otomatis tanpa nomor sitasi dan sintaks gambar; isi tabel ikut dihitung
 | Bagian | Batas Template | Jumlah Kata |
 | :--- | :-: | :-: |
 | 1. Executive Summary | 500 | 497 |
-| 2.1 Deskripsi permasalahan dan target pengguna | bagian dari 1.000 | 240 |
-| 2.2 Solusi dan teknologi | 500 | 376 |
+| 2.1 Deskripsi permasalahan dan target pengguna | bagian dari 1.000 | 173 |
+| 2.2 Solusi dan teknologi | 500 | 417 |
 | 2.3 Arsitektur dan cara kerja | 250 | 152 |
 | 2.4 Pasar, model bisnis, dan hilirisasi | 250 | 230 |
-| **Total Bab 2** | **1.000** | **998** |
+| **Total Bab 2** | **1.000** | **972** |
 | 4.2 Peta jalan dan target TKT | 250 | 247 |
 

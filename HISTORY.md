@@ -20,6 +20,31 @@
 
 ---
 
+## [2026-11-29 10:30 WIB] — `docs(proposal): direct research questions without background repetition and explicit edge-cloud boards in section 2.2`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: rumusan masalah di proposal 2.1 terasa kurang *to the point* karena mengulang kalimat latar belakang di setiap butir, dan bagian Solusi dan Teknologi perlu menyebut perangkat *edge-cloud* (`Orange Pi 3B` atau `Raspberry Pi 4`).
+- **Ringkasan Perubahan:**
+  - **Proposal (`09_Proposal/`):**
+    - Bab 2.1: keempat butir rumusan masalah ditulis ulang langsung pada pokok masalah dan solusi tanpa pengulangan latar belakang, selaras dengan pola proposal ilmiah/TA.
+    - Bab 2.2: narasi dan Tabel 2 baris `*Edge-cloud*` menyebut secara eksplisit komputer *edge* `Raspberry Pi 4` (purwarupa awal) dan `Orange Pi 3B` (versi final) dengan `SQLite` di rover yang disinkronkan ke server *cloud* (dan layanan BROVER Saku).
+    - `build_docx.py`: menambahkan `<w:cantSplit/>` pada setiap baris tabel agar baris tabel tidak terpotong antarhalaman; `PROPOSAL_BROVER_DRAFT.md`, `.docx`, dan `.pdf` (14 halaman) dibangun ulang.
+  - **Concept & Pendukung:**
+    - Concept Bab 3.3 diselaraskan ke empat rumusan masalah *to the point* yang sama; Bab 4.5 A baris `*Edge-Cloud* & data` menyebut `Raspberry Pi 4` dan `Orange Pi 3B`.
+    - `README.md` disinkronkan lewat `sync_readme.py`; `EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, dan `HISTORY.md` diperbarui.
+- **File Terdampak:**
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/sumber/build_docx.py`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`
+  - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, `HISTORY.md`
+- **Alasan / Keputusan Penting:**
+  - Latar belakang permasalahan sudah dipaparkan di Executive Summary (dan Bab 2–3.2 pada concept), sehingga rumusan masalah cukup langsung menyatakan pertanyaan inti yang dijawab sistem.
+  - Penyebutan `Raspberry Pi 4` dan `Orange Pi 3B` pada 2.2 memperjelas implementasi perangkat keras dalam arsitektur *edge-cloud* bagi penilai.
+- **Verifikasi:**
+  - Hitungan kata proposal: Executive Summary 497/500, Bab 2 972/1.000 (2.1: 173, 2.2: 417/500, 2.3: 152/250, 2.4: 230/250), 4.2: 247/250; 38 rujukan Vancouver terurut.
+  - Validator OOXML docx lolos (`All validations PASSED!`); PDF tetap 14 halaman, halaman 4, 5, dan 8 diinspeksi langsung tanpa baris tabel terbelah.
+  - `check_style.py` pada `EVALUASI_ULANG_BROVER.md` dan narasi proposal: `TOTAL MASALAH 0`.
+  - `sync_readme.py`: 30 tautan lokal, 0 rusak.
+
+---
+
 ## [2026-11-29 10:00 WIB] — `docs(brover): month 1-3 schedule without calendar months and layperson sensor terms in proposal`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Verifikasi `02 Buku Pedoman Hackathon 2026.pdf` hal. 4 menunjukkan jadwal resmi Pelaksanaan Hackathon adalah Desember 2026 – Februari 2027 dan Demo Day Maret 2027 (tidak mendukung pergeseran ke Januari–Maret 2027). Atas arahan user, jadwal purwarupa dan tahapan proyek tidak lagi mengeksplisitkan nama bulan kalender, melainkan memakai Bulan 1, Bulan 2, dan Bulan 3 untuk masa *bootcamp* serta nama tahap program untuk Demo Day, Business Matching, dan tahap hilirisasi; di proposal, kode sensor `SHT31` dan `SEN0567` diganti bahasa awam.
 - **Ringkasan Perubahan:**

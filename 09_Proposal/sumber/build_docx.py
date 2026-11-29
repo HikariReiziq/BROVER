@@ -178,6 +178,7 @@ def write_table(cell, rows, doc, gantt=False):
     tblw.set(qn("w:type"), "dxa")
     tblw.set(qn("w:w"), str(int(sum(widths) * 1440)))
     for ri, row in enumerate(rows):
+        tbl.rows[ri]._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
         for ci in range(ncols):
             val = row[ci] if ci < len(row) else ""
             c = tbl.cell(ri, ci)
