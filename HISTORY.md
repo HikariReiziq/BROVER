@@ -20,6 +20,21 @@
 
 ---
 
+## [2026-11-29 13:01 WIB] — `docs(research): add 10-question experience-based interview guide for municipal veterinarian`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Persiapan wawancara lapangan bersama pejabat fungsional Medik Veteriner Ahli Muda Dinas Peternakan (fokus sapi/ruminansia) untuk mengumpulkan bukti primer lintas komoditas bagi Concept dan Proposal BROVER.
+- **Ringkasan Perubahan:**
+  - Menambahkan `02_Problem_Research/PANDUAN_WAWANCARA_MEDIK_VETERINER_DINAS.md` berisi 10 pertanyaan wawancara siap ucap (1 perkenalan + 9 inti pengalaman non-teknis unggas) berbasis gabungan framework *The Mom Test*, *4-Stage Experience Funnel*, serta unsur *Specific & Relevant* (SMART).
+  - Menyertakan skrip pembuka 30 detik, panduan *Do & Don't*, *follow-up probe*, alasan kuat per pertanyaan, pemetaan 1-ke-1 ke Bab/Tabel di `PROJECT_CONCEPT_BROVER.md` dan `PROPOSAL_BROVER_DRAFT.md`, mode baca cepat, lembar catatan lapangan (*field note sheet*), serta panduan integrasi pasca-wawancara.
+- **File Terdampak:**
+  - `02_Problem_Research/PANDUAN_WAWANCARA_MEDIK_VETERINER_DINAS.md`, `HISTORY.md`
+- **Alasan / Keputusan Penting:**
+  - Narasumber berfokus pada sapi dan tidak mendalami teknis ayam broiler, sehingga pertanyaan diarahkan pada pengalaman kerja Dinas/Puskeswan (alur laporan, celah triase WA, antibiotik mandiri, batas etika skrining, privasi, biosekuriti keluar-masuk kandang, adopsi kebiasaan baru, dan alur izin uji coba Dinas).
+  - Concept dan Proposal belum diubah hingga hasil wawancara nyata diperoleh agar tetap mematuhi prinsip berbasis fakta.
+- **Verifikasi:**
+  - Audit otomatis lolos: tepat `10` pertanyaan (`Q1`–`Q10`), `0` jargon terlarang, `7/7` tautan lokal valid (`0` rusak).
+
+---
+
 ## [2026-11-29 08:46 WIB] — `docs(team): generalize veterinarian domain expert role across proposal, concept, and memory`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Penyelarasan deskripsi tugas **Dr. drh. Atin Supiyani, M.Si.** antara formulir portal Hackathon Deep Tech UNJ 2026 dan seluruh dokumen aktif agar lebih ringkas, umum, dan tidak merinci istilah internal seperti *kamus gejala* atau *ambang THI dan amonia* di kolom peran tim.
 - **Ringkasan Perubahan:**
