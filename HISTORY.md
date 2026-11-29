@@ -20,6 +20,28 @@
 
 ---
 
+## [2026-11-29 11:00 WIB] — `docs(proposal): reference Orange Pi and Raspberry Pi without model numbers or specs in proposal`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: pada proposal, perangkat *edge-cloud* cukup disebut `Orange Pi` dan `Raspberry Pi` tanpa menyebut jenis/seri maupun spesifikasi papan.
+- **Ringkasan Perubahan:**
+  - **Proposal (`09_Proposal/`):**
+    - `PROPOSAL_SOURCE.md`: `Raspberry Pi 4` dan `Orange Pi 3B` diubah menjadi `Raspberry Pi` dan `Orange Pi` di Bab 2.2 (narasi dan Tabel 2), Bab 4.1 (Gantt baris 1 dan 3), dan Bab 4.2 (Tabel 8 M1); spesifikasi `NPU` pada baris pertama Tabel 2 juga disederhanakan menjadi komputer *edge*.
+    - `PROPOSAL_BROVER_DRAFT.md`, `Proposal_BROVER_HackathonDeepTech2026.docx`, dan `.pdf` (14 halaman) dibangun ulang.
+  - **Kesamaan Gantt & Pendukung:**
+    - Baris 1 dan 3 Gantt pada `PROJECT_CONCEPT_BROVER.md` Bab 9.7 dan `generate_business_timeline_svgs.py` (`build_svg_08b`) diselaraskan menjadi `Raspberry Pi`, dan `08b` dirender ulang agar ketiga tempat Gantt tetap 100% identik.
+    - `README.md` disinkronkan lewat `sync_readme.py`; `EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, dan `HISTORY.md` diperbarui.
+- **File Terdampak:**
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`
+  - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `06_Project_Concept_BROVER/scripts/generate_business_timeline_svgs.py`, `06_Project_Concept_BROVER/assets/08b_jadwal_purwarupa_3_bulan_brover.svg`, `06_Project_Concept_BROVER/assets/08b_jadwal_purwarupa_3_bulan_brover.png`, `README.md`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, `HISTORY.md`
+- **Alasan / Keputusan Penting:**
+  - Tidak mencantumkan seri papan di proposal memberi fleksibilitas pemilihan seri `Orange Pi` atau `Raspberry Pi` selama *bootcamp* tanpa menyalahi isi proposal, sementara detail teknis dan acuan harga tetap terdokumentasi di concept dan panduan IoT.
+- **Verifikasi:**
+  - Hitungan kata proposal: Executive Summary 490/500, Bab 2 967/1.000 (2.1: 173, 2.2: 412/500, 2.3: 152/250, 2.4: 230/250), Bab 4.2: 246/250; 38 rujukan Vancouver.
+  - Validator OOXML docx lolos (`All validations PASSED!`); PDF 14 halaman, halaman 4 dan 9 serta PNG `08b` diinspeksi langsung.
+  - 17 baris Gantt terverifikasi identik di ketiga tempat; `check_style.py` 0 masalah; `sync_readme.py` 0 tautan rusak.
+
+---
+
 ## [2026-11-29 10:45 WIB] — `docs(proposal): tighten executive summary into four cohesive paragraphs and strip backticks`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: susunan paragraf Executive Summary terasa terpecah-pecah dan kurang mengalir antarparagraf (termasuk paragraf tujuan satu kalimat dan tanda *backtick* pada `Rover Inspeksi` di teks proposal).
 - **Ringkasan Perubahan:**

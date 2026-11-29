@@ -900,9 +900,9 @@ def build_svg_08b() -> str:
     # (no, task, person in charge, first week, last week inclusive, workstream colour); mirrors Bab 9.7
     # staircase order (sorted by start week); ongoing mentoring and project management are not plotted
     tasks = [
-        ("1", "Rover Tahap 2: Raspberry Pi 4, servo kamera, LED, dudukan sensor", "Reza", 1, 2, HW),
+        ("1", "Rover Tahap 2: Raspberry Pi, servo kamera, LED, dudukan sensor", "Reza", 1, 2, HW),
         ("2", "Pengadaan komponen Tahap 3 dan desain casing", "Hikari, Daffan", 1, 3, HW),
-        ("3", "Model baseline CV feses dari data publik, uji di Raspberry Pi 4", "Arya", 1, 4, AI),
+        ("3", "Model baseline CV feses dari data publik, uji di Raspberry Pi", "Arya", 1, 4, AI),
         ("4", "Izin foto dari peternakan mitra", "Hikari", 2, 3, PARTNER),
         ("5", "Firmware: sensor jarak, pencatatan 24 jam, pengingat putaran", "Reza", 2, 5, HW),
         ("6", "Dasbor tahap 1: standar umur, catatan ABK, notifikasi", "Reza, Daffan", 3, 6, SW),

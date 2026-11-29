@@ -75,16 +75,16 @@ Rumusan masalah yang dijawab BROVER adalah sebagai berikut:
 
 ### 2.2. Solusi dan Teknologi
 
-BROVER terdiri atas Rover Inspeksi, sensor udara 24 jam di rover, dok di dalam kandang, model CV feses, dan dasbor web. Rover berkeliling sesuai jadwal yang diatur peternak, dengan notifikasi ke HP ABK. Jadwal bawaan dari tim adalah pagi, siang, dan sore setelah masa *brooding* [13]; robot bergerak serupa sudah diuji tiga kali sehari sepanjang siklus broiler komersial [14]. Arsitektur *edge-cloud* menjalankan CV feses dan penyimpanan lokal di komputer *edge* rover menggunakan Raspberry Pi 4 atau Orange Pi 3B, lalu menyinkronkannya ke server *cloud*.
+BROVER terdiri atas Rover Inspeksi, sensor udara 24 jam di rover, dok di dalam kandang, model CV feses, dan dasbor web. Rover berkeliling sesuai jadwal yang diatur peternak, dengan notifikasi ke HP ABK. Jadwal bawaan dari tim adalah pagi, siang, dan sore setelah masa *brooding* [13]; robot bergerak serupa sudah diuji tiga kali sehari sepanjang siklus broiler komersial [14]. Arsitektur *edge-cloud* menjalankan CV feses dan penyimpanan lokal di komputer *edge* rover menggunakan Raspberry Pi atau Orange Pi, lalu menyinkronkannya ke server *cloud*.
 
 *Tabel 2. Komponen deeptech.*
 
 | Komponen | Isi | Alasan |
 | :--- | :--- | :--- |
-| *Computer vision* di *edge* | Detektor feses Apache-2.0, INT8 di NPU komputer *edge* | Tetap berjalan saat internet mati; lisensi memungkinkan produk dijual |
+| *Computer vision* di *edge* | Detektor feses Apache-2.0, INT8 di komputer *edge* | Tetap berjalan saat internet mati; lisensi memungkinkan produk dijual |
 | IoT dan *embedded system* | ESP32 untuk gerak dan rem darurat otomatis 500 ms; sensor suhu, kelembapan, dan sensor amonia | Kendali *real-time* terpisah dari komputer AI |
 | Robotika lapangan | Rover 4WD, servo kamera dua posisi, dok pengisian | Foto feses seragam dan udara di banyak zona dengan satu set sensor |
-| *Edge-cloud* | Komputer *edge* Orange Pi 3B atau Raspberry Pi 4 dengan SQLite di rover, sinkronisasi ke server *cloud*, PWA Next.js | Tetap berjalan saat sinyal putus; *cloud* melayani arsip dan BROVER Saku |
+| *Edge-cloud* | Komputer *edge* Orange Pi atau Raspberry Pi dengan SQLite di rover, sinkronisasi ke server *cloud*, PWA Next.js | Tetap berjalan saat sinyal putus; *cloud* melayani arsip dan BROVER Saku |
 
 *Tabel 3. BROVER dibanding cara konvensional.*
 
@@ -190,9 +190,9 @@ Masa *bootcamp* dan *prototyping* berlangsung tiga bulan, yaitu Bulan 1 sampai B
 
 | No | Kegiatan | Penanggung Jawab | Mg1 | Mg2 | Mg3 | Mg4 | Mg5 | Mg6 | Mg7 | Mg8 | Mg9 | Mg10 | Mg11 | Mg12 |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| 1 | Rover Tahap 2: Raspberry Pi 4, servo kamera, LED, dudukan sensor | Reza | ■ | ■ |  |  |  |  |  |  |  |  |  |  |
+| 1 | Rover Tahap 2: Raspberry Pi, servo kamera, LED, dudukan sensor | Reza | ■ | ■ |  |  |  |  |  |  |  |  |  |  |
 | 2 | Pengadaan komponen Tahap 3 dan desain casing | Hikari, Daffan | ■ | ■ | ■ |  |  |  |  |  |  |  |  |  |
-| 3 | Model *baseline* CV feses dari data publik, uji di Raspberry Pi 4 | Arya | ■ | ■ | ■ | ■ |  |  |  |  |  |  |  |  |
+| 3 | Model *baseline* CV feses dari data publik, uji di Raspberry Pi | Arya | ■ | ■ | ■ | ■ |  |  |  |  |  |  |  |  |
 | 4 | Izin foto dari peternakan mitra | Hikari |  | ■ | ■ |  |  |  |  |  |  |  |  |  |
 | 5 | Firmware: sensor jarak, pencatatan 24 jam, pengingat putaran | Reza |  | ■ | ■ | ■ | ■ |  |  |  |  |  |  |  |
 | 6 | Dasbor tahap 1: standar umur, catatan ABK, notifikasi | Reza, Daffan |  |  | ■ | ■ | ■ | ■ |  |  |  |  |  |  |
@@ -221,7 +221,7 @@ Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada T
 
 | Milestone | Waktu | Indikator Keberhasilan Teknis |
 | :--- | :--- | :--- |
-| M1 | Akhir Bulan 1 | Servo kamera dan sensor tampil di dasbor; model *baseline* berjalan di Raspberry Pi 4 |
+| M1 | Akhir Bulan 1 | Servo kamera dan sensor tampil di dasbor; model *baseline* berjalan di Raspberry Pi |
 | M2 | Akhir Bulan 2 | Rover melintasi bak sekam lembap tanpa kandas; model INT8 berjalan di komputer *edge* ber-NPU; kesepakatan uji coba tertulis |
 | M3 | Akhir Bulan 3 | Video FPV di bawah 400 ms; rem aktif paling lama 500 ms; *runtime* minimal 3 jam; data sensor 24 jam minimal 95 persen lengkap; F1 per sumber foto dengan target 0,80 |
 | M4 | Demo Day dan Business Matching | Demo alat dan LoI adopsi |
@@ -341,9 +341,9 @@ Dihitung otomatis tanpa nomor sitasi dan sintaks gambar; isi tabel ikut dihitung
 | :--- | :-: | :-: |
 | 1. Executive Summary | 500 | 490 |
 | 2.1 Deskripsi permasalahan dan target pengguna | bagian dari 1.000 | 173 |
-| 2.2 Solusi dan teknologi | 500 | 417 |
+| 2.2 Solusi dan teknologi | 500 | 412 |
 | 2.3 Arsitektur dan cara kerja | 250 | 152 |
 | 2.4 Pasar, model bisnis, dan hilirisasi | 250 | 230 |
-| **Total Bab 2** | **1.000** | **972** |
-| 4.2 Peta jalan dan target TKT | 250 | 247 |
+| **Total Bab 2** | **1.000** | **967** |
+| 4.2 Peta jalan dan target TKT | 250 | 246 |
 

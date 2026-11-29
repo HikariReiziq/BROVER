@@ -891,9 +891,9 @@ Masa *bootcamp* dan *prototyping* berlangsung tepat 3 bulan (Bulan 1 sampai Bula
 
 | No | Kegiatan | Penanggung Jawab | Bln 1 Mg1 | Mg2 | Mg3 | Mg4 | Bln 2 Mg5 | Mg6 | Mg7 | Mg8 | Bln 3 Mg9 | Mg10 | Mg11 | Mg12 |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| 1 | Rover Tahap 2: Raspberry Pi 4, servo kamera, LED, dudukan sensor | Reza | ■ | ■ |  |  |  |  |  |  |  |  |  |  |
+| 1 | Rover Tahap 2: Raspberry Pi, servo kamera, LED, dudukan sensor | Reza | ■ | ■ |  |  |  |  |  |  |  |  |  |  |
 | 2 | Pengadaan komponen Tahap 3 dan desain casing | Hikari, Daffan | ■ | ■ | ■ |  |  |  |  |  |  |  |  |  |
-| 3 | Model *baseline* CV feses dari data publik, uji di Raspberry Pi 4 | Arya | ■ | ■ | ■ | ■ |  |  |  |  |  |  |  |  |
+| 3 | Model *baseline* CV feses dari data publik, uji di Raspberry Pi | Arya | ■ | ■ | ■ | ■ |  |  |  |  |  |  |  |  |
 | 4 | Izin foto dari peternakan mitra | Hikari |  | ■ | ■ |  |  |  |  |  |  |  |  |  |
 | 5 | Firmware: sensor jarak, pencatatan 24 jam, pengingat putaran | Reza |  | ■ | ■ | ■ | ■ |  |  |  |  |  |  |  |
 | 6 | Dasbor tahap 1: standar umur, catatan ABK, notifikasi | Reza, Daffan |  |  | ■ | ■ | ■ | ■ |  |  |  |  |  |  |
