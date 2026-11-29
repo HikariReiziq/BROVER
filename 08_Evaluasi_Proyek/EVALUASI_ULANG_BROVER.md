@@ -48,9 +48,9 @@
 **Pembaruan kelima 29 November 2026:**
 - Rumusan masalah pada Bab 2.1 proposal dan Bab 3.3 concept ditulis langsung pada pokok pertanyaan masalah dan solusi tanpa mengulang kalimat latar belakang, mengikuti pola penulisan proposal ilmiah yang ringkas, dengan butir ketiga difokuskan pada kinerja skrining feses foto kamera rover di atas sekam dibanding foto HP.
 - Frasa bukti rapi diganti menjadi bukti terstruktur pada proposal, concept, dan Gambar 07 BMC agar lebih presisi bagi juri.
-- Bagian 2.2 Solusi dan Teknologi proposal menyebut arsitektur *edge-cloud* memakai komputer *edge* `Orange Pi` dan `Raspberry Pi` tanpa menyebut seri atau spesifikasi papan, dan baris 1 serta 3 Gantt diselaraskan memakai `Raspberry Pi` di proposal, concept, dan Gambar 08b; rincian seri dan acuan harga tetap berada di concept Bab 4.5 A dan Bab 8.
+- Bagian 2.2 Solusi dan Teknologi proposal ditulis ulang dengan bahasa yang lebih mudah dipahami pembaca awam, menjelaskan wujud rover, jadwal pemeriksaan, dan arsitektur *edge-cloud* memakai komputer mini `Orange Pi` atau `Raspberry Pi` tanpa seri maupun spesifikasi papan. Seluruh simbol titik koma dan tanda kurung di luar sintaks gambar serta Daftar Pustaka dihilangkan dari proposal.
 - Executive Summary proposal dan Ringkasan Eksekutif concept dirapikan dari enam paragraf terpecah menjadi empat paragraf mengalir, yaitu latar belakang masalah, konsep dan empat solusi *deeptech*, kebaruan serta paket, lalu target hasil akhir, dengan tanda aksen grave pada teks proposal dibersihkan.
-- Skrip `build_docx.py` menambahkan properti antipecah baris tabel agar baris tabel tidak terpotong antarhalaman; PDF tetap 14 halaman dengan Executive Summary 490 dari batas 500 kata dan Bab 2 berjumlah 967 dari batas 1.000 kata.
+- Skrip `build_docx.py` menambahkan properti antipecah baris tabel agar baris tabel tidak terpotong antarhalaman. PDF tetap 14 halaman dengan Executive Summary 489 dari batas 500 kata, Bab 2 berjumlah 993 dari batas 1.000 kata, dan Bab 4.2 berjumlah 246 dari batas 250 kata.
 
 **Putusan singkat:** dokumen inti BROVER konsisten satu sama lain. Berkas yang diperiksa: concept, README, MEMORY, aturan agent, konteks tim, peta fitur, panduan IoT, TOP5, RCA, dan seluruh diagram.
 

@@ -20,6 +20,27 @@
 
 ---
 
+## [2026-11-29 11:30 WIB] — `docs(proposal): rewrite section 2.2 for lay readers and remove semicolons across proposal`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: Bab 2.2 Solusi dan Teknologi masih kurang mudah ditangkap pembaca awam, hindari tanda kurung di luar latar belakang, dan hilangkan simbol titik koma `;` di proposal.
+- **Ringkasan Perubahan:**
+  - **Proposal (`09_Proposal/`):**
+    - `PROPOSAL_SOURCE.md`: Bab 2.2 ditulis ulang menjadi dua paragraf pengantar ramah awam (wujud rover, cara kerja pemeriksaan harian, dan penjelasan *edge-cloud* dengan komputer mini `Raspberry Pi` atau `Orange Pi` + layanan *cloud* untuk BROVER Saku), disusul Tabel 2–4 berbahasa awam.
+    - Seluruh simbol titik koma `;` pada seluruh isi proposal (sebelum Daftar Pustaka) diganti menjadi titik, koma, atau kata hubung yang mengalir alami; 0 tanda kurung di seluruh narasi dan tabel proposal.
+    - `PROPOSAL_BROVER_DRAFT.md`, `Proposal_BROVER_HackathonDeepTech2026.docx`, dan `.pdf` (14 halaman) dibangun ulang.
+  - **Evaluasi & Memori:** `EVALUASI_ULANG_BROVER.md` dan `HISTORY.md` diperbarui.
+- **File Terdampak:**
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `HISTORY.md`
+- **Alasan / Keputusan Penting:**
+  - Pembaca dan juri lintas bidang perlu langsung memahami wujud alat, alur pemakaian di kandang, serta peran *edge* dan *cloud* tanpa terhalang jargon atau tanda baca yang kaku.
+- **Verifikasi:**
+  - Hitungan kata proposal: Executive Summary 489/500, Bab 2 993/1.000 (2.1: 175, 2.2: 431/500, 2.3: 154/250, 2.4: 233/250), Bab 4.2: 246/250; 38 rujukan Vancouver.
+  - Grep `;` di seluruh isi proposal (sebelum Daftar Pustaka): 0; grep `(` / `)` di luar sintaks gambar: 0.
+  - Validator OOXML docx lolos (`All validations PASSED!`); PDF 14 halaman, halaman 4, 5, dan 8 diinspeksi langsung.
+  - `check_style.py` pada `EVALUASI_ULANG_BROVER.md` dan narasi proposal = `TOTAL MASALAH 0`.
+
+---
+
 ## [2026-11-29 11:15 WIB] — `docs(proposal): replace bukti rapi with bukti terstruktur and refocus problem statement 3 on rover camera`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: frasa *"bukti yang rapi"* dinilai kurang presisi untuk proposal ilmiah dan diganti menjadi **"bukti terstruktur"**, serta Rumusan Masalah No. 3 dibalik fokusnya ke kamera rover di atas sekam dibandingkan foto HP.
 - **Ringkasan Perubahan:**
