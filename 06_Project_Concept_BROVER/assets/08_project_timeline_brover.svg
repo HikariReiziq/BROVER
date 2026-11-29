@@ -46,42 +46,51 @@
         <text x="1432.0" y="95.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF">PILOT TESTING &amp; HILIRISASI</text>
         
     
-        <rect x="472" y="106" width="240" height="22" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="592.0" y="121" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="800" fill="#334155">2026</text>
+        <rect x="472" y="106" width="120" height="22" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="532.0" y="121" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="800" fill="#334155">1 Bln</text>
         
-        <rect x="712" y="106" width="960" height="22" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="1192.0" y="121" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="800" fill="#334155">2027</text>
+        <rect x="592" y="106" width="360" height="22" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="772.0" y="121" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="800" fill="#334155">3 Bulan Purwarupa (Bulan 1–3)</text>
+        
+        <rect x="952" y="106" width="120" height="22" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="1012.0" y="121" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="800" fill="#334155">1 Bln</text>
+        
+        <rect x="1072" y="106" width="120" height="22" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="1132.0" y="121" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="800" fill="#334155">1 Bln</text>
+        
+        <rect x="1192" y="106" width="480" height="22" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="1432.0" y="121" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="800" fill="#334155">4 Bulan Hilirisasi &amp; Pilot</text>
         
     
         <rect x="472" y="128" width="120" height="26" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="532.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Nov</text>
+        <text x="532.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Seleksi</text>
         
         <rect x="592" y="128" width="120" height="26" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="652.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Des</text>
+        <text x="652.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Bulan 1</text>
         
         <rect x="712" y="128" width="120" height="26" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="772.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Jan</text>
+        <text x="772.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Bulan 2</text>
         
         <rect x="832" y="128" width="120" height="26" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="892.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Feb</text>
+        <text x="892.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Bulan 3</text>
         
         <rect x="952" y="128" width="120" height="26" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="1012.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Mar</text>
+        <text x="1012.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Demo</text>
         
         <rect x="1072" y="128" width="120" height="26" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="1132.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Apr</text>
+        <text x="1132.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Match</text>
         
         <rect x="1192" y="128" width="120" height="26" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="1252.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Mei</text>
+        <text x="1252.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Hilir 1</text>
         
         <rect x="1312" y="128" width="120" height="26" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="1372.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Jun</text>
+        <text x="1372.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Hilir 2</text>
         
         <rect x="1432" y="128" width="120" height="26" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="1492.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Jul</text>
+        <text x="1492.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Hilir 3</text>
         
         <rect x="1552" y="128" width="120" height="26" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="1612.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Agu</text>
+        <text x="1612.0" y="145.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.6" font-weight="800" fill="#0F172A">Hilir 4</text>
         
     
             <rect x="472" y="154" width="30" height="22" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
@@ -310,5 +319,5 @@
   <rect x="504.0" y="753" width="16" height="16" rx="4" fill="#0D9488"/><text x="528.0" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Seleksi</text><rect x="625.2" y="753" width="16" height="16" rx="4" fill="#2563EB"/><text x="649.2" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Bootcamp &amp; Prototyping</text><rect x="860.4" y="753" width="16" height="16" rx="4" fill="#D97706"/><text x="884.4" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Demo Day</text><rect x="989.2" y="753" width="16" height="16" rx="4" fill="#7C3AED"/><text x="1013.2" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Business Matching</text><rect x="1186.4" y="753" width="16" height="16" rx="4" fill="#059669"/><text x="1210.4" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Pilot Testing &amp; Hilirisasi</text>
 
   <rect x="28" y="796" width="1864" height="36" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="960" y="818.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kolom 1-4 = Minggu ke-1 s.d. ke-4 Setiap Bulan  |  Rincian Desember–Februari: Gambar 08b (Bab 9.7)  |  Acuan Jadwal: Buku Pedoman Hackathon UNJ 2026, Hal. 4</text>
+  <text x="960" y="818.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kolom 1-4 = Minggu ke-1 s.d. ke-4 Setiap Bulan  |  Rincian Bulan 1–3: Gambar 08b (Bab 9.7)  |  Acuan Durasi Tahap: Buku Pedoman Hackathon UNJ 2026, Hal. 4</text>
 </svg>

@@ -2,7 +2,7 @@
 
 > **WAJIB DIBACA PERTAMA KALI** oleh setiap anggota tim maupun AI agent pada sesi baru sebelum membaca file lain atau melakukan perubahan di repository ini.  
 > **ATURAN WAJIB:** Setiap perubahan pada repository **WAJIB** dicatat di [`HISTORY.md`](./HISTORY.md), dan apabila ada keputusan teknis/produk/tim yang berubah, **WAJIB** diperbarui juga pada file `MEMORY.md` ini.  
-> **Pembaruan terakhir:** 29 November 2026, bahasa concept, dasar objektif asumsi bisnis, kesepakatan uji coba Januari 2027, jadwal rover yang diatur peternak, komputer *edge* yang ditulis generik, Gantt pola tangga, dan proposal dari template resmi. Rincian perubahan dan sisa risiko ada di [`EVALUASI_ULANG_BROVER.md`](./08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md).
+> **Pembaruan terakhir:** 29 November 2026, penulisan jadwal purwarupa tanpa bulan kalender eksplisit (Bulan 1 sampai Bulan 3 serta nama tahap pasca-*bootcamp*), sensor bahasa awam di proposal (tanpa kode `SHT31` dan `SEN0567`), diagram 06/08/08b diperbarui, serta proposal docx dan PDF 14 halaman dibangun ulang. Rincian perubahan dan sisa risiko ada di [`EVALUASI_ULANG_BROVER.md`](./08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md).
 
 ---
 
@@ -48,9 +48,9 @@
 - **Langganan berlaku per kandang.** Unit hanya dipindah setelah kontrak selesai, mengikuti protokol pemindahan unit (Bab 9.2 G concept, berbasis WOAH Bab 6.5). **Sewa antarfarm jangka pendek dilarang.**
 
 ### D. Status & Rencana
-- **Status 28 November 2026:** rover Tahap 1 sudah dirakit dan lulus uji jalan lewat web serta rem 500 ms; dasbor web versi awal berjalan; model CV belum dilatih. **TKT sistem utuh 3**; gerak dan kendali web TKT 4; dasbor TKT 4. Target **TKT 6** akhir *bootcamp* (Feb 2027) dan **TKT 7** akhir program (Agu 2027).
-- **Milestone:** M0 Nov 2026; M1 akhir Desember termasuk izin foto; M2 akhir Januari termasuk kesepakatan uji coba tertulis; M3 akhir Februari 2027; M4 Demo Day Maret dan Business Matching April 2027; M5 pilot Mei–Agustus 2027 dengan evaluasi efek terhadap deplesi dan FCR. Jadwal 12 minggu pola tangga ada di Bab 9.7 concept dan Gambar 08b, dengan paling banyak 2 kegiatan bersamaan per orang dan tanpa baris pendampingan atau manajemen proyek.
-- **Rencana uji lapangan:** komunikasi awal dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan broiler milik keluarga salah satu anggota tim sudah dilakukan (hubungan keluarga diungkap terbuka; tipe kandang dan skala menunggu konfirmasi). Izin pengambilan foto Desember 2026, kesepakatan uji coba tertulis Januari 2027, LoI adopsi April 2027.
+- **Status 28 November 2026:** rover Tahap 1 sudah dirakit dan lulus uji jalan lewat web serta rem 500 ms; dasbor web versi awal berjalan; model CV belum dilatih. **TKT sistem utuh 3**; gerak dan kendali web TKT 4; dasbor TKT 4. Target **TKT 6** akhir *bootcamp* (Bulan 3) dan **TKT 7** akhir program (akhir tahap hilirisasi).
+- **Milestone (tanpa bulan kalender eksplisit, acuan durasi Pedoman hal. 4):** M0 tahap seleksi; M1 akhir Bulan 1 termasuk izin foto; M2 akhir Bulan 2 termasuk kesepakatan uji coba tertulis; M3 akhir Bulan 3 (akhir *bootcamp*); M4 tahap Demo Day dan Business Matching (LoI adopsi); M5 tahap hilirisasi 4 bulan (pilot 1–2 siklus dengan evaluasi efek terhadap deplesi dan FCR, draf HKI). Jadwal 12 minggu pola tangga ada di Bab 9.7 concept, proposal 4.1, dan Gambar 08b, dengan paling banyak 2 kegiatan bersamaan per orang, tanpa baris pendampingan atau manajemen proyek, dan baris 14 memakai frasa kalibrasi sensor amonia.
+- **Rencana uji lapangan:** komunikasi awal dengan Dinas Pangan dan Pertanian Kota Cimahi dan peternakan broiler milik keluarga salah satu anggota tim sudah dilakukan (hubungan keluarga diungkap terbuka; tipe kandang dan skala menunggu konfirmasi). Izin pengambilan foto Bulan 1, kesepakatan uji coba tertulis Bulan 2, LoI adopsi saat Business Matching.
 - **Proyeksi adopsi 3 tahun (Bab 9.2 H concept):** 2027 dua unit pilot; 2028 8–11 unit bila LoI PT Zara terwujud; 2029 10–15 unit, yaitu jumlah minimal agar tim impas.
 
 ---
@@ -91,7 +91,7 @@
 | [`05_Curated_Winners_And_Top_OpenSource/`](./05_Curated_Winners_And_Top_OpenSource/) | **Referensi Riset** | Audit kuantitatif & kurasi pemenang hackathon, repo, dan dataset terbaik. |
 | [`06_Project_Concept_BROVER/`](./06_Project_Concept_BROVER/) | **Aktif (Utama)** | Concept lengkap **13 Bab** (`PROJECT_CONCEPT_BROVER.md`, termasuk Bab 13 pemetaan ke template proposal), gambar (`assets/`), skrip generator (`scripts/`), dan arsip gambar lama (`assets/history/`). |
 | [`07_IoT_Hardware_Guide/`](./07_IoT_Hardware_Guide/) | **Aktif (Panduan 3 Tahap)** | Panduan Tahap 1 mobil kontrol web `192.168.4.1`, Tahap 2 purwarupa `Raspberry Pi 4` + servo kamera + dudukan sensor + dok, dan Tahap 3 final komputer *edge* ber-NPU dengan kandidat saat ini `Orange Pi 3B` + `LiFePO₄` + *carrier PCB*. Foto komponen yang tidak dipakai lagi diarsipkan di `assets/history/`. |
-| [`09_Proposal/`](./09_Proposal/) | **Aktif (Proposal)** | `PROPOSAL_BROVER_DRAFT.md`, draf isi template proposal resmi dengan hitungan kata per bagian, dibangun dari `sumber/PROPOSAL_SOURCE.md` dengan `python3 09_Proposal/sumber/build_proposal.py` agar sitasi Vancouver tetap urut. Data pribadi tidak disimpan di sini. |
+| [`09_Proposal/`](./09_Proposal/) | **Aktif (Proposal)** | `PROPOSAL_BROVER_DRAFT.md`, `Proposal_BROVER_HackathonDeepTech2026.docx`, dan `.pdf` (14 halaman), dibangun dari `sumber/PROPOSAL_SOURCE.md` dengan `build_proposal.py` dan `build_docx.py`. Jadwal memakai Bulan 1–3 tanpa bulan kalender eksplisit; sensor ditulis dengan bahasa awam (sensor suhu, kelembapan, dan sensor amonia, tanpa kode `SHT31`/`SEN0567`). Data pribadi tidak disimpan di sini. |
 | [`08_Evaluasi_Proyek/`](./08_Evaluasi_Proyek/) | **Aktif (Evaluasi)** | `EVALUASI_OBJEKTIF_BROVER.md` (baseline, jangan diubah), `PETA_FITUR_DAN_BUKTI_BROVER.md` (kartu fitur & bukti), `EVALUASI_ULANG_BROVER.md` (evaluasi setelah sinkronisasi 28 Nov 2026), prompt sesi agent (`PROMPT_*.md`), dan `tools/` (cek tautan, cek gaya, ekspor PDF). **PDF SmartEars di folder ini berhak cipta Elsevier dan tidak boleh di-commit**, jadi jangan `git add` seluruh folder. |
 
 ---
@@ -100,7 +100,7 @@
 
 - **Sudah Selesai:** riset masalah V3, RCA, kurasi *open-source*, judul final, tim 5/5, concept **13 Bab** yang sudah mencakup semua bagian template proposal (rumusan masalah, calon pengguna, komponen *deeptech*, status TKT, jadwal purwarupa 3 bulan, rencana pilot & hilirisasi, target luaran, 96 rujukan Vancouver), 13 gambar aktif termasuk `08b` jadwal 3 bulan dan `09` titik impas, panduan IoT 3 tahap, peta fitur & bukti, serta evaluasi ulang.
 - **Tahap Berikutnya:**
-  1. **Tinjau draf proposal** `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, lalu buat docx dari template resmi tanpa data pribadi di repositori, ekspor PDF, dan periksa tampilannya.
+  1. **Isi data pribadi** (NIM/NIP/NIK, HP, email, tanda tangan, portofolio) pada salinan lokal `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx` di luar repositori publik.
   2. Kirim rekam jejak anggota tim dan detail peternakan mitra pilot.
-  3. Kerjakan jadwal 12 minggu Bab 9.7: Rover Tahap 2, detektor Apache-2.0, data uji lokal berpasangan, dasbor, dan kesepakatan uji coba Januari 2027.
-  4. Untuk sesi agent berikutnya, pakai prompt [`PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`](./08_Evaluasi_Proyek/PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md) di branch `docs/sinkronisasi-keputusan-28-nov-2026`.
+  3. Kerjakan jadwal 12 minggu Bab 9.7 (Bulan 1–3): Rover Tahap 2, detektor Apache-2.0, data uji lokal berpasangan, dasbor, dan kesepakatan uji coba tertulis pada Bulan 2.
+  4. Untuk sesi agent berikutnya, pakai prompt [`PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`](./08_Evaluasi_Proyek/PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md) dari branch `main`.
