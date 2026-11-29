@@ -20,6 +20,29 @@
 
 ---
 
+## [2026-11-29 11:15 WIB] — `docs(proposal): replace bukti rapi with bukti terstruktur and refocus problem statement 3 on rover camera`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: frasa *"bukti yang rapi"* dinilai kurang presisi untuk proposal ilmiah dan diganti menjadi **"bukti terstruktur"**, serta Rumusan Masalah No. 3 dibalik fokusnya ke kamera rover di atas sekam dibandingkan foto HP.
+- **Ringkasan Perubahan:**
+  - **Proposal (`09_Proposal/`):**
+    - `PROPOSAL_SOURCE.md`: mengganti *"bukti yang rapi"* / *"bukti rapi"* menjadi **"bukti terstruktur"** pada Executive Summary, Tabel 1, dan Tabel 6 BMC; mengubah Rumusan Masalah No. 3 menjadi *"Seberapa andal kinerja skrining feses pada foto kamera rover di atas sekam dibandingkan dengan foto HP yang sudut dan pencahayaannya beragam?"*
+    - `PROPOSAL_BROVER_DRAFT.md`, `Proposal_BROVER_HackathonDeepTech2026.docx`, dan `.pdf` (14 halaman) dibangun ulang.
+  - **Concept, Diagram 07 BMC, & Pendukung:**
+    - `PROJECT_CONCEPT_BROVER.md`: diselaraskan pada Ringkasan Eksekutif, Bab 3.1, Bab 3.3, Bab 3.4, dan Bab 9.1; `README.md` disinkronkan lewat `sync_readme.py`.
+    - `generate_business_timeline_svgs.py`: teks blok *Value Propositions* pada Gambar 07 BMC diubah menjadi `"Bukti Terstruktur ke Dokter Hewan"`, lalu `07_business_model_canvas_brover.svg`/`.png` dirender ulang.
+    - `EVALUASI_ULANG_BROVER.md` dan `HISTORY.md` diperbarui.
+- **File Terdampak:**
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`
+  - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `06_Project_Concept_BROVER/scripts/generate_business_timeline_svgs.py`, `06_Project_Concept_BROVER/assets/07_business_model_canvas_brover.svg`, `06_Project_Concept_BROVER/assets/07_business_model_canvas_brover.png`, `README.md`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `HISTORY.md`
+- **Alasan / Keputusan Penting:**
+  - Istilah *"bukti terstruktur"* secara tepat menggambarkan paket data laporan satu klik ke dokter hewan (umur flok, foto feses bertanda kotak, grafik udara 24 jam, ceklis gejala, dan catatan harian).
+  - Memfokuskan Rumusan Masalah No. 3 pada kamera rover di atas sekam menegaskan bahwa `Rover Inspeksi` (BROVER) adalah inti proyek, sementara foto HP menjadi pembanding untuk varian pelengkap BROVER Saku.
+- **Verifikasi:**
+  - Hitungan kata proposal: Executive Summary 489/500, Bab 2 969/1.000 (2.1: 175, 2.2: 412/500, 2.3: 152/250, 2.4: 230/250), Bab 4.2: 246/250; 38 rujukan Vancouver; validator OOXML docx lolos; PDF 14 halaman dan PNG Gambar 07 diinspeksi langsung.
+  - `check_style.py` pada `EVALUASI_ULANG_BROVER.md` dan narasi proposal = `TOTAL MASALAH 0`; `sync_readme.py` = 0 tautan rusak.
+
+---
+
 ## [2026-11-29 11:00 WIB] — `docs(proposal): reference Orange Pi and Raspberry Pi without model numbers or specs in proposal`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: pada proposal, perangkat *edge-cloud* cukup disebut `Orange Pi` dan `Raspberry Pi` tanpa menyebut jenis/seri maupun spesifikasi papan.
 - **Ringkasan Perubahan:**

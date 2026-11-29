@@ -45,7 +45,7 @@ Tempat, tanggal, nama pihak yang mengetahui, dan tanda tangan diisi pada salinan
 
 Populasi ayam broiler Indonesia mencapai 3,32 miliar ekor per tahun [1], dengan sekitar 40 persen pasokan berasal dari peternak kecil dan menengah yang mayoritas masih mengoperasikan kandang terbuka secara manual [2]. Di lapangan, penyakit klinis broiler didominasi CRD, colibacillosis, dan koksidiosis [3] yang kerap muncul sebagai koinfeksi [4], namun keputusan pemberian antibiotik di peternakan mandiri hampir selalu diambil tanpa dokter hewan [5]. Tekanan mikroklimat tropis memperberat kerentanan tersebut: survei pada 14 peternakan di Jawa Barat menunjukkan 62 persen titik ukur berada pada zona THI *severe discomfort* dengan kelembapan rerata 81,9 persen [6], sementara paparan amonia 50 sampai 75 ppm menurunkan bobot akhir broiler 6 sampai 9 persen [7]. Di sisi ekonomi, harga ayam hidup di kandang per Oktober 2026 berada di bawah biaya produksi peternak [8], sehingga solusi pemantauan harus terjangkau dan dibayar mengikuti siklus panen.
 
-Menjawab permasalahan tersebut, BROVER hadir sebagai sistem inspeksi multisensor yang membantu peternak dan anak kandang memeriksa feses serta kondisi udara harian secara tercatat, membandingkannya dengan standar umur, lalu meneruskan bukti yang rapi ke dokter hewan tanpa mengklaim diagnosis. Solusi *deeptech* ini memadukan empat bagian utama. Pertama, Rover Inspeksi dikendalikan lewat web di Wi-Fi lokal sesuai jadwal yang diatur peternak, dengan bawaan pagi, siang, dan sore, lalu memotret feses di titik zona tetap memakai kamera pada servo dua posisi dan lampu LED seragam. Kedua, sensor suhu, kelembapan, dan sensor amonia di rover mencatat udara setiap menit selama 24 jam, baik saat parkir di dok maupun saat berkeliling. Ketiga, model *computer vision* feses berlisensi Apache-2.0 dikuantisasi INT8 dan berjalan di komputer *edge* ber-NPU agar inti sistem tetap bekerja tanpa internet. Keempat, dasbor web menampilkan standar umur Cobb 500 dan Ross 308, tren deplesi, pakan, dan air, triase tiga tombol, serta laporan satu klik ke dokter hewan.
+Menjawab permasalahan tersebut, BROVER hadir sebagai sistem inspeksi multisensor yang membantu peternak dan anak kandang memeriksa feses serta kondisi udara harian secara tercatat, membandingkannya dengan standar umur, lalu meneruskan bukti terstruktur ke dokter hewan tanpa mengklaim diagnosis. Solusi *deeptech* ini memadukan empat bagian utama. Pertama, Rover Inspeksi dikendalikan lewat web di Wi-Fi lokal sesuai jadwal yang diatur peternak, dengan bawaan pagi, siang, dan sore, lalu memotret feses di titik zona tetap memakai kamera pada servo dua posisi dan lampu LED seragam. Kedua, sensor suhu, kelembapan, dan sensor amonia di rover mencatat udara setiap menit selama 24 jam, baik saat parkir di dok maupun saat berkeliling. Ketiga, model *computer vision* feses berlisensi Apache-2.0 dikuantisasi INT8 dan berjalan di komputer *edge* ber-NPU agar inti sistem tetap bekerja tanpa internet. Keempat, dasbor web menampilkan standar umur Cobb 500 dan Ross 308, tren deplesi, pakan, dan air, triase tiga tombol, serta laporan satu klik ke dokter hewan.
 
 Kebaruan BROVER terletak pada integrasi menyeluruh untuk kondisi kandang Indonesia: foto feses seragam di titik zona yang sama setiap hari, pencatatan udara 24 jam, penyusunan data uji lokal feses broiler di atas sekam yang belum tersedia pada data publik [9], serta alur verifikasi dokter hewan. Dari sisi biaya, solusi ini jauh lebih terjangkau dibanding robot impor seperti Octopus XO seharga 20 sampai 34 ribu euro [10]. Untuk menjangkau dua skala usaha, BROVER Saku berbasis foto HP ditawarkan seharga Rp75 ribu per siklus bagi peternak kecil, sedangkan BROVER Kandang dengan rover per kandang ditawarkan seharga Rp750 ribu per siklus atau Pembelian Unit Rp11,5 juta bagi peternak menengah dan besar. Biaya paket tertutup apabila 2,1 sampai 3,4 ekor ayam terselamatkan per siklus pada BROVER Saku, atau 21 sampai 34 ekor pada BROVER Kandang.
 
@@ -61,7 +61,7 @@ Rumusan masalah yang dijawab BROVER adalah sebagai berikut:
 
 1. Bagaimana merancang sistem inspeksi berbasis rover, *computer vision* feses, dan sensor udara 24 jam agar menghasilkan catatan harian terstandar untuk diverifikasi dokter hewan?
 2. Bagaimana menjaga pemantauan suhu, kelembapan, tren amonia 24 jam, dan skrining feses tetap andal di kandang tanpa bergantung pada internet?
-3. Seberapa andal skrining feses pada foto HP dibanding foto kamera rover untuk melayani peternak kecil tanpa perangkat tambahan?
+3. Seberapa andal kinerja skrining feses pada foto kamera rover di atas sekam dibandingkan dengan foto HP yang sudut dan pencahayaannya beragam?
 4. Apakah biaya pemantauan BROVER per siklus tertutup oleh ayam yang terselamatkan atau perbaikan FCR dibanding siklus sebelumnya?
 
 *Tabel 1. Calon pengguna dan kebutuhannya.*
@@ -71,7 +71,7 @@ Rumusan masalah yang dijawab BROVER adalah sebagai berikut:
 | Peternak kecil 3.000 sampai 5.000 ekor, umumnya kandang terbuka | Murah dan tanpa perangkat | BROVER Saku |
 | Peternak menengah dan besar mulai 10.000 ekor | Data per zona yang tetap tercatat tanpa internet | BROVER Kandang |
 | Mitra pembangun kandang seperti PT Zara Propertifarm Indonesia | Peta jalannya menyebut AI dan IoT untuk pemantauan kesehatan ayam dan FCR [11] | Pembelian Unit |
-| Dokter hewan, TSO, dan Dinas Pangan dan Pertanian Kota Cimahi lewat UPTD Puskeswan [12] | Laporan dengan bukti yang rapi | Penerima laporan |
+| Dokter hewan, TSO, dan Dinas Pangan dan Pertanian Kota Cimahi lewat UPTD Puskeswan [12] | Laporan dengan bukti terstruktur | Penerima laporan |
 
 ### 2.2. Solusi dan Teknologi
 
@@ -161,7 +161,7 @@ BMC dibaca dari kanan, yaitu untuk siapa dan nilai apa yang diberikan, lalu ke k
 | No | Blok | Pertanyaan Penuntun | Isi |
 | :-: | :--- | :--- | :--- |
 | 1 | *Customer Segments* | Untuk siapa? | Peternak kecil 3.000 sampai 5.000 ekor memakai BROVER Saku; peternak menengah dan besar mulai 10.000 ekor memakai BROVER Kandang; pembangun kandang seperti PT Zara memakai Pembelian Unit |
-| 2 | *Value Propositions* | Mengapa peternak memilih BROVER? | Udara kandang terpantau 24 jam terhadap standar umur; feses dicek sesuai jadwal lewat foto seragam yang ditandai AI; bukti rapi ke dokter hewan dalam satu klik; tetap jalan tanpa internet; dibayar setelah panen |
+| 2 | *Value Propositions* | Mengapa peternak memilih BROVER? | Udara kandang terpantau 24 jam terhadap standar umur; feses dicek sesuai jadwal lewat foto seragam yang ditandai AI; bukti terstruktur ke dokter hewan dalam satu klik; tetap jalan tanpa internet; dibayar setelah panen |
 | 3 | *Channels* | Lewat mana sampai ke peternak? | Uji lapangan bersama Dinas Pangan dan Pertanian Kota Cimahi; *bundling* bersama pembangun kandang; TSO, *poultry shop*, dan koperasi |
 | 4 | *Customer Relationships* | Bagaimana pelanggan dijaga? | Pendampingan pasang dok; notifikasi dan grup WhatsApp; kunjungan dan laporan hasil per siklus agar kontrak diperpanjang |
 | 5 | *Revenue Streams* | Dari mana pendapatan? | BROVER Saku Rp75.000 per siklus; BROVER Kandang Rp750.000 per siklus, minimal 6 siklus; Pembelian Unit Rp11,5 juta |
@@ -339,11 +339,11 @@ Dihitung otomatis tanpa nomor sitasi dan sintaks gambar; isi tabel ikut dihitung
 
 | Bagian | Batas Template | Jumlah Kata |
 | :--- | :-: | :-: |
-| 1. Executive Summary | 500 | 490 |
-| 2.1 Deskripsi permasalahan dan target pengguna | bagian dari 1.000 | 173 |
+| 1. Executive Summary | 500 | 489 |
+| 2.1 Deskripsi permasalahan dan target pengguna | bagian dari 1.000 | 175 |
 | 2.2 Solusi dan teknologi | 500 | 412 |
 | 2.3 Arsitektur dan cara kerja | 250 | 152 |
 | 2.4 Pasar, model bisnis, dan hilirisasi | 250 | 230 |
-| **Total Bab 2** | **1.000** | **967** |
+| **Total Bab 2** | **1.000** | **969** |
 | 4.2 Peta jalan dan target TKT | 250 | 246 |
 

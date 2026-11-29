@@ -629,7 +629,7 @@ def build_svg_07() -> str:
         bmc_block(xs[2], top_y, col_w, top_h, "2 · Value Propositions", "Mengapa peternak memilih BROVER?", [
             ("Udara Terpantau 24 Jam", "Dibanding standar umur Cobb/Ross"),
             ("Feses Dicek Terjadwal", "Foto seragam, ditandai AI"),
-            ("Bukti Rapi ke Dokter Hewan", "Laporan 1 klik: foto & grafik"),
+            ("Bukti Terstruktur ke Dokter Hewan", "Laporan 1 klik: foto & grafik"),
             ("Tetap Jalan Tanpa Internet", "Data tersimpan di rover"),
             ("Bayar Setelah Panen", "Rp75 rb atau Rp750 rb/siklus"),
         ], "#D97706", "#FFFBEB", "#FCD34D", "#D97706", ic_bulb),

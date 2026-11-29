@@ -46,7 +46,8 @@
 - Di proposal, sensor ditulis dengan bahasa awam sesuai fungsinya, yaitu sensor suhu, kelembapan, dan sensor amonia, tanpa kode `SHT31` dan `SEN0567`. Baris 14 Gantt disamakan di concept, proposal, dan Gambar 08b menjadi kalibrasi sensor amonia.
 
 **Pembaruan kelima 29 November 2026:**
-- Rumusan masalah pada Bab 2.1 proposal dan Bab 3.3 concept ditulis langsung pada pokok pertanyaan masalah dan solusi tanpa mengulang kalimat latar belakang, mengikuti pola penulisan proposal ilmiah yang ringkas.
+- Rumusan masalah pada Bab 2.1 proposal dan Bab 3.3 concept ditulis langsung pada pokok pertanyaan masalah dan solusi tanpa mengulang kalimat latar belakang, mengikuti pola penulisan proposal ilmiah yang ringkas, dengan butir ketiga difokuskan pada kinerja skrining feses foto kamera rover di atas sekam dibanding foto HP.
+- Frasa bukti rapi diganti menjadi bukti terstruktur pada proposal, concept, dan Gambar 07 BMC agar lebih presisi bagi juri.
 - Bagian 2.2 Solusi dan Teknologi proposal menyebut arsitektur *edge-cloud* memakai komputer *edge* `Orange Pi` dan `Raspberry Pi` tanpa menyebut seri atau spesifikasi papan, dan baris 1 serta 3 Gantt diselaraskan memakai `Raspberry Pi` di proposal, concept, dan Gambar 08b; rincian seri dan acuan harga tetap berada di concept Bab 4.5 A dan Bab 8.
 - Executive Summary proposal dan Ringkasan Eksekutif concept dirapikan dari enam paragraf terpecah menjadi empat paragraf mengalir, yaitu latar belakang masalah, konsep dan empat solusi *deeptech*, kebaruan serta paket, lalu target hasil akhir, dengan tanda aksen grave pada teks proposal dibersihkan.
 - Skrip `build_docx.py` menambahkan properti antipecah baris tabel agar baris tabel tidak terpotong antarhalaman; PDF tetap 14 halaman dengan Executive Summary 490 dari batas 500 kata dan Bab 2 berjumlah 967 dari batas 1.000 kata.
