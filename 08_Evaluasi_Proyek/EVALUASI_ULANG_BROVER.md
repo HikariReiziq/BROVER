@@ -48,7 +48,8 @@
 **Pembaruan kelima 29 November 2026:**
 - Rumusan masalah pada Bab 2.1 proposal dan Bab 3.3 concept ditulis langsung pada pokok pertanyaan masalah dan solusi tanpa mengulang kalimat latar belakang, mengikuti pola penulisan proposal ilmiah yang ringkas.
 - Bagian 2.2 Solusi dan Teknologi proposal serta Bab 4.5 A concept secara eksplisit menyebut arsitektur *edge-cloud* memakai komputer *edge* `Raspberry Pi 4` untuk purwarupa awal dan `Orange Pi 3B` sebagai acuan versi final.
-- Skrip `build_docx.py` menambahkan properti antipecah baris tabel agar baris tabel tidak terpotong antarhalaman; PDF tetap 14 halaman dengan Bab 2 berjumlah 972 dari batas 1.000 kata.
+- Executive Summary proposal dan Ringkasan Eksekutif concept dirapikan dari enam paragraf terpecah menjadi empat paragraf mengalir, yaitu latar belakang masalah, konsep dan empat solusi *deeptech*, kebaruan serta paket, lalu target hasil akhir, dengan tanda aksen grave pada teks proposal dibersihkan.
+- Skrip `build_docx.py` menambahkan properti antipecah baris tabel agar baris tabel tidak terpotong antarhalaman; PDF tetap 14 halaman dengan Executive Summary 490 dari batas 500 kata dan Bab 2 berjumlah 972 dari batas 1.000 kata.
 
 **Putusan singkat:** dokumen inti BROVER konsisten satu sama lain. Berkas yang diperiksa: concept, README, MEMORY, aturan agent, konteks tim, peta fitur, panduan IoT, TOP5, RCA, dan seluruh diagram.
 

@@ -20,6 +20,28 @@
 
 ---
 
+## [2026-11-29 10:45 WIB] — `docs(proposal): tighten executive summary into four cohesive paragraphs and strip backticks`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: susunan paragraf Executive Summary terasa terpecah-pecah dan kurang mengalir antarparagraf (termasuk paragraf tujuan satu kalimat dan tanda *backtick* pada `Rover Inspeksi` di teks proposal).
+- **Ringkasan Perubahan:**
+  - **Proposal (`09_Proposal/`):**
+    - `PROPOSAL_SOURCE.md`: Executive Summary disusun ulang menjadi empat paragraf proporsional yang mengalir mulus: (1) latar belakang masalah broiler, penyakit, mikroklimat, dan tekanan harga; (2) konsep BROVER, tujuan, batasan skrining, dan empat solusi *deeptech*; (3) kebaruan integrasi, perbandingan biaya, dua paket, dan titik impas; (4) target akhir *bootcamp* Bulan 3, kesepakatan Bulan 2, dan akhir tahap hilirisasi. Tanda *backtick* pada `Rover Inspeksi` di Executive Summary dan Bab 2.2 dihapus agar bersih saat disalin ke pengolah kata.
+    - `PROPOSAL_BROVER_DRAFT.md`, `Proposal_BROVER_HackathonDeepTech2026.docx`, dan `.pdf` (14 halaman) dibangun ulang; seluruh Tabel 2 kini muat utuh di halaman 4.
+  - **Concept & Pendukung:**
+    - Ringkasan Eksekutif `PROJECT_CONCEPT_BROVER.md` diselaraskan menjadi empat paragraf mengalir yang sama, lalu `README.md` disinkronkan lewat `sync_readme.py`; `EVALUASI_ULANG_BROVER.md` dan `HISTORY.md` diperbarui.
+- **File Terdampak:**
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`
+  - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `HISTORY.md`
+- **Alasan / Keputusan Penting:**
+  - Alur empat paragraf menghilangkan paragraf satu kalimat yang menggantung dan mengikuti urutan unsur Executive Summary pada template panitia (latar belakang, tujuan dan solusi, kebaruan dan keunggulan, target hasil akhir) tanpa membuang satu pun fakta atau rujukan.
+- **Verifikasi:**
+  - Hitungan kata proposal: Executive Summary 490/500, Bab 2 972/1.000, Bab 4.2 247/250; 38 rujukan Vancouver terurut.
+  - Validator OOXML docx lolos (`All validations PASSED!`); PDF 14 halaman, halaman 3 dan 4 diinspeksi langsung.
+  - `check_style.py` pada `EVALUASI_ULANG_BROVER.md` dan narasi proposal: `TOTAL MASALAH 0`.
+  - `sync_readme.py`: 30 tautan lokal, 0 rusak.
+
+---
+
 ## [2026-11-29 10:30 WIB] — `docs(proposal): direct research questions without background repetition and explicit edge-cloud boards in section 2.2`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: rumusan masalah di proposal 2.1 terasa kurang *to the point* karena mengulang kalimat latar belakang di setiap butir, dan bagian Solusi dan Teknologi perlu menyebut perangkat *edge-cloud* (`Orange Pi 3B` atau `Raspberry Pi 4`).
 - **Ringkasan Perubahan:**
