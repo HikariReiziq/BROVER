@@ -20,6 +20,24 @@
 
 ---
 
+## [2026-11-29 11:45 WIB] — `docs(proposal): focus section 2.2 on rover inspection workflow and remove default schedule from proposal`
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: pada bagian solusi proposal tidak perlu menyebut jadwal bawaan (*pagi, siang, dan sore setelah masa brooding*) dan tidak perlu menonjolkan pekerja menyetir rover; fokuskan pada cara kerja BROVER berkeliling, memotret kotoran yang ditemukan, memantau suhu, kelembapan, dan gas amonia, lalu mengirimnya ke aplikasi website menuju pergerakan otomatis.
+- **Ringkasan Perubahan:**
+  - **Proposal (`09_Proposal/`):**
+    - `PROPOSAL_SOURCE.md`: menghapus frasa jadwal bawaan (*pagi, siang, dan sore setelah masa brooding*) dari Executive Summary dan Bab 2.2; memfokuskan narasi Bab 2.2 pada BROVER yang berkeliling lorong kandang sesuai jadwal peternak, memotret kotoran ayam yang ditemukan dengan cahaya seragam, memantau suhu, kelembapan, dan tren gas amonia per zona (plus 24 jam di dok), dan mengirim hasilnya ke aplikasi website lewat arsitektur *edge-cloud* (`Raspberry Pi` / `Orange Pi`), dengan catatan jujur bahwa tahap awal memakai kendali web nirkabel dan diarahkan menuju pergerakan otomatis.
+    - `PROPOSAL_BROVER_DRAFT.md`, `Proposal_BROVER_HackathonDeepTech2026.docx`, dan `.pdf` (14 halaman) dibangun ulang.
+  - **Evaluasi & Riwayat:** `EVALUASI_ULANG_BROVER.md` dan `HISTORY.md` diperbarui.
+- **File Terdampak:**
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `HISTORY.md`
+- **Alasan / Keputusan Penting:**
+  - Menjaga sorotan utama pada solusi inspeksi BROVER yang diarahkan menuju otomatisasi tanpa terjebak bingkai mobil kendali jarak jauh, sekaligus tetap jujur mengenai status kendali web pada purwarupa awal.
+- **Verifikasi:**
+  - Hitungan kata proposal: Executive Summary 480/500, Bab 2 992/1.000 (2.1: 175, 2.2: 430/500, 2.3: 154/250, 2.4: 233/250), Bab 4.2: 246/250; 38 rujukan Vancouver.
+  - 0 titik koma `;`, 0 tanda kurung di luar sintaks gambar, `check_style.py` 0 masalah, validator OOXML lolos, PDF 14 halaman (halaman 3 dan 4 diinspeksi langsung).
+
+---
+
 ## [2026-11-29 11:30 WIB] — `docs(proposal): rewrite section 2.2 for lay readers and remove semicolons across proposal`
 - **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Masukan user 29 November 2026: Bab 2.2 Solusi dan Teknologi masih kurang mudah ditangkap pembaca awam, hindari tanda kurung di luar latar belakang, dan hilangkan simbol titik koma `;` di proposal.
 - **Ringkasan Perubahan:**
