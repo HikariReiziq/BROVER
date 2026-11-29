@@ -2,7 +2,7 @@
 
 > **WAJIB DIBACA PERTAMA KALI** oleh setiap anggota tim maupun AI agent pada sesi baru sebelum membaca file lain atau melakukan perubahan di repository ini.  
 > **ATURAN WAJIB:** Setiap perubahan pada repository **WAJIB** dicatat di [`HISTORY.md`](./HISTORY.md), dan apabila ada keputusan teknis/produk/tim yang berubah, **WAJIB** diperbarui juga pada file `MEMORY.md` ini.  
-> **Pembaruan terakhir:** 29 November 2026, rumusan masalah *to the point* tanpa pengulangan latar belakang di proposal 2.1 dan concept 3.3, penyebutan *edge-cloud* dengan `Raspberry Pi 4` dan `Orange Pi 3B` di bagian Solusi dan Teknologi, jadwal Bulan 1–3 tanpa bulan kalender eksplisit, sensor bahasa awam di proposal, serta pembangunan ulang docx dan PDF 14 halaman. Rincian perubahan dan sisa risiko ada di [`EVALUASI_ULANG_BROVER.md`](./08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md).
+> **Pembaruan terakhir:** 29 November 2026, penyelarasan peran Dr. drh. Atin Supiyani, M.Si. (*validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan*) di seluruh dokumen dan portal, penyebutan *seperangkat sensor* di proposal, jadwal Bulan 1–3 tanpa bulan kalender eksplisit, serta pembangunan ulang docx dan PDF 14 halaman. Rincian perubahan dan sisa risiko ada di [`EVALUASI_ULANG_BROVER.md`](./08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md).
 
 ---
 
@@ -17,7 +17,7 @@
   2. **Ahmad Syauqi Reza**, *Hacker* (TI ITS): arsitektur sistem, IoT dan firmware `ESP32`, website `Next.js` PWA, *backend* `Golang`.
   3. **Arya Bisma Putra Refman**, *Hacker* (TI ITS): *deep learning* dan *computer vision* feses: data, pelatihan, kuantisasi, evaluasi per sumber foto, inferensi BROVER Saku.
   4. **Aditya Reza Daffansyah**, *Hipster* (TI ITS): desain UI/UX dasbor dan casing, BMC, proposal.
-  5. **Dr. drh. Atin Supiyani, M.Si.**, Pakar Domain Veteriner (Dosen Biologi UNJ, Fisiologi & Kesehatan Hewan): validasi biologi: validasi label data uji lokal, kamus gejala, validasi ambang THI dan amonia, validasi klinis, etika uji lapangan. OPG dan aturan RH tropis tidak dipakai (keputusan 29 Nov 2026); RH di atas 70 persen dinilai lewat THI.
+  5. **Dr. drh. Atin Supiyani, M.Si.**, Pakar Domain Veteriner (Dosen Biologi UNJ, Fisiologi & Kesehatan Hewan): validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan. OPG dan aturan RH tropis tidak dipakai (keputusan 29 Nov 2026); RH di atas 70 persen dinilai lewat THI.
   - Panggilan di jadwal, matriks, dan sebutan singkat: Hikari, Reza untuk Ahmad Syauqi Reza, Arya, Daffan untuk Aditya Reza Daffansyah, dan Bu Atin. Nama lengkap tetap dipakai di tabel identitas.
 - **Data pribadi** (NIM/NIP/NIK, nomor HP, email, isi portofolio) **tidak disimpan di repositori**; diisi langsung di berkas docx proposal.
 - **Filosofi Produk (`BROVER` = *Broiler* + *Rover*):** terinspirasi *NASA Planetary Rover*, kendaraan beroda pembawa instrumen yang masuk ke lingkungan kotor agar manusia tidak terlalu sering masuk. Sebutan utama: **`Rover Inspeksi`**.

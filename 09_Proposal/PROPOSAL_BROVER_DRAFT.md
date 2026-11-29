@@ -257,7 +257,7 @@ Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada T
 | 2 | Ahmad Syauqi Reza, Anggota 1 | Teknologi Informasi ITS, bidang arsitektur sistem, IoT, website, dan *backend* | *Hacker*: arsitektur sistem, IoT dan firmware ESP32, website, *backend* Golang |
 | 3 | Arya Bisma Putra Refman, Anggota 2 | Teknologi Informasi ITS, bidang *deep learning* dan *computer vision* | *Hacker*: CV feses, yaitu data, pelatihan, kuantisasi INT8, evaluasi, inferensi, dan server BROVER Saku |
 | 4 | Aditya Reza Daffansyah, Anggota 3 | Teknologi Informasi ITS, bidang desain produk dan UI/UX | *Hipster*: desain UI/UX dasbor dan casing, BMC, proposal, wawancara harga |
-| 5 | Dr. drh. Atin Supiyani, M.Si., Anggota 4 | Biologi UNJ, bidang fisiologi dan kesehatan hewan | Pakar domain veteriner: validasi biologi, yaitu validasi label data uji lokal, kamus gejala, ambang THI dan amonia, validasi klinis, dan etika uji lapangan |
+| 5 | Dr. drh. Atin Supiyani, M.Si., Anggota 4 | Biologi UNJ, bidang fisiologi dan kesehatan hewan | Pakar domain veteriner: validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan |
 
 Rekam jejak setiap anggota, yaitu prestasi, publikasi, dan proyek, **diisi tim**.
 

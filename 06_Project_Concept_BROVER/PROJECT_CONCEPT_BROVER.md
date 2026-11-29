@@ -19,7 +19,7 @@
 | 2 | **Ahmad Syauqi Reza** | Teknologi Informasi ITS; arsitektur sistem, IoT, website, *backend* | **Hacker**: arsitektur sistem, IoT dan firmware `ESP32`, website, *backend* `Golang` |
 | 3 | **Arya Bisma Putra Refman** | Teknologi Informasi ITS; *deep learning*, *computer vision* | **Hacker**: CV feses dengan detektor Apache-2.0: data, pelatihan, kuantisasi INT8, evaluasi, inferensi |
 | 4 | **Aditya Reza Daffansyah** | Teknologi Informasi ITS; desain produk, UI/UX | **Hipster**: desain UI/UX dasbor dan casing, BMC, proposal |
-| 5 | **Dr. drh. Atin Supiyani, M.Si.** | Biologi UNJ; fisiologi dan kesehatan hewan (dokter hewan) | **Pakar Domain Veteriner**: validasi biologi, yaitu validasi label data uji lokal, kamus gejala, ambang THI dan amonia, validasi klinis, dan etika uji lapangan |
+| 5 | **Dr. drh. Atin Supiyani, M.Si.** | Biologi UNJ; fisiologi dan kesehatan hewan (dokter hewan) | **Pakar Domain Veteriner**: validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan |
 
 - *Catatan Data Pribadi:* NIM/NIP/NIK, nomor HP, email, dan portofolio anggota tidak dicantumkan di dokumen ini karena `README.md` bersifat publik. Data tersebut diisi langsung di berkas proposal (lihat Bab 13).
 - **Ruang Lingkup Proyek (*Hard Constraints*):**
@@ -812,7 +812,7 @@ Definisi tingkat mengikuti materi pengukuran TKT Kemenristekdikti ([LPPM Undip](
    - **Ahmad Syauqi Reza (`Hacker`, TI ITS):** arsitektur sistem *edge-cloud*, IoT dan firmware `ESP32` (rem 500 ms, perlambatan sensor jarak, pencatatan sensor 24 jam), dok, *carrier PCB*, Wi-Fi lokal, website `Next.js` PWA, *backend* `Golang`, dan notifikasi jadwal putaran.
    - **Arya Bisma Putra Refman (`Hacker`, TI ITS):** *deep learning* dan *computer vision* feses: penyiapan data, pelatihan dan kuantisasi detektor Apache-2.0, evaluasi akurasi per sumber foto, migrasi INT8 ke komputer *edge* ber-NPU, dan layanan inferensi BROVER Saku.
    - **Aditya Reza Daffansyah (`Hipster`, TI ITS):** desain UI/UX dasbor dan halaman kendali rover, desain casing dan materi visual, BMC, serta penyusunan proposal.
-   - **Dr. drh. Atin Supiyani, M.Si. (Pakar Domain Veteriner, Biologi UNJ):** validasi biologi, yaitu validasi label data uji lokal, kamus gejala berbasis Manual Kementan RI, validasi ambang THI dan amonia serta tabel standar umur, dan pengawalan etika uji lapangan.
+   - **Dr. drh. Atin Supiyani, M.Si. (Pakar Domain Veteriner, Biologi UNJ):** validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan.
 3. **Rekam Jejak Anggota:** diisi setelah data prestasi, publikasi, dan proyek setiap anggota dikumpulkan.
 4. **Komitmen Tim:** kehadiran *bootcamp* dan mentoring minimal 80% (`[Pedoman, Hal. 6]`), rapat sinkronisasi ITS–UNJ setiap minggu, dan pembagian kerja lewat GitHub.
 
