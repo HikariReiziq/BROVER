@@ -93,10 +93,12 @@ Berdasarkan riset sistematis dan triangulasi 35 artikel jurnal *peer-reviewed* I
 
 *Sumber: rancangan Tim Asprak.*
 
-1. Keputusan antibiotik di peternakan mandiri hampir selalu diambil tanpa dokter hewan (Sunandar *et al.*, 2024), padahal penyakit broiler sering muncul sebagai koinfeksi yang perlu dipilah dokter hewan (Hartady *et al.*, 2026). Bagaimana peternak dan ABK dapat memiliki catatan harian kondisi feses dan udara kandang yang langsung dapat dipakai dokter hewan untuk menentukan tindakan?
-2. Sebagian besar titik ukur di kandang Jawa Barat berada pada zona THI *severe discomfort* (Wilcox *et al.*, 2025), dan amonia 50–75 ppm menurunkan bobot akhir broiler 6–9% (Miles *et al.*, 2004). Bagaimana suhu, kelembapan, dan amonia kandang dapat dipantau selama 24 jam tanpa bergantung pada internet dan pengamatan manual?
-3. Lebih dari 1 juta peternak kecil–menengah menopang sekitar 40% pasokan broiler (Sumiati *et al.*, 2025), tetapi umumnya tidak punya modal untuk alat. Seberapa andal skrining feses dari foto HP dibanding foto rover, sehingga peternak kecil tetap terbantu tanpa membeli perangkat?
-4. Harga ayam hidup di kandang sedang berada di bawah biaya produksi peternak ([detikFinance, 4 Okt 2026](https://finance.detik.com/berita-ekonomi-bisnis/d-8691259/harga-ayam-di-kandang-anjlok-lagi)). Apakah biaya pemantauan `BROVER` tertutup oleh ayam yang terselamatkan atau perbaikan FCR, sehingga layak dibayar peternak?
+Rumusan masalah yang dijawab `BROVER` adalah sebagai berikut:
+
+1. Bagaimana merancang sistem inspeksi berbasis rover, *computer vision* feses, dan sensor udara 24 jam agar menghasilkan catatan harian terstandar untuk diverifikasi dokter hewan?
+2. Bagaimana menjaga pemantauan suhu, kelembapan, tren amonia 24 jam, dan skrining feses tetap andal di kandang tanpa bergantung pada internet?
+3. Seberapa andal skrining feses pada foto HP dibanding foto kamera rover untuk melayani peternak kecil tanpa perangkat tambahan?
+4. Apakah biaya pemantauan `BROVER` per siklus tertutup oleh ayam yang terselamatkan atau perbaikan FCR dibanding siklus sebelumnya?
 
 ### 3.4. Calon Pengguna (*End-User*)
 
@@ -302,7 +304,7 @@ Menjawab peringatan **Anti-*Fake Innovation*** dari mitra PT Zara Propertifarm I
 | ***Computer Vision* di *edge*** | Detektor feses Apache-2.0, dikuantisasi INT8 untuk NPU komputer *edge* | Inferensi lokal tetap berjalan saat internet mati; lisensi Apache-2.0 memungkinkan produk dijual tanpa wajib membuka kode |
 | **IoT & *embedded system*** | `ESP32` (gerak, rem 500 ms, sensor), `SHT31`, `SEN0567`, sensor jarak, servo | Kendali *real-time* terpisah dari komputer AI agar rover aman |
 | **Robotika lapangan** | Rover 4WD, servo kamera dua posisi, dok pengisian | Foto feses berstandar di banyak zona dan udara 24 jam dengan satu set sensor |
-| ***Edge-Cloud* & data** | `SQLite` *offline* di rover, sinkronisasi ke *backend* `Golang`, layanan ONNX Runtime untuk BROVER Saku, PWA `Next.js` | Data tetap tersimpan saat sinyal putus; laporan dokter hewan dan arsip lintas siklus di server |
+| ***Edge-Cloud* & data** | Komputer *edge* (`Raspberry Pi 4` purwarupa awal / `Orange Pi 3B` ber-NPU acuan versi final) dengan `SQLite` *offline* di rover, sinkronisasi ke *backend* `Golang`, layanan ONNX Runtime untuk BROVER Saku, PWA `Next.js` | Inti sistem tetap berjalan dan data tersimpan saat sinyal putus; laporan dokter hewan, arsip lintas siklus, dan BROVER Saku berjalan di server *cloud* |
 
 #### B. Spesifikasi Teknis Ringkas BROVER Kandang (Versi Final)
 

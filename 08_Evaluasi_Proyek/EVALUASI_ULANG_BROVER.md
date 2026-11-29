@@ -45,6 +45,11 @@
 - Penulisan jadwal purwarupa dan tahapan proyek tidak mengeksplisitkan nama bulan kalender, melainkan memakai Bulan 1, Bulan 2, dan Bulan 3 untuk masa *bootcamp* serta nama tahap untuk Demo Day, Business Matching, dan tahap hilirisasi. Dasar durasi tetap mengacu pada Buku Pedoman hal. 4.
 - Di proposal, sensor ditulis dengan bahasa awam sesuai fungsinya, yaitu sensor suhu, kelembapan, dan sensor amonia, tanpa kode `SHT31` dan `SEN0567`. Baris 14 Gantt disamakan di concept, proposal, dan Gambar 08b menjadi kalibrasi sensor amonia.
 
+**Pembaruan kelima 29 November 2026:**
+- Rumusan masalah pada Bab 2.1 proposal dan Bab 3.3 concept ditulis langsung pada pokok pertanyaan masalah dan solusi tanpa mengulang kalimat latar belakang, mengikuti pola penulisan proposal ilmiah yang ringkas.
+- Bagian 2.2 Solusi dan Teknologi proposal serta Bab 4.5 A concept secara eksplisit menyebut arsitektur *edge-cloud* memakai komputer *edge* `Raspberry Pi 4` untuk purwarupa awal dan `Orange Pi 3B` sebagai acuan versi final.
+- Skrip `build_docx.py` menambahkan properti antipecah baris tabel agar baris tabel tidak terpotong antarhalaman; PDF tetap 14 halaman dengan Bab 2 berjumlah 972 dari batas 1.000 kata.
+
 **Putusan singkat:** dokumen inti BROVER konsisten satu sama lain. Berkas yang diperiksa: concept, README, MEMORY, aturan agent, konteks tim, peta fitur, panduan IoT, TOP5, RCA, dan seluruh diagram.
 
 Isinya sama untuk judul, empat fitur, model CV feses, dua paket langganan dan Pembelian Unit, angka BOM dan HPP, titik impas, jadwal rover, dan status TKT. Skema lama tidak lagi muncul sebagai klaim BROVER, yaitu:
