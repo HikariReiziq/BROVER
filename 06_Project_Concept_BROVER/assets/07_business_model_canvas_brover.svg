@@ -8,7 +8,7 @@
   <rect width="1600" height="940" fill="#FFFFFF"/>
 
   <text x="800" y="44" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="27" font-weight="800" fill="#0F172A">Business Model Canvas BROVER</text>
-  <text x="800" y="69" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13" fill="#475569">Baca dari kanan: untuk siapa dan nilai apa (1–2), lalu cara sampai dan menjaga pelanggan (3–4), pendapatan (5), sumber daya dan kegiatan (6–8), dan biaya (9)</text>
+  <text x="800" y="69" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13" fill="#475569">Satu produk BROVER dengan dua aliran pendapatan utama: Sewa per Siklus dan Pembelian Unit</text>
 
   
     <g filter="url(#cardShadow)">
@@ -26,28 +26,28 @@
     
 
         <circle cx="58.0" cy="160" r="4.5" fill="#0D9488"/>
-        <text x="72.0" y="164" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">PT Edura Cipta Gemilang</text>
-        <text x="72.0" y="181" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Dukungan in-kind alat &amp; rakit</text>
+        <text x="72.0" y="164" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">PT Zara Propertifarm</text>
+        <text x="72.0" y="181" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Paket bersama kandang baru</text>
         
 
         <circle cx="58.0" cy="256.4" r="4.5" fill="#0D9488"/>
-        <text x="72.0" y="260.4" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">PT Zara Propertifarm</text>
-        <text x="72.0" y="277.4" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Calon mitra bundling kandang</text>
+        <text x="72.0" y="260.4" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">PT Edura Cipta Gemilang</text>
+        <text x="72.0" y="277.4" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Dukungan in-kind alat &amp; rakit</text>
         
 
         <circle cx="58.0" cy="352.79999999999995" r="4.5" fill="#0D9488"/>
-        <text x="72.0" y="356.79999999999995" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Dokter Hewan &amp; Biologi UNJ</text>
-        <text x="72.0" y="373.79999999999995" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Validasi gejala &amp; label data</text>
+        <text x="72.0" y="356.79999999999995" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Dispernakan Kab. Bandung Barat</text>
+        <text x="72.0" y="373.79999999999995" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Uji lapangan &amp; UPT Puskeswan</text>
         
 
         <circle cx="58.0" cy="449.19999999999993" r="4.5" fill="#0D9488"/>
-        <text x="72.0" y="453.19999999999993" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Dinas Pangan &amp; Pertanian</text>
-        <text x="72.0" y="470.19999999999993" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Uji lapangan Kota Cimahi</text>
+        <text x="72.0" y="453.19999999999993" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Peternakan Broiler Mitra</text>
+        <text x="72.0" y="470.19999999999993" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Lokasi data uji &amp; uji lapangan</text>
         
 
         <circle cx="58.0" cy="545.5999999999999" r="4.5" fill="#0D9488"/>
         <text x="72.0" y="549.5999999999999" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Pemasok Lokal</text>
-        <text x="72.0" y="566.5999999999999" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Komponen &amp; server dalam negeri</text>
+        <text x="72.0" y="566.5999999999999" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Komponen &amp; jasa manufaktur RI</text>
         
 
     <g filter="url(#cardShadow)">
@@ -65,22 +65,22 @@
 
         <circle cx="366.4" cy="160" r="4.5" fill="#2563EB"/>
         <text x="380.4" y="164" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Rakit &amp; Uji Unit</text>
-        <text x="380.4" y="181" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Rover, sensor &amp; dok</text>
+        <text x="380.4" y="181" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Rover, sensor &amp; dok pengisian</text>
         
 
         <circle cx="366.4" cy="209.25" r="4.5" fill="#2563EB"/>
         <text x="380.4" y="213.25" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Latih Model AI</text>
-        <text x="380.4" y="230.25" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">CV feses dari data lokal</text>
+        <text x="380.4" y="230.25" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">CV feses dari data uji lokal</text>
         
 
         <circle cx="366.4" cy="258.5" r="4.5" fill="#2563EB"/>
         <text x="380.4" y="262.5" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Kunjungan Perawatan</text>
-        <text x="380.4" y="279.5" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Servis &amp; sanitasi unit</text>
+        <text x="380.4" y="279.5" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Servis berkala &amp; sanitasi unit</text>
         
 
         <circle cx="366.4" cy="307.75" r="4.5" fill="#2563EB"/>
-        <text x="380.4" y="311.75" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Pilot Bersama Dokter Hewan</text>
-        <text x="380.4" y="328.75" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Uji di kandang mitra</text>
+        <text x="380.4" y="311.75" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Uji Lapangan di Kandang Mitra</text>
+        <text x="380.4" y="328.75" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Validasi bersama dokter hewan</text>
         
 
     <g filter="url(#cardShadow)">
@@ -98,23 +98,23 @@
     
 
         <circle cx="366.4" cy="445.0" r="4.5" fill="#0284C7"/>
-        <text x="380.4" y="449.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Tim ITS &amp; Dokter Hewan UNJ</text>
-        <text x="380.4" y="466.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">4 TI + 1 dokter hewan</text>
+        <text x="380.4" y="449.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Tim Multidisiplin</text>
+        <text x="380.4" y="466.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">TI, teknisi IoT &amp; dokter hewan</text>
         
 
         <circle cx="366.4" cy="494.25" r="4.5" fill="#0284C7"/>
-        <text x="380.4" y="498.25" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Model AI &amp; Data Uji Lokal</text>
-        <text x="380.4" y="515.25" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Berlabel dokter hewan</text>
+        <text x="380.4" y="498.25" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Armada Unit Rover</text>
+        <text x="380.4" y="515.25" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Modal skema sewa per kandang</text>
         
 
         <circle cx="366.4" cy="543.5" r="4.5" fill="#0284C7"/>
-        <text x="380.4" y="547.5" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Armada Unit Rover</text>
-        <text x="380.4" y="564.5" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Modal paket langganan</text>
+        <text x="380.4" y="547.5" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Model AI &amp; Data Lokal</text>
+        <text x="380.4" y="564.5" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Apache-2.0 &amp; foto berlabel drh.</text>
         
 
         <circle cx="366.4" cy="592.75" r="4.5" fill="#0284C7"/>
         <text x="380.4" y="596.75" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">HKI</text>
-        <text x="380.4" y="613.75" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Hak cipta software &amp; desain</text>
+        <text x="380.4" y="613.75" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Hak cipta software &amp; desain PCB</text>
         
 
     <g filter="url(#cardShadow)">
@@ -131,28 +131,28 @@
     
 
         <circle cx="674.8" cy="160" r="4.5" fill="#D97706"/>
-        <text x="688.8" y="164" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Udara Terpantau 24 Jam</text>
-        <text x="688.8" y="181" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Dibanding standar umur Cobb/Ross</text>
+        <text x="688.8" y="164" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Monitoring Kondisi Kandang 24 Jam</text>
+        <text x="688.8" y="181" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Suhu, kelembapan &amp; amonia vs Cobb/Ross</text>
         
 
         <circle cx="674.8" cy="256.4" r="4.5" fill="#D97706"/>
-        <text x="688.8" y="260.4" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Feses Dicek Terjadwal</text>
-        <text x="688.8" y="277.4" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Foto seragam, ditandai AI</text>
+        <text x="688.8" y="260.4" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Jalan Tanpa Internet</text>
+        <text x="688.8" y="277.4" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Data tersimpan &amp; diproses di rover</text>
         
 
         <circle cx="674.8" cy="352.79999999999995" r="4.5" fill="#D97706"/>
-        <text x="688.8" y="356.79999999999995" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Bukti Terstruktur ke Dokter Hewan</text>
-        <text x="688.8" y="373.79999999999995" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Laporan 1 klik: foto &amp; grafik</text>
+        <text x="688.8" y="356.79999999999995" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Feses Dicek Terjadwal</text>
+        <text x="688.8" y="373.79999999999995" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Foto seragam yang ditandai AI</text>
         
 
         <circle cx="674.8" cy="449.19999999999993" r="4.5" fill="#D97706"/>
-        <text x="688.8" y="453.19999999999993" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Tetap Jalan Tanpa Internet</text>
-        <text x="688.8" y="470.19999999999993" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Data tersimpan di rover</text>
+        <text x="688.8" y="453.19999999999993" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Bayar Setelah Panen</text>
+        <text x="688.8" y="470.19999999999993" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Ikut RHPP; perawatan ditanggung sewa</text>
         
 
         <circle cx="674.8" cy="545.5999999999999" r="4.5" fill="#D97706"/>
-        <text x="688.8" y="549.5999999999999" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Bayar Setelah Panen</text>
-        <text x="688.8" y="566.5999999999999" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Rp75 rb atau Rp750 rb/siklus</text>
+        <text x="688.8" y="549.5999999999999" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Lapor ke Dokter Hewan</text>
+        <text x="688.8" y="566.5999999999999" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Bukti foto &amp; grafik dalam satu klik</text>
         
 
     <g filter="url(#cardShadow)">
@@ -169,17 +169,17 @@
 
         <circle cx="983.1999999999999" cy="160" r="4.5" fill="#7C3AED"/>
         <text x="997.1999999999999" y="164" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Pendampingan Pasang</text>
-        <text x="997.1999999999999" y="181" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Pasang dok &amp; latih ABK</text>
+        <text x="997.1999999999999" y="181" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Pasang dok &amp; latih ABK di lokasi</text>
         
 
         <circle cx="983.1999999999999" cy="225.66666666666669" r="4.5" fill="#7C3AED"/>
-        <text x="997.1999999999999" y="229.66666666666669" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Notifikasi &amp; WhatsApp</text>
+        <text x="997.1999999999999" y="229.66666666666669" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Notifikasi WhatsApp</text>
         <text x="997.1999999999999" y="246.66666666666669" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Pengingat putaran &amp; peringatan</text>
         
 
         <circle cx="983.1999999999999" cy="291.33333333333337" r="4.5" fill="#7C3AED"/>
-        <text x="997.1999999999999" y="295.33333333333337" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Kunjungan per Siklus</text>
-        <text x="997.1999999999999" y="312.33333333333337" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Laporan hasil agar kontrak lanjut</text>
+        <text x="997.1999999999999" y="295.33333333333337" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Perawatan &amp; Laporan Siklus</text>
+        <text x="997.1999999999999" y="312.33333333333337" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Kunjungan rutin agar sewa berlanjut</text>
         
 
     <g filter="url(#cardShadow)">
@@ -198,8 +198,8 @@
     
 
         <circle cx="983.1999999999999" cy="445.0" r="4.5" fill="#6366F1"/>
-        <text x="997.1999999999999" y="449.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Dinas Pangan &amp; Pertanian</text>
-        <text x="997.1999999999999" y="466.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Demo &amp; uji lapangan</text>
+        <text x="997.1999999999999" y="449.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Dispernakan Kab. Bandung Barat</text>
+        <text x="997.1999999999999" y="466.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Demo &amp; uji lapangan Puskeswan</text>
         
 
         <circle cx="983.1999999999999" cy="510.66666666666663" r="4.5" fill="#6366F1"/>
@@ -208,8 +208,8 @@
         
 
         <circle cx="983.1999999999999" cy="576.3333333333333" r="4.5" fill="#6366F1"/>
-        <text x="997.1999999999999" y="580.3333333333333" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">TSO, Poultry Shop, Koperasi</text>
-        <text x="997.1999999999999" y="597.3333333333333" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Dekat peternak sehari-hari</text>
+        <text x="997.1999999999999" y="580.3333333333333" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">TSO &amp; Poultry Shop</text>
+        <text x="997.1999999999999" y="597.3333333333333" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Kanal dekat peternak sehari-hari</text>
         
 
     <g filter="url(#cardShadow)">
@@ -228,18 +228,13 @@
     
 
         <circle cx="1291.6" cy="160" r="4.5" fill="#059669"/>
-        <text x="1305.6" y="164" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Peternak Kecil</text>
-        <text x="1305.6" y="181" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">3.000–5.000 ekor → BROVER Saku</text>
+        <text x="1305.6" y="164" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Peternak Menengah–Besar</text>
+        <text x="1305.6" y="181" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Mulai 10.000 ekor · Sewa / Beli Unit</text>
         
 
-        <circle cx="1291.6" cy="320.66666666666663" r="4.5" fill="#059669"/>
-        <text x="1305.6" y="324.66666666666663" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Peternak Menengah–Besar</text>
-        <text x="1305.6" y="341.66666666666663" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">≥10.000 ekor → BROVER Kandang</text>
-        
-
-        <circle cx="1291.6" cy="481.33333333333326" r="4.5" fill="#059669"/>
-        <text x="1305.6" y="485.33333333333326" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Pembangun Kandang (B2B)</text>
-        <text x="1305.6" y="502.33333333333326" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">PT Zara/KANOPIS → Pembelian Unit</text>
+        <circle cx="1291.6" cy="401.0" r="4.5" fill="#059669"/>
+        <text x="1305.6" y="405.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Pembangun Kandang</text>
+        <text x="1305.6" y="422.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">PT Zara / KANOPIS · Pembelian Unit</text>
         
 
     <g filter="url(#cardShadow)">
@@ -259,17 +254,17 @@
 
         <circle cx="58" cy="730" r="4.5" fill="#E11D48"/>
         <text x="72" y="734" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Modal Unit: HPP Rp8,18 jt eceran · Rp6,71 jt grosir</text>
-        <text x="72" y="751" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Investasi per rover, kembali dalam 9,7–13,5 siklus</text>
+        <text x="72" y="751" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Umur ekonomis 4 tahun; balik modal sewa 9,7–13,4 siklus</text>
         
 
         <circle cx="58" cy="778.0" r="4.5" fill="#E11D48"/>
-        <text x="72" y="782.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Biaya Variabel: Rp54.600–120.500 per unit per siklus</text>
-        <text x="72" y="799.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Naik setiap unit bertambah: kunjungan teknisi, BBM, cadangan sensor</text>
+        <text x="72" y="782.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Biaya Variabel: Rp53.400–118.000 per unit per siklus</text>
+        <text x="72" y="799.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Teknisi 2–4 jam (UMK KBB Rp23.033/jam), BBM, cadangan sensor</text>
         
 
         <circle cx="58" cy="826.0" r="4.5" fill="#E11D48"/>
-        <text x="72" y="830.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Biaya Tetap: server Rp139 rb per bulan</text>
-        <text x="72" y="847.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Dibayar berapa pun jumlah unit; teknisi tetap saat 10–15 unit</text>
+        <text x="72" y="830.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Biaya Tetap: server Rp139 rb/bulan (Rp49,48 jt/thn saat 10–15 unit)</text>
+        <text x="72" y="847.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Mulai 10–15 unit aktif usaha menggaji 1 teknisi penuh waktu</text>
         
 
     <g filter="url(#cardShadow)">
@@ -288,20 +283,15 @@
     
 
         <circle cx="829.0" cy="730" r="4.5" fill="#059669"/>
-        <text x="843.0" y="734" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">BROVER Saku: Rp75.000 per siklus</text>
-        <text x="843.0" y="751" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Foto HP, tanpa perangkat, dibayar setelah panen</text>
+        <text x="843.0" y="734" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Sewa per Siklus: Rp750.000/siklus per kandang</text>
+        <text x="843.0" y="751" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Min. 6 siklus, bayar setelah panen, perawatan tim · margin kontribusi 81–92%</text>
         
 
-        <circle cx="829.0" cy="778.0" r="4.5" fill="#059669"/>
-        <text x="843.0" y="782.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">BROVER Kandang: Rp750.000 per siklus</text>
-        <text x="843.0" y="799.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Rover per kandang, kontrak minimal 6 siklus</text>
-        
-
-        <circle cx="829.0" cy="826.0" r="4.5" fill="#059669"/>
-        <text x="843.0" y="830.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Pembelian Unit: Rp11,5 juta</text>
-        <text x="843.0" y="847.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Termasuk cloud 6 siklus, lalu opsional Rp75 rb/siklus</text>
+        <circle cx="829.0" cy="802.0" r="4.5" fill="#059669"/>
+        <text x="843.0" y="806.0" font-family="'Montserrat', sans-serif" font-size="11.9" font-weight="700" fill="#0F172A">Pembelian Unit: Rp11,5 juta per unit</text>
+        <text x="843.0" y="823.0" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#475569">Kepemilikan penuh, garansi 1 tahun, opsi KUR · margin kotor 19–39%</text>
         
 
   <rect x="36" y="892" width="1528" height="34" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="800" y="913.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kerangka: Osterwalder &amp; Pigneur (2010)  |  Sumber angka: BPS 2025, paparan mitra, riset harga 29 November 2026, concept Bab 9.2</text>
+  <text x="800" y="913.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kerangka: Osterwalder &amp; Pigneur (2010)  |  Sumber: BPS 2025, BPS Jabar 2024, paparan mitra, UMK KBB 2026, riset harga 30 November 2026</text>
 </svg>

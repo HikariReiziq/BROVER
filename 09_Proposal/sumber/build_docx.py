@@ -31,8 +31,8 @@ TITLE = ("BROVER: Sistem Inspeksi Multisensor Berbasis AI dan Edge-Cloud untuk S
 CHALLENGE = "D-FARM UNJ: Smart Poultry Production"
 TEAM = "Tim Asprak"
 LEADER = "M. Hikari Reiziq Rakhmadinta"
-MEMBERS = [("Ahmad Syauqi Reza", "Mahasiswa ITS"), ("Arya Bisma Putra Refman", "Mahasiswa ITS"),
-           ("Aditya Reza Daffansyah", "Mahasiswa ITS"), ("Dr. drh. Atin Supiyani, M.Si.", "Dosen UNJ")]
+MEMBERS = [("Dr. drh. Atin Supiyani, M.Si.", "Dosen UNJ"), ("Ahmad Syauqi Reza", "Mahasiswa ITS"),
+           ("Arya Bisma Putra Refman", "Mahasiswa ITS"), ("Aditya Reza Daffansyah", "Mahasiswa ITS")]
 INSTITUTION = "Institut Teknologi Sepuluh Nopember dan Universitas Negeri Jakarta"
 
 

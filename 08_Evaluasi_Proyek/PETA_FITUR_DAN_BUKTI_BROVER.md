@@ -1,7 +1,7 @@
 # Peta Fitur dan Bukti BROVER
 
 - **Untuk:** Tim Asprak, sebagai pegangan menyusun ulang `PROJECT_CONCEPT_BROVER.md` dan membangun prototipe.
-- **Tanggal:** 28 November 2026.
+- **Tanggal:** 28 November 2026, diperbarui 30 November 2026.
 - **Judul proyek, tidak berubah:** BROVER: Sistem Inspeksi Multisensor Berbasis AI dan Edge-Cloud untuk Skrining Gejala Penyakit serta Pemantauan Mikroklimat Kandang Ayam Broiler.
 - **Isi dokumen:**
   1. keputusan tim;
@@ -23,11 +23,11 @@
 
 ---
 
-## 1. Keputusan Tim per 28 November 2026
+## 1. Keputusan Tim per 28 November 2026, Diperbarui 30 November 2026
 
 1. **Judul tetap.** Frasa *Skrining Gejala Penyakit* dipertahankan, karena BROVER bukan alat diagnosis.
 2. **AI hanya satu:** CV feses, yaitu Model #1.
-3. **Dihapus:** AI audio, CV fisik dan perilaku ayam, deteksi bangkai, serta sensor CO2 pada MVP.
+3. **Dihapus:** AI audio, CV fisik dan perilaku ayam, deteksi bangkai, sensor CO2 pada MVP, serta paket BROVER Saku dan penamaan paket BROVER Kandang sejak 30 November 2026.
 4. **SHT31 dan SEN0567 tetap di rover** dan mencatat 24 jam. Node sensor tetap tidak dipakai.
 5. **Pencatatan 24 jam:** sensor mencatat suhu, kelembapan, dan amonia setiap menit tanpa henti. Saat rover parkir di dok, yaitu malam hari, di antara putaran, dan hari ke-0 sampai 6, data menjadi garis dasar dok atau mode stasiun.
 6. **Amonia disajikan sebagai tren** terhadap garis dasar per zona dan per jam yang sama. SEN0567 dikalibrasi terhadap alat acuan saat pilot.
@@ -35,28 +35,26 @@
    - **Kamera:** kamera USB IMX291 dipasang pada servo tahan air DS3218 dengan dua posisi:
      - posisi depan sekitar 0 sampai 15 derajat untuk tampilan FPV saat operator menyetir, dan kelak untuk CV navigasi;
      - posisi bawah sekitar 45 derajat untuk foto feses.
-   - **Dua peran foto HP:** cadangan saat rover tidak bisa masuk pada paket BROVER Kandang, dan jalur utama pada paket BROVER Saku.
+   - **Peran foto HP:** cadangan lokal saat rover tidak bisa masuk ke lorong kandang, dikirim lewat Wi-Fi lokal ke komputer *edge* rover.
 8. **Jadwal putaran diatur peternak**, dengan jadwal bawaan dari tim dan kriteria berhenti. Bawaannya 3 putaran foto feses per hari, yaitu pagi, siang, dan sore, setelah masa *brooding*, dengan notifikasi ke HP ABK. Nilai bawaan dan dasarnya ada di concept Fitur 1. Rover tidak berkeliling terus-menerus.
-9. **Kamera termal** hanya untuk riset lanjutan.
+9. **Kamera termal** hanya untuk riset lanjutan, sejalan dengan masukan wawancara awal Ibu Nirowati dari Dispernakan Kabupaten Bandung Barat serta bukti awal dari [Giloh dkk. 2012](https://doi.org/10.3382/ps.2011-01497) dan [Bloch dkk. 2020](https://doi.org/10.1016/j.biosystemseng.2019.08.011).
 10. **Kasus Hari Farm**, yang merupakan peternakan ayam petelur, diganti dengan sumber broiler.
-11. **Sinkronisasi dokumen dikerjakan pada 28 November 2026.**
-    - Concept, README, dan MEMORY repo mengikuti dokumen ini.
+11. **Sinkronisasi dokumen dikerjakan pada 28 November 2026 dan diperbarui 30 November 2026.**
+    - Concept, proposal, README, diagram, dan MEMORY repo mengikuti keputusan terbaru.
     - Status setiap butir Bab 7 dicatat di `EVALUASI_ULANG_BROVER.md`.
-12. **Dua paket langganan:**
-    - **BROVER Saku** untuk peternak kecil, Rp75.000 per siklus. Isinya CV feses lewat foto HP dan semua fitur dasbor kecuali data sensor.
-    - **BROVER Kandang** untuk peternak menengah dan besar, Rp750.000 per siklus dengan kontrak minimal 6 siklus. Isinya rover lengkap per kandang, dan tersedia juga opsi Pembelian Unit Rp11,5 juta.
-    - Tagihan per siklus dipilih karena RHPP kemitraan terbit 3 sampai 7 hari setelah panen.
-    - Rincian dan titik impasnya ada di concept Bab 9.2.
-13. **Jalur inferensi:**
-    - BROVER Kandang memproses foto di komputer *edge* ber-NPU.
-    - BROVER Saku memproses foto HP di server pusat. Foto diantre saat *offline*.
-    - Jalur Saku dibangun setelah inferensi rover berjalan.
+12. **Satu produk terpadu dengan dua aliran pendapatan utama:**
+    - **Sewa per Siklus** untuk peternak broiler skala menengah dan besar mulai 10.000 ekor, Rp750.000 per siklus per kandang dengan kontrak minimal 6 siklus, dibayar setelah panen, serta perawatan dan penggantian sensor ditanggung tim.
+    - **Pembelian Unit** Rp11,5 juta per unit untuk peternak menengah ke atas yang memilih memiliki perangkat dan pembangun kandang seperti PT Zara, lengkap dengan garansi 1 tahun serta opsi KUR.
+    - Tagihan sewa per siklus dipilih karena RHPP kemitraan terbit 3 sampai 7 hari setelah panen.
+    - Rincian biaya berbasis UMK Kabupaten Bandung Barat 2026, titik impas, dan simulasi ROI hipotesis uji lapangan ada di concept Bab 9.2.
+13. **Jalur inferensi tunggal:**
+    - Seluruh foto rover dan foto HP cadangan diproses di komputer *edge* ber-NPU milik rover secara lokal.
+    - Jalur server ONNX Runtime untuk paket BROVER Saku dihapus agar tim fokus pada satu jalur inferensi yang kuat.
     - Inferensi langsung di HP menjadi riset lanjutan.
-14. **Model yang sama untuk rover dan HP, rover dulu:**
-    - Detektor Apache-2.0 diekspor ke INT8 untuk NPU dan ONNX FP32.
-    - Data uji lokal memuat foto rover dan foto HP berpasangan.
-    - BROVER Saku baru dijual setelah akurasi pada foto HP diukur dan model disesuaikan.
-15. **Otomatisasi rover tetap riset lanjutan P2.** Prototipe dikendalikan manual.
+14. **Model tunggal untuk kamera rover dan foto HP cadangan:**
+    - Detektor Apache-2.0 dilatih untuk foto kamera rover dan diekspor ke INT8 untuk NPU komputer *edge*.
+    - Data uji lokal memuat foto rover dan foto HP cadangan berpasangan agar kinerja kedua sumber foto dapat dibandingkan secara terbuka.
+15. **Otomatisasi rover tetap riset lanjutan P2.** Prototipe dikendalikan manual lewat web nirkabel lokal.
 
 ---
 
@@ -64,7 +62,7 @@
 
 | Fitur | Masalah yang Dijawab | Alat Utama | Jenis |
 | :--- | :--- | :--- | :--- |
-| F1 Rover Inspeksi dan Foto HP | Foto feses yang seragam di titik zona yang sama setiap hari | Rover dengan kamera IMX291 pada servo DS3218 dua posisi, lampu LED, dan dok di dalam kandang. Aplikasi web untuk unggah foto HP, yang menjadi jalur utama paket BROVER Saku. | Platform |
+| F1 Rover Inspeksi dan Foto HP | Foto feses yang seragam di titik zona yang sama setiap hari | Rover dengan kamera IMX291 pada servo DS3218 dua posisi, lampu LED, dan dok di dalam kandang. Aplikasi web untuk unggah foto HP sebagai cadangan lokal saat rover tidak bisa masuk. | Platform |
 | F2 Sensor Mikroklimat di Rover | Cekaman panas dan faktor pemicu penyakit pernapasan, yaitu amonia dan kelembapan | SHT31 dan SEN0567 di rover, mencatat 24 jam, termasuk saat parkir di dok | Aturan standar umur Cobb dan Ross |
 | F3 CV Feses | Skrining tanda penyakit pencernaan pada feses | Komputer *edge* ber-NPU dengan detektor INT8 | **AI** |
 | F4 Dasbor | Menyatukan semua data menjadi daftar tindakan dan laporan ke dokter hewan | Aplikasi web dan server cloud | Aturan dan tampilan |
@@ -72,7 +70,7 @@
 **Alur kerja harian:**
 1. **Di luar jam putaran,** rover parkir di dok di dalam kandang dan mencatat suhu, kelembapan, dan tren amonia setiap menit. Pada hari ke-0 sampai 6, rover hanya berada di dok.
 2. **Pagi, siang, dan sore,** operator menerima notifikasi lalu menjalankan rover ke titik zona tetap. Di setiap titik, rover berhenti, menyalakan lampu, lalu memotret feses; sensor tetap mencatat sepanjang jalan. Saat rover tidak bisa masuk, ABK memotret dengan HP.
-3. **Komputer *edge* ber-NPU** menjalankan CV feses. Pada paket BROVER Saku, foto HP diproses di server pusat dengan model yang sama. Feses yang tampak abnormal masuk daftar triase.
+3. **Komputer *edge* ber-NPU** menjalankan CV feses untuk foto rover maupun foto HP cadangan secara lokal. Feses yang tampak abnormal masuk daftar triase.
 4. **ABK mengisi catatan harian:** ayam mati dan afkir, pakan terpakai, angka meteran air, dan ceklis gejala pernapasan seperti ngorok atau bersin.
 5. **Dasbor** menampilkan status per parameter, tren harian, dan daftar triase dengan 3 tombol: *Akan Saya Cek*, *Terlihat Normal*, dan *Laporkan ke Dokter Hewan*.
 6. **Laporan 1-klik** mengirim bukti foto, grafik lingkungan, dan catatan harian ke dokter hewan. Diagnosis tetap dilakukan dokter hewan.
@@ -90,7 +88,7 @@
   2. Di setiap titik zona, rover berhenti, mencatat mikroklimat zona untuk F2, dan menyalakan LED 5000K. Lalu servo memiringkan kamera ke posisi bawah sekitar 45 derajat untuk memotret sekam. Selama berjalan, kamera berada di posisi depan sekitar 0 sampai 15 derajat untuk tampilan FPV operator.
   3. Foto langsung diproses F3 di komputer *edge*.
   4. Selesai putaran, rover kembali ke dok di dalam kandang untuk diisi daya sambil sensor tetap mencatat.
-  5. Bila rover tidak bisa masuk, ABK mengunggah foto HP lewat aplikasi web yang sama. Foto itu dikirim lewat Wi-Fi lokal ke komputer *edge*. Pada paket BROVER Saku, foto HP adalah jalur utama dan diproses di server pusat.
+  5. Bila rover tidak bisa masuk, ABK mengunggah foto HP lewat aplikasi web yang sama. Foto itu dikirim lewat Wi-Fi lokal ke komputer *edge* rover untuk diproses dengan model yang sama.
 - **Alat dan harga eceran dari BOM concept:**
   - komputer *edge* ber-NPU dengan acuan harga Orange Pi 3B, Rp1.950.000;
   - kamera IMX291, Rp550.000;
@@ -125,7 +123,7 @@
   - Kamera hanya merekam area lantai di sepanjang jalur rover.
   - Operator harus menyetir selama sesi.
   - Belum ada uji robot di closed house tropis Indonesia.
-  - Juri bisa bertanya kenapa tidak cukup memakai HP. Jawabannya: sudut, lampu, dan titik zona yang seragam membuat masukan model konsisten. Untuk peternak kecil yang tidak membutuhkan rover, tersedia paket BROVER Saku berbasis foto HP.
+  - Juri bisa bertanya kenapa tidak cukup memakai HP. Jawabannya: sudut, lampu, dan titik zona yang seragam membuat masukan model konsisten, sekaligus mencatat mikroklimat lantai kandang 24 jam. Foto HP tetap disediakan sebagai cadangan lokal bila lorong kandang sementara tidak bisa dilewati rover.
 - **Pekerjaan tim:**
   - pasang bumper depan lunak;
   - ubah aturan sensor jarak dari berhenti total menjadi memperlambat laju;
@@ -214,8 +212,8 @@
 - **Masalah yang dijawab:** menurut panduan Cobb 2021, *perubahan mendadak tampilan feses* adalah salah satu tanda penyakit yang harus dikenali pekerja kandang. Grafik klinis broiler Medion yang dikutip concept menempatkan koksidiosis di peringkat tiga.
 - **Fungsi:** menandai feses yang tampak abnormal sebagai kandidat untuk dicek. Keluarannya berbunyi *pola feses mirip koksidiosis, perlu konfirmasi dokter hewan*, bukan *ayam terkena koksidiosis*.
 - **Cara kerja:**
-  1. Pada paket BROVER Kandang, foto rover dan foto HP cadangan masuk ke komputer *edge* lewat Wi-Fi lokal. Pada paket BROVER Saku, foto HP diantre di aplikasi saat *offline*, lalu diproses di server pusat dengan ONNX Runtime CPU.
-  2. Detektor menandai area feses beserta kelas dan tingkat keyakinannya. Model dilatih untuk foto rover terlebih dahulu, lalu diekspor ke INT8 untuk NPU komputer *edge* dan ONNX FP32 untuk server.
+  1. Foto rover dan foto HP cadangan masuk ke komputer *edge* lewat Wi-Fi lokal tanpa bergantung pada sinyal internet kandang.
+  2. Detektor menandai area feses beserta kelas dan tingkat keyakinannya. Model dilatih untuk foto rover terlebih dahulu, lalu diekspor ke INT8 untuk NPU komputer *edge*.
   3. Temuan masuk daftar triase F4.
   4. ABK memilih satu dari tiga tombol. Pilihan *Terlihat Normal* menjadi data latih perbaikan.
 
@@ -249,7 +247,7 @@
   - Koinfeksi hanya bisa dipilah lewat laboratorium.
 - **Pekerjaan tim:**
   - kumpulkan data uji lokal bersama Dr. drh. Atin;
-  - kumpulkan foto rover dan foto HP berpasangan dari titik feses yang sama, lalu bandingkan akurasinya. BROVER Saku baru dijual setelah akurasi foto HP diukur dan model disesuaikan;
+  - kumpulkan foto rover dan foto HP cadangan berpasangan dari titik feses yang sama, lalu bandingkan akurasinya per sumber foto agar kinerja cadangan terukur secara terbuka;
   - pilih detektor Apache-2.0;
   - pakai ulang audit dataset dan pipeline dari TA di `Proposal TA/`.
 
@@ -425,7 +423,7 @@
 | 3 | Ganti kasus Hari Farm dengan Hartady 2026 dan Sunandar 2024 | Concept Bab 3.1 | P0 | Semua kasus latar belakang berasal dari broiler |
 | 4 | Tulis kalimat pembuka Ringkasan dari Bab 5 dokumen ini | Concept Ringkasan dan Bab 4 | P0 | Hubungan dengan penyakit pernapasan terlihat sejak kalimat pertama |
 | 5 | Koreksi tabel dataset: Zenodo 5801834 tanpa label YOLO, serta hapus dataset audio, fisik, dan bangkai | Concept Bab 11A, panduan IoT Tahap 2 dan 3 | P0 | Setiap dataset sesuai fitur yang tersisa |
-| 6 | Tambah unggah foto HP ke Fitur 1 dan tech stack, sebagai cadangan paket BROVER Kandang dan jalur utama paket BROVER Saku | Concept Bab 4.1 dan 5 | P0 | Kedua peran foto HP dan jalur server Saku tertulis |
+| 6 | Tambah unggah foto HP ke Fitur 1 dan tech stack sebagai cadangan lokal yang diproses di komputer *edge* rover | Concept Bab 4.1 dan 5 | P0 | Peran foto HP cadangan dan jalur inferensi *edge* tunggal tertulis |
 | 7 | Pasang dudukan sensor, uji kelengkapan data 24 jam, dan kalibrasi SEN0567 saat pilot | Prototipe | P1 | Ambang 10 dan 25 ppm bisa dipakai |
 | 8 | Kumpulkan data uji lokal feses broiler di atas sekam | Model #1 | P1 | Ada data uji dengan label yang divalidasi dokter hewan |
 | 9 | Panel tren deplesi, pakan, dan air, ceklis gejala pernapasan, dan catatan vaksin | Dasbor | P1 | Peringatan teruji |
@@ -433,9 +431,9 @@
 | 11 | Validasi tabel Ross 308 terhadap dokumen resmi Aviagen | Concept Bab 4.2 | P1 | Setiap angka bertanda halaman sumber |
 | 12 | Modul CO2 untuk kandang berpemanas gas | Riset lanjutan | P2 | Uji pada masa *brooding* |
 | 13 | Riset mikrofon tetap, termasuk kolaborasi data dengan penulis UGM | Riset lanjutan | P2 | Rekaman berlabel dokter hewan |
-| 14 | Riset kamera termal untuk *heatmap* suhu permukaan kelompok ayam | Riset lanjutan | P2 | Uji kamera termal murah di kandang |
+| 14 | Riset kamera termal untuk *heatmap* suhu permukaan kelompok ayam, menindaklanjuti masukan Ibu Nirowati serta studi [Giloh dkk. 2012](https://doi.org/10.3382/ps.2011-01497) dan [Bloch dkk. 2020](https://doi.org/10.1016/j.biosystemseng.2019.08.011) | Riset lanjutan | P2 | Uji kamera termal murah di kandang dengan kajian trade-off biaya BOM |
 | 15 | Otomatisasi rover. Pertama, CV navigasi untuk berhenti, melambat, dan berbelok dengan data deteksi ayam seperti [PIO](https://zenodo.org/records/16686320), [YOLOv5-CBAM broiler di atas sekam](https://doi.org/10.1016/j.aiia.2023.08.002), dan Big Broiler. Kedua, penjadwalan otomatis berupa putaran ketiga dan putaran khusus saat THI atau amonia di dok melewati ambang. Rujukan: [PoultryBot 2018](https://doi.org/10.1016/j.biosystemseng.2018.07.015), Marin 2024, dan Octopus XO. | Rover | P2 | Uji navigasi otomatis dan respons ayam |
-| 16 | Ganti skema All-In dan proyeksi ROI dengan paket BROVER Saku dan BROVER Kandang, titik impas per paket, lama balik modal rover, dan protokol pemindahan unit | Concept Bab 9, BMC, diagram 07 dan 09 | P0 | Harga, titik impas, dan protokol tertulis dengan sumber atau label asumsi |
+| 16 | Sederhanakan model bisnis menjadi satu produk BROVER dengan 2 segmen dan 2 aliran pendapatan, yaitu Sewa per Siklus Rp750.000 dan Pembelian Unit Rp11,5 juta, titik impas, simulasi ROI hipotesis uji lapangan, biaya berbasis UMK Kabupaten Bandung Barat 2026, lama balik modal rover, dan protokol pemindahan unit | Concept Bab 9, BMC, diagram 07 dan 09 | P0 | Harga, margin, titik impas, dan protokol tertulis dengan sumber atau label asumsi |
 
 ---
 
@@ -528,12 +526,15 @@ Setiap tautan diuji dua kali dengan permintaan HTTP nyata. Untuk DOI, judul juga
 | 79 | [PIO](https://zenodo.org/records/16686320) | 200 | 200 | API Zenodo: 1.435 citra, 327.289 instans, CC BY 4.0. Dipakai untuk riset navigasi, bukan penyakit. |
 | 80 | [YOLOv5-CBAM broiler di atas sekam](https://doi.org/10.1016/j.aiia.2023.08.002) | 200 | 200 | Crossref judul cocok: deteksi broiler di lantai sekam dengan YOLOv5-CBAM, Guo dkk. 2023, CC BY-NC-ND 4.0. |
 | 81 | [PoultryBot 2018](https://doi.org/10.1016/j.biosystemseng.2018.07.015) | 200 | 200 | Crossref judul cocok: evaluasi PoultryBot, platform robot mobil otonom untuk kandang unggas, Vroegindeweij dkk. 2018. |
+| 82 | [Giloh dkk. 2012](https://doi.org/10.3382/ps.2011-01497) | 200 | 200 | Crossref judul cocok: suhu permukaan kulit broiler berkorelasi dengan suhu inti tubuh dan status termoregulasi, Poult Sci 2012. |
+| 83 | [Bloch dkk. 2020](https://doi.org/10.1016/j.biosystemseng.2019.08.011) | 200 | 200 | Crossref judul cocok: pengukuran suhu broiler otomatis dengan kamera termal, Biosyst Eng 2020. |
 
 ### 8.2 Ringkasan Hasil Dua Kali Pengecekan
 
-- **Jumlah tautan unik di dokumen:** 81.
-- **Uji pertama:** kode 200 sebanyak 67, kode 403 sebanyak 14.
-- **Uji ulang kedua:** kode 200 sebanyak 66, kode 403 sebanyak 15.
+- **Jumlah tautan unik di dokumen:** 83.
+- **Uji pertama:** kode 200 sebanyak 69, kode 403 sebanyak 14.
+- **Uji ulang kedua:** kode 200 sebanyak 68, kode 403 sebanyak 15.
 - **Tautan nomor 79 sampai 81** ditambahkan pada 28 November 2026 malam, mengikuti keputusan otomatisasi rover. Ketiganya diuji dua kali dan sama-sama berkode 200.
+- **Tautan nomor 82 dan 83** ditambahkan pada 30 November 2026 sebagai rujukan riset lanjutan kamera termal setelah wawancara awal Ibu Nirowati, dan diverifikasi di Crossref serta diuji dua kali.
 - **Tautan yang kodenya berubah antarpengujian, merujuk nomor di tabel 8.1:** nomor 25 dari kode 200 ke 403. Perubahan ini berasal dari pembatasan bot yang tidak konsisten, bukan perubahan isi.
 - **Penolakan bot:** semua tautan DOI berkode 403 atau 202 sudah dicocokkan judulnya di registri Crossref. Laman non-DOI berkode 403 dicatat apa adanya dan tidak dipakai sebagai satu-satunya bukti klaim.

@@ -321,8 +321,8 @@ def build_svg() -> str:
     # Sensor rows in Zone 1
     sensor_specs = [
         (296, "Kamera IMX291 + Servo", "Depan: FPV | Bawah 45°: foto feses", icon_camera, "#99F6E4", "#CCFBF1", "#0F766E"),
-        (386, "Sensor Udara 24 Jam", "Suhu, RH & tren NH₃ di dok + per zona", icon_thermo_air, "#99F6E4", "#CCFBF1", "#0F766E"),
-        (476, "BROVER Saku: Foto HP", "Peternak kecil memotret feses di HP", icon_camera, "#FCD34D", "#FEF3C7", "#B45309"),
+        (386, "Sensor Kondisi Kandang 24 Jam", "Suhu, RH & tren NH₃ di dok + per zona", icon_thermo_air, "#99F6E4", "#CCFBF1", "#0F766E"),
+        (476, "Foto Ponsel Cadangan", "Via Wi-Fi lokal bila lorong terhalang", icon_camera, "#FCD34D", "#FEF3C7", "#B45309"),
     ]
     sensor_cards_svg = []
     for sy, stitle, sdesc, sicon_fn, sstroke, sfill, scol in sensor_specs:
@@ -336,7 +336,7 @@ def build_svg() -> str:
 
     # Dashboard 4 panels in Zone 3
     panel_specs = [
-        (296, "1. Udara vs Umur Ayam", "Normal, Waspada, atau Bahaya", "vs Cobb/Ross + THI & tren NH₃", icon_gauge),
+        (296, "1. Kondisi Kandang vs Umur", "Normal, Waspada, atau Bahaya", "vs Cobb/Ross + THI & tren NH₃", icon_gauge),
         (416, "2. Triase 3 Tombol", "Feses abnormal & ceklis gejala", "Akan Dicek / Normal / Lapor", icon_alert_scan),
         (536, "3. Tren Harian ABK", "Deplesi, pakan, air & vaksin", "peringatan saat berubah tajam", icon_clipboard),
         (656, "4. Jadwal & Notifikasi", "Jadwal putaran diatur peternak", "& Laporan 1-Klik dokter hewan", icon_map_control),
@@ -355,7 +355,7 @@ def build_svg() -> str:
     # Tech stack footer pills (Opsi 1: subtle badges at bottom of each zone)
     z1_pills = pill_row(z1_in_x, 798, ["RPi 4 / Komputer Edge", "ESP32", "SHT31 & SEN0567"],
                         bg="#FFFFFF", fg="#0F766E", border="#5EEAD4", font_size=9.8, mono=True, gap=6)
-    z2_pills = pill_row(z2_in_x, 798, ["Golang", "PostgreSQL", "ONNX Runtime"],
+    z2_pills = pill_row(z2_in_x, 798, ["Golang", "PostgreSQL", "BMKG + Open-Meteo"],
                         bg="#FFFFFF", fg="#1D4ED8", border="#93C5FD", font_size=9.5, mono=True, gap=5.5)
     z3_pills = pill_row(z3_in_x, 798, ["Next.js PWA", "Cobb 500 & Ross 308"],
                         bg="#FFFFFF", fg="#B45309", border="#FCD34D", font_size=9.7, mono=True, gap=7)
@@ -376,7 +376,7 @@ def build_svg() -> str:
         connector_arrow(z1_x + z1_w + 4, 320, z2_x - 4, "#0D9488", "Wi-Fi", "Nirkabel",
                         dashed=False, bidir=False, marker_end="arrowTeal"),
         # Zone 1 -> Zone 2B (Cloud Auto-Sync)
-        connector_arrow(z1_x + z1_w + 4, 635, z2_x - 4, "#2563EB", "Foto HP &", "Auto-Sync",
+        connector_arrow(z1_x + z1_w + 4, 635, z2_x - 4, "#2563EB", "Sinkron", "Saat Online",
                         dashed=True, bidir=False, marker_end="arrowBlue"),
         # Zone 2A <-> Zone 3 (Bidirectional Live Video & Rover Control)
         connector_arrow(z2_x + z2_w + 6, 320, z3_x - 6, "#0D9488", "Kendali &", "Video",
@@ -433,7 +433,7 @@ def build_svg() -> str:
   <rect x="460" y="16" width="680" height="24" rx="12" fill="#CCFBF1"/>
   <text x="800" y="32" text-anchor="middle" font-family="'Montserrat', 'Open Sans', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#0F766E">ARSITEKTUR SISTEM BROVER: MULTISENSOR BERBASIS AI &amp; EDGE-CLOUD</text>
   <text x="800" y="70" text-anchor="middle" font-family="'Montserrat', 'Open Sans', sans-serif" font-size="25.5" font-weight="800" fill="#0F172A">Cara Kerja Sistem Inspeksi Kandang Ayam Broiler</text>
-  <text x="800" y="96" text-anchor="middle" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="13.8" fill="#475569">Dua jalur: BROVER Kandang (rover, tetap berjalan saat internet kandang mati) &amp; BROVER Saku (foto HP, diproses di server)</text>
+  <text x="800" y="96" text-anchor="middle" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="13.8" fill="#475569">Inspeksi feses &amp; monitoring kondisi kandang 24 jam berjalan offline di komputer edge rover, lalu tersinkron ke cloud &amp; dasbor web saat internet pulih</text>
 
   <!-- ================= ZONE 1: ROVER DI KANDANG ================= -->
   <g filter="url(#zoneShadow)">
@@ -443,12 +443,12 @@ def build_svg() -> str:
   <circle cx="{z1_x + 28}" cy="{zone_y + 27}" r="14" fill="#FFFFFF"/>
   <text x="{z1_x + 28}" y="{zone_y + 32}" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="14" font-weight="800" fill="#0F766E">1</text>
   <text x="{z1_x + 52}" y="{zone_y + 25}" font-family="'Montserrat', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">DATA DARI KANDANG</text>
-  <text x="{z1_x + 52}" y="{zone_y + 42}" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#CCFBF1">Rover (Kandang) &amp; Foto HP (Saku)</text>
+  <text x="{z1_x + 52}" y="{zone_y + 42}" font-family="'Open Sans', sans-serif" font-size="11.2" fill="#CCFBF1">Rover Inspeksi &amp; Foto Cadangan</text>
 
   <!-- Zone 1 Rover Hero Card -->
   <rect x="{z1_in_x}" y="186" width="{z1_in_w}" height="96" rx="14" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.5" filter="url(#cardShadow)"/>
   {icon_rover(z1_in_x + 12, 205)}
-  <text x="{z1_in_x + 108}" y="216" font-family="'Montserrat', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Rover Inspeksi (Kandang)</text>
+  <text x="{z1_in_x + 108}" y="216" font-family="'Montserrat', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Rover Inspeksi BROVER</text>
   <text x="{z1_in_x + 108}" y="236" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">Foto feses sesuai jadwal peternak;</text>
   <text x="{z1_in_x + 108}" y="253" font-family="'Open Sans', sans-serif" font-size="11.5" fill="#475569">lalu parkir di dok</text>
   <rect x="{z1_in_x + 108}" y="260" width="168" height="17" rx="8.5" fill="#F0FDFA" stroke="#99F6E4" stroke-width="0.9"/>
@@ -516,10 +516,10 @@ def build_svg() -> str:
   {icon_cloud_weather(z2_in_x + 34, 536, "#1D4ED8")}
   {autosync_pill}
   <text x="{z2_in_x + 68}" y="536" font-family="'Montserrat', sans-serif" font-size="14" font-weight="700" fill="#0F172A">Server Pusat</text>
-  <text x="{z2_in_x + 68}" y="555" font-family="'Montserrat', sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">&amp; Inferensi Saku</text>
-  <text x="{z2_in_x + 16}" y="588" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Proses foto Saku &amp; standar umur:</text>
+  <text x="{z2_in_x + 68}" y="555" font-family="'Montserrat', sans-serif" font-size="14" font-weight="700" fill="#1D4ED8">&amp; Arsip Cloud</text>
+  <text x="{z2_in_x + 16}" y="588" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Evaluasi standar umur &amp; arsip:</text>
   {check_bullet(z2_in_x + 16, 617, "Bandingkan suhu-RH otomatis", "#2563EB", font_size=11.5, second_line="standar broiler Cobb 500 / Ross 308")}
-  {check_bullet(z2_in_x + 16, 666, "Proses foto HP BROVER Saku", "#2563EB", font_size=11.5, second_line="(model sama, ONNX Runtime)")}
+  {check_bullet(z2_in_x + 16, 666, "Arsip lintas siklus & sinkron", "#2563EB", font_size=11.5, second_line="pembaruan model & catatan ABK")}
   {check_bullet(z2_in_x + 16, 715, "Cuaca BMKG + Open-Meteo &", "#2563EB", font_size=11.5, second_line="paket Laporan 1-Klik Dokter Hewan")}
 
   <!-- Zone 2 Tech Pills -->
@@ -568,7 +568,7 @@ def build_svg() -> str:
   <text x="{z4_in_x + 76}" y="222" font-family="'Montserrat', sans-serif" font-size="14" font-weight="700" fill="#0F172A">Peternak / ABK</text>
   {farmer_pill}
   {check_bullet(z4_in_x + 14, 286, "Cek zona sesuai daftar", "#059669", font_size=11.5, second_line="triase dan foto temuan")}
-  {check_bullet(z4_in_x + 14, 336, "Atur kipas/tirai saat udara", "#059669", font_size=11.5, second_line="di luar standar umur ayam")}
+  {check_bullet(z4_in_x + 14, 336, "Atur kipas/tirai saat kondisi", "#059669", font_size=11.5, second_line="kandang di luar standar umur")}
   {check_bullet(z4_in_x + 14, 386, "Isi catatan harian & jalankan", "#059669", font_size=11.5, second_line="sanitasi roda di dok")}
 
   <!-- Zone 4B: Dokter Hewan / Dinas -->
@@ -578,7 +578,7 @@ def build_svg() -> str:
   <text x="{z4_in_x + 76}" y="492" font-family="'Montserrat', sans-serif" font-size="12.8" font-weight="700" fill="#0F172A">Dokter Hewan / Dinas</text>
   {vet_pill}
   {check_bullet(z4_in_x + 14, 556, "Terima Laporan 1-Klik", "#E11D48", font_size=11.5, second_line="via WhatsApp atau PDF")}
-  {check_bullet(z4_in_x + 14, 606, "Isi: foto feses, grafik udara,", "#E11D48", font_size=11.5, second_line="ceklis gejala & umur flok")}
+  {check_bullet(z4_in_x + 14, 606, "Isi: foto feses, grafik suhu/RH/NH₃,", "#E11D48", font_size=11.5, second_line="ceklis gejala & umur flok")}
   {check_bullet(z4_in_x + 14, 656, "Konfirmasi & beri saran", "#E11D48", font_size=11.5, second_line="diagnosis tetap oleh dokter")}
 
   <!-- Human-in-the-Loop Reassurance Banner -->
@@ -596,7 +596,7 @@ def build_svg() -> str:
 
   <!-- ================= BOTTOM ATTRIBUTION FOOTER ================= -->
   <rect x="36" y="856" width="1528" height="44" rx="12" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.2"/>
-  <text x="800" y="882.5" text-anchor="middle" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.3" font-weight="600" fill="#475569">Tim Asprak (Teknologi Informasi ITS &amp; Biologi UNJ)  |  Sensor udara + model CV feses di edge  |  Acuan: standar umur Cobb 500 &amp; Ross 308</text>
+  <text x="800" y="882.5" text-anchor="middle" font-family="'Open Sans', 'Noto Sans', sans-serif" font-size="11.3" font-weight="600" fill="#475569">Tim Asprak (Teknologi Informasi ITS &amp; Biologi UNJ)  |  Monitoring kondisi kandang + model CV feses di edge  |  Acuan: standar umur Cobb 500 &amp; Ross 308</text>
 </svg>
 """
     return svg

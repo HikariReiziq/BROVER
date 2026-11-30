@@ -416,7 +416,7 @@ def build_svg_4b() -> str:
 
     stages_meta = [
         (xs[0], "1", "TAHAP 1", "Setup & Pengambilan Data", "#0D9488", "#F0FDFA", "#5EEAD4", "#0F766E", hero_icon_stage1),
-        (xs[1], "2", "TAHAP 2", "Skrining Feses & Udara", "#7C3AED", "#F5F3FF", "#C4B5FD", "#5B21B6", hero_icon_stage2),
+        (xs[1], "2", "TAHAP 2", "Skrining Feses & Kandang", "#7C3AED", "#F5F3FF", "#C4B5FD", "#5B21B6", hero_icon_stage2),
         (xs[2], "3", "TAHAP 3", "Verifikasi Manusia (Triase)", "#D97706", "#FFFBEB", "#FCD34D", "#B45309", hero_icon_stage3),
         (xs[3], "4", "TAHAP 4", "Laporan 1-Klik & Sanitasi", "#2563EB", "#EFF6FF", "#93C5FD", "#1D4ED8", hero_icon_stage4),
     ]
@@ -460,7 +460,7 @@ def build_svg_4b() -> str:
     stage1_body = f"""
     <rect x="{s1_x}" y="{py_in}" width="{s1_w}" height="{ph_in}" rx="14" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
     {bullet_item(s1_x + 14, py_in + 36, "Setup 1× Saat Chick-In", "Pilih bibit Cobb 500 / Ross 308", "untuk hitung umur otomatis", "#0D9488")}
-    {bullet_item(s1_x + 14, py_in + 126, "Sensor Udara 24 Jam", "Suhu, RH, tren NH₃ dicatat", "di dok & saat rover keliling", "#0D9488")}
+    {bullet_item(s1_x + 14, py_in + 126, "Monitoring Kandang 24 Jam", "Suhu, RH, tren NH₃ dicatat", "di dok & saat rover keliling", "#0D9488")}
     {bullet_item(s1_x + 14, py_in + 216, "Putaran Foto Feses Terjadwal", "Jadwal diatur peternak;", "notifikasi ke HP ABK", "#0D9488")}
     <rect x="{s1_x}" y="{cy_top + 506}" width="{s1_w}" height="32" rx="16" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.4"/>
     <text x="{xs[0] + cw / 2}" y="{cy_top + 526}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="700" fill="#0F766E">Rem Darurat 500 ms  |  Tetap Jalan Offline</text>
@@ -471,9 +471,9 @@ def build_svg_4b() -> str:
     s2_w = cw - 32
     stage2_body = f"""
     <rect x="{s2_x}" y="{py_in}" width="{s2_w}" height="{ph_in}" rx="14" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.4"/>
-    {bullet_item(s2_x + 14, py_in + 36, "Cek Udara vs Umur Ayam", "Normal, Waspada, Bahaya vs", "Cobb/Ross + THI; peringatan 24 jam", "#7C3AED")}
+    {bullet_item(s2_x + 14, py_in + 36, "Cek Kondisi Kandang", "Normal, Waspada, Bahaya vs", "Cobb/Ross + THI; peringatan 24 jam", "#7C3AED")}
     {bullet_item(s2_x + 14, py_in + 126, "Prakiraan Cuaca Luar", "BMKG, cadangan Open-Meteo,", "untuk antisipasi panas sore", "#7C3AED")}
-    {bullet_item(s2_x + 14, py_in + 216, "Model CV Feses di Rover", "Tandai feses tampak abnormal;", "foto HP Saku diproses di server", "#7C3AED")}
+    {bullet_item(s2_x + 14, py_in + 216, "Model CV Feses di Rover", "Tandai feses tampak abnormal;", "jalan offline di komputer edge", "#7C3AED")}
     <rect x="{s2_x}" y="{cy_top + 506}" width="{s2_w}" height="32" rx="16" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.4"/>
     <text x="{xs[1] + cw / 2}" y="{cy_top + 526}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="700" fill="#5B21B6">Evaluasi Objektif  |  Tanpa Skor 0-100</text>
     """
@@ -483,7 +483,7 @@ def build_svg_4b() -> str:
     s3_w = cw - 32
     stage3_body = f"""
     <rect x="{s3_x}" y="{py_in}" width="{s3_w}" height="{ph_in}" rx="14" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.4"/>
-    {bullet_item(s3_x + 14, py_in + 34, "Tinjau Bukti & Ceklis", "Foto feses, grafik udara, &", "ceklis gejala pernapasan ABK", "#D97706")}
+    {bullet_item(s3_x + 14, py_in + 34, "Tinjau Bukti & Ceklis", "Foto feses, grafik kandang, &", "ceklis gejala pernapasan ABK", "#D97706")}
     <text x="{s3_x + 16}" y="{py_in + 114}" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="800" fill="#92400E">PILIH 1 DARI 3 TOMBOL AKSI:</text>
 
     <!-- Button 1: Akan Saya Cek -->
@@ -519,7 +519,7 @@ def build_svg_4b() -> str:
     <rect x="{s4_x}" y="{py_in}" width="{s4_w}" height="162" rx="14" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1.6"/>
     <rect x="{s4_x + 12}" y="{py_in + 12}" width="{s4_w - 24}" height="28" rx="8" fill="#FFE4E6"/>
     <text x="{xs[3] + cw / 2}" y="{py_in + 30.5}" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="800" fill="#9F1239">LAPORAN 1-KLIK DOKTER HEWAN</text>
-    {bullet_item(s4_x + 14, py_in + 66, "Paket Bukti via WA / PDF", "Umur flok, deplesi, foto feses,", "ceklis gejala & grafik udara", "#E11D48")}
+    {bullet_item(s4_x + 14, py_in + 66, "Paket Bukti via WA / PDF", "Umur flok, deplesi, foto feses,", "ceklis gejala & grafik kandang", "#E11D48")}
     <text x="{s4_x + 39}" y="{py_in + 132}" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="600" fill="#BE123C">Siap dikirim ke Dokter Hewan / Dinas</text>
 
     <!-- Block B: Wheel Sanitation SOP -->
@@ -572,7 +572,7 @@ def build_svg_4b() -> str:
   <rect x="572" y="16" width="456" height="24" rx="12" fill="#EDE9FE"/>
   <text x="800" y="32" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#5B21B6">ALUR KERJA INSPEKSI MULTISENSOR BROVER</text>
   <text x="800" y="70" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="25.5" font-weight="800" fill="#0F172A">4 Tahap Inspeksi Kandang hingga Pelaporan Dokter Hewan</text>
-  <text x="800" y="98" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.6" fill="#475569">Dari putaran rover atau foto HP, skrining feses dan udara terhadap standar umur, triase 3 tombol, hingga laporan dokter hewan</text>
+  <text x="800" y="98" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.6" fill="#475569">Dari putaran rover (atau foto ponsel cadangan), monitoring kondisi kandang dan skrining feses, triase 3 tombol, hingga lapor ke dokter hewan</text>
 
   <!-- ================= 4 STAGE CARDS ================= -->
   {''.join(cards_bg)}
@@ -586,7 +586,7 @@ def build_svg_4b() -> str:
 
   <!-- ================= FOOTER ================= -->
   <rect x="36" y="706" width="1528" height="36" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="800" y="728.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.4" font-weight="600" fill="#475569">Tim Asprak (Teknologi Informasi ITS &amp; Biologi UNJ)  |  Acuan: standar umur Cobb 500 &amp; Ross 308 dan pedoman WOAH</text>
+  <text x="800" y="728.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.4" font-weight="600" fill="#475569">Tim Asprak (Teknologi Informasi ITS &amp; Biologi UNJ)  |  Acuan: standar umur Cobb 500 &amp; Ross 308 serta pedoman biosekuriti unggas Organisasi Kesehatan Hewan Dunia</text>
 </svg>
 """
     return svg

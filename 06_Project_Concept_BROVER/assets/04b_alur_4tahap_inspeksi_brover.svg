@@ -21,7 +21,7 @@
   <rect x="572" y="16" width="456" height="24" rx="12" fill="#EDE9FE"/>
   <text x="800" y="32" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#5B21B6">ALUR KERJA INSPEKSI MULTISENSOR BROVER</text>
   <text x="800" y="70" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="25.5" font-weight="800" fill="#0F172A">4 Tahap Inspeksi Kandang hingga Pelaporan Dokter Hewan</text>
-  <text x="800" y="98" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.6" fill="#475569">Dari putaran rover atau foto HP, skrining feses dan udara terhadap standar umur, triase 3 tombol, hingga laporan dokter hewan</text>
+  <text x="800" y="98" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.6" fill="#475569">Dari putaran rover (atau foto ponsel cadangan), monitoring kondisi kandang dan skrining feses, triase 3 tombol, hingga lapor ke dokter hewan</text>
 
   <!-- ================= 4 STAGE CARDS ================= -->
   
@@ -59,7 +59,7 @@
         <circle cx="462" cy="156" r="15" fill="#FFFFFF"/>
         <text x="462" y="161.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="14.5" font-weight="800" fill="#5B21B6">2</text>
         <text x="487" y="152" font-family="'Montserrat', sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#FFFFFF" opacity="0.9">TAHAP 2</text>
-        <text x="487" y="171" font-family="'Montserrat', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Skrining Feses &amp; Udara</text>
+        <text x="487" y="171" font-family="'Montserrat', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Skrining Feses &amp; Kandang</text>
 
         <!-- Hero icon circle -->
         <circle cx="602.0" cy="234" r="36" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="2" filter="url(#cardShadow)"/>
@@ -128,7 +128,7 @@
 <text x="91" y="358" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">untuk hitung umur otomatis</text>
     <circle cx="75" cy="408" r="8" fill="#0D9488" opacity="0.14"/>
 <path d="M71.5 408 l2.3 2.4 4.2-4.6" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="91" y="412" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Sensor Udara 24 Jam</text>
+<text x="91" y="412" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Monitoring Kandang 24 Jam</text>
 <text x="91" y="431" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">Suhu, RH, tren NH₃ dicatat</text>
 <text x="91" y="448" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">di dok &amp; saat rover keliling</text>
     <circle cx="75" cy="498" r="8" fill="#0D9488" opacity="0.14"/>
@@ -143,7 +143,7 @@
     <rect x="448" y="286" width="308" height="336" rx="14" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.4"/>
     <circle cx="471" cy="318" r="8" fill="#7C3AED" opacity="0.14"/>
 <path d="M467.5 318 l2.3 2.4 4.2-4.6" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="487" y="322" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Cek Udara vs Umur Ayam</text>
+<text x="487" y="322" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Cek Kondisi Kandang</text>
 <text x="487" y="341" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">Normal, Waspada, Bahaya vs</text>
 <text x="487" y="358" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">Cobb/Ross + THI; peringatan 24 jam</text>
     <circle cx="471" cy="408" r="8" fill="#7C3AED" opacity="0.14"/>
@@ -155,7 +155,7 @@
 <path d="M467.5 498 l2.3 2.4 4.2-4.6" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="487" y="502" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Model CV Feses di Rover</text>
 <text x="487" y="521" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">Tandai feses tampak abnormal;</text>
-<text x="487" y="538" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">foto HP Saku diproses di server</text>
+<text x="487" y="538" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">jalan offline di komputer edge</text>
     <rect x="448" y="634" width="308" height="32" rx="16" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.4"/>
     <text x="602.0" y="654" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="700" fill="#5B21B6">Evaluasi Objektif  |  Tanpa Skor 0-100</text>
     
@@ -164,7 +164,7 @@
     <circle cx="867" cy="316" r="8" fill="#D97706" opacity="0.14"/>
 <path d="M863.5 316 l2.3 2.4 4.2-4.6" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="883" y="320" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Tinjau Bukti &amp; Ceklis</text>
-<text x="883" y="339" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">Foto feses, grafik udara, &amp;</text>
+<text x="883" y="339" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">Foto feses, grafik kandang, &amp;</text>
 <text x="883" y="356" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">ceklis gejala pernapasan ABK</text>
     <text x="860" y="400" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="800" fill="#92400E">PILIH 1 DARI 3 TOMBOL AKSI:</text>
 
@@ -201,7 +201,7 @@
 <path d="M1259.5 348 l2.3 2.4 4.2-4.6" fill="none" stroke="#E11D48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="1279" y="352" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Paket Bukti via WA / PDF</text>
 <text x="1279" y="371" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">Umur flok, deplesi, foto feses,</text>
-<text x="1279" y="388" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">ceklis gejala &amp; grafik udara</text>
+<text x="1279" y="388" font-family="'Open Sans', sans-serif" font-size="11.8" fill="#475569">ceklis gejala &amp; grafik kandang</text>
     <text x="1279" y="418" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="600" fill="#BE123C">Siap dikirim ke Dokter Hewan / Dinas</text>
 
     <!-- Block B: Wheel Sanitation SOP -->
@@ -236,5 +236,5 @@
 
   <!-- ================= FOOTER ================= -->
   <rect x="36" y="706" width="1528" height="36" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="800" y="728.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.4" font-weight="600" fill="#475569">Tim Asprak (Teknologi Informasi ITS &amp; Biologi UNJ)  |  Acuan: standar umur Cobb 500 &amp; Ross 308 dan pedoman WOAH</text>
+  <text x="800" y="728.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.4" font-weight="600" fill="#475569">Tim Asprak (Teknologi Informasi ITS &amp; Biologi UNJ)  |  Acuan: standar umur Cobb 500 &amp; Ross 308 serta pedoman biosekuriti unggas Organisasi Kesehatan Hewan Dunia</text>
 </svg>

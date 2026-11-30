@@ -13,19 +13,19 @@
 
 | No | Nama Anggota | Peran dalam Tim | Latar Belakang & Keahlian Utama |
 | :-: | :--- | :--- | :--- |
-| 1 | **M. Hikari Reiziq Rakhmadinta** | **Ketua Tim**, **Hustler** *(Produk, Kemitraan, Pitching & Manajemen)* | Mahasiswa Teknologi Informasi **ITS** — perancangan produk dan konsep produk IoT, kemitraan Dinas Pangan dan Pertanian Kota Cimahi, peternak mitra, PT Zara, dan PT Edura, *pitching*, manajemen tim dan proyek, & administrasi. |
-| 2 | **Ahmad Syauqi Reza** | **Hacker** *(Arsitektur, IoT, Website, & Backend)* | Mahasiswa Teknologi Informasi **ITS** — arsitektur sistem, IoT dan firmware `ESP32`, website `Next.js` PWA, & *backend* `Golang`. |
-| 3 | **Arya Bisma Putra Refman** | **Hacker** *(Deep Learning & Computer Vision)* | Mahasiswa Teknologi Informasi **ITS** — *deep learning* dan *computer vision* feses: data, pelatihan, kuantisasi INT8, evaluasi per sumber foto, & inferensi BROVER Saku. |
-| 4 | **Aditya Reza Daffansyah** | **Hipster** *(Desain, BMC, & Proposal)* | Mahasiswa Teknologi Informasi **ITS** — desain UI/UX dasbor dan casing, *Business Model Canvas*, & penyusunan proposal. |
-| 5 | **Dr. drh. Atin Supiyani, M.Si.** | **Anggota Tim — Pakar Domain Veteriner** | **Dosen Aktif Biologi UNJ (Dokter Hewan)** — bidang **Fisiologi & Kesehatan Hewan**. Memenuhi syarat wajib legal-administratif `[Pedoman, Hal. 3]` sekaligus menjalankan validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan. |
+| 1 | **M. Hikari Reiziq Rakhmadinta** | **Ketua Tim**, **Hustler** *(Produk, Kemitraan, Pitching & Manajemen)* | Mahasiswa Teknologi Informasi **ITS** — perancangan produk dan konsep produk IoT, pengadaan dan perakitan perangkat keras, kemitraan **Dispernakan Kabupaten Bandung Barat**, peternak mitra, PT Zara, dan PT Edura, *pitching*, manajemen tim dan proyek, & administrasi. |
+| 2 | **Dr. drh. Atin Supiyani, M.Si.** | **Anggota Tim 1 — Pakar Domain Veteriner** | **Dosen Aktif Biologi UNJ (Dokter Hewan)** — bidang **Fisiologi & Kesehatan Hewan**. Memenuhi syarat wajib legal-administratif `[Pedoman, Hal. 3]` sekaligus menjalankan validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan. |
+| 3 | **Ahmad Syauqi Reza** | **Anggota Tim 2**, **Hacker** *(Arsitektur, IoT, Website, & Backend)* | Mahasiswa Teknologi Informasi **ITS** — arsitektur sistem, IoT dan firmware `ESP32`, website `Next.js` PWA, & *backend* `Golang`. |
+| 4 | **Arya Bisma Putra Refman** | **Anggota Tim 3**, **Hacker** *(Deep Learning & Computer Vision)* | Mahasiswa Teknologi Informasi **ITS** — *deep learning* dan *computer vision* feses: data, pelatihan, kuantisasi INT8, evaluasi per sumber foto, serta optimasi inferensi *edge*. |
+| 5 | **Aditya Reza Daffansyah** | **Anggota Tim 4**, **Hipster** *(Desain, BMC, & Proposal)* | Mahasiswa Teknologi Informasi **ITS** — desain UI/UX dasbor dan casing, *Business Model Canvas*, penyusunan proposal, & wawancara harga. |
 
 ---
 
 ## 2. Profil Kapabilitas Multidisiplin Tim (`4 TI ITS + 1 Dokter Hewan UNJ`)
 
 Kombinasi 4 mahasiswa Teknologi Informasi **ITS** dan 1 Doktor Dokter Hewan **UNJ** menjawab langsung **Rubrik #5 (*Kapasitas & Relevansi Tim* — bobot 10%: *hardware, software, domain expert, business*)**:
-- **Software Engineering & Sistem Informasi:** Pengembangan aplikasi web/PWA (`Next.js`), *backend API* hemat sumber daya (`Golang`), integrasi protokol Wi-Fi lokal & MQTT/HTTPS.
-- ***Computer Vision* Feses (satu-satunya AI):** Satu detektor berlisensi Apache-2.0 (`YOLOX`/`RT-DETR`) untuk feses abnormal, dikuantisasi INT8 untuk NPU komputer *edge* dan diekspor `ONNX` untuk server BROVER Saku; akurasi dilaporkan terpisah untuk foto rover dan foto HP. Audio AI tidak lagi masuk lingkup.
+- **Software Engineering & Sistem Informasi:** Pengembangan aplikasi web/PWA (`Next.js`), *backend API* hemat sumber daya (`Golang`), integrasi protokol Wi-Fi lokal & HTTPS.
+- ***Computer Vision* Feses (satu-satunya AI):** Satu detektor berlisensi Apache-2.0 (`YOLOX`/`RT-DETR`) untuk feses abnormal, dikuantisasi INT8 untuk NPU komputer *edge* (plus format `ONNX` untuk validasi silang); akurasi dilaporkan terpisah untuk foto kamera rover dan foto ponsel cadangan. Audio AI dan paket `BROVER Saku` tidak lagi masuk lingkup.
 - **IoT & *Embedded Systems*:** Integrasi mikrokontroler `ESP32`, komputer *Edge* (`Raspberry Pi 4` PoC → komputer *edge* ber-NPU Final), servo kamera dua posisi, sensor mikroklimat (`SHT31`) dan indikator tren `NH₃` (`DFRobot SEN0567`) di rover yang mencatat 24 jam, dok, dan sistem keamanan *Dead-Man's Switch*.
 - **Domain Kesehatan Hewan & Fisiologi Unggas (`Dr. drh. Atin Supiyani, M.Si.`):** Validasi klinis gejala penyakit broiler (CRD, Colibacillosis, Coccidiosis, ND, IB, AI), kesesuaian fisiologi mikroklimat per fase umur (`Cobb 500`), verifikasi Kamus Gejala Penyakit, serta pendampingan etika & uji lapangan kandang.
 
@@ -52,7 +52,7 @@ Kombinasi 4 mahasiswa Teknologi Informasi **ITS** dan 1 Doktor Dokter Hewan **UN
   - Topik edukasi iuran pengelolaan sampah di luar slide resmi PT ECG.
 - **Bukan Sensor Tembak Suhu Tubuh (*Thermogun/IR*):** Dikecualikan secara eksplisit oleh tim; pemantauan suhu berfokus pada suhu & kelembapan lingkungan (*bird-level* `SHT31`) berdasar standar umur `Cobb 500` & `Ross 308`.
 - **Pengadaan Lokal:** Seluruh komponen dibeli dari e-commerce dan distributor lokal Indonesia.
-- **Tidak Ada Sewa Antarfarm Jangka Pendek:** Langganan BROVER Kandang berlaku per kandang; unit hanya dipindah setelah kontrak selesai melalui protokol pemindahan unit.
+- **Tidak Ada Sewa Antarfarm Jangka Pendek:** Skema Sewa per Siklus `BROVER` berlaku per kandang (kontrak minimal 6 siklus, `1 unit = 1 kandang`); unit hanya dipindah setelah kontrak selesai melalui protokol pemindahan unit delapan langkah.
 - **Bukan Karya Konseptual Murni:** Luaran wajib berupa *working prototype* yang dapat dibangun dan diuji `[Pedoman, Hal. 4]`, `[Portal Web]`.
 
 ### B. Prinsip Kejujuran & Anti-*Overclaim*

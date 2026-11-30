@@ -43,7 +43,7 @@
         <text x="1132.0" y="95.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF">MATCHING</text>
         
         <rect x="1192" y="76" width="480" height="30" fill="#059669" stroke="#FFFFFF" stroke-width="1.2"/>
-        <text x="1432.0" y="95.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF">PILOT TESTING &amp; HILIRISASI</text>
+        <text x="1432.0" y="95.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF">UJI LAPANGAN &amp; HILIRISASI</text>
         
     
         <rect x="472" y="106" width="120" height="22" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
@@ -59,7 +59,7 @@
         <text x="1132.0" y="121" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="800" fill="#334155">1 Bln</text>
         
         <rect x="1192" y="106" width="480" height="22" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="1432.0" y="121" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="800" fill="#334155">4 Bulan Hilirisasi &amp; Pilot</text>
+        <text x="1432.0" y="121" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="800" fill="#334155">4 Bulan Uji Lapangan &amp; Hilirisasi</text>
         
     
         <rect x="472" y="128" width="120" height="26" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
@@ -253,7 +253,7 @@
         <line x1="28" y1="428" x2="1892" y2="428" stroke="#E2E8F0" stroke-width="1"/>
         <circle cx="51.0" cy="407.0" r="13" fill="#0369A1" opacity="0.14"/>
         <text x="51.0" y="411.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="800" fill="#0369A1">6</text>
-        <text x="88" y="411.5" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Data Uji Lokal Foto Rover &amp; HP Berpasangan</text>
+        <text x="88" y="411.5" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Data Uji Lokal Foto Rover &amp; Ponsel Cadangan</text>
         <text x="1686" y="411.5" font-family="'Open Sans', sans-serif" font-size="11.6" font-weight="600" fill="#334155">Data berlabel dokter hewan</text>
         
         <rect x="28" y="428" width="1864" height="42" fill="#FFFFFF"/>
@@ -274,7 +274,7 @@
         <line x1="28" y1="554" x2="1892" y2="554" stroke="#E2E8F0" stroke-width="1"/>
         <circle cx="51.0" cy="533.0" r="13" fill="#1E3A8A" opacity="0.14"/>
         <text x="51.0" y="537.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="800" fill="#1E3A8A">9</text>
-        <text x="88" y="537.5" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Jalur Server BROVER Saku &amp; Integrasi KPI</text>
+        <text x="88" y="537.5" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Optimasi Model INT8 Edge &amp; Integrasi KPI</text>
         <text x="1686" y="537.5" font-family="'Open Sans', sans-serif" font-size="11.6" font-weight="600" fill="#334155">Purwarupa siap demo</text>
         
         <rect x="28" y="554" width="1864" height="42" fill="#F8FAFC"/>
@@ -295,7 +295,7 @@
         <line x1="28" y1="680" x2="1892" y2="680" stroke="#E2E8F0" stroke-width="1"/>
         <circle cx="51.0" cy="659.0" r="13" fill="#059669" opacity="0.14"/>
         <text x="51.0" y="663.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="800" fill="#059669">12</text>
-        <text x="88" y="663.5" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Pilot Siklus Penuh di Kandang Mitra</text>
+        <text x="88" y="663.5" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Uji Lapangan Siklus Penuh di Kandang</text>
         <text x="1686" y="663.5" font-family="'Open Sans', sans-serif" font-size="11.6" font-weight="600" fill="#334155">Data 1–2 siklus penuh</text>
         
         <rect x="28" y="680" width="1864" height="42" fill="#FFFFFF"/>
@@ -303,7 +303,7 @@
         <circle cx="51.0" cy="701.0" r="13" fill="#047857" opacity="0.14"/>
         <text x="51.0" y="705.5" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="11.5" font-weight="800" fill="#047857">13</text>
         <text x="88" y="705.5" font-family="'Montserrat', sans-serif" font-size="12.6" font-weight="700" fill="#0F172A">Pendaftaran HKI &amp; Laporan Akhir</text>
-        <text x="1686" y="705.5" font-family="'Open Sans', sans-serif" font-size="11.6" font-weight="600" fill="#334155">Draf HKI &amp; laporan pilot</text>
+        <text x="1686" y="705.5" font-family="'Open Sans', sans-serif" font-size="11.6" font-weight="600" fill="#334155">Draf HKI &amp; laporan uji</text>
         
 
     <line x1="74" y1="176" x2="74" y2="722" stroke="#CBD5E1" stroke-width="1.2"/>
@@ -316,7 +316,7 @@
   <rect x="28" y="76" width="1864" height="646" rx="14" fill="none" stroke="#94A3B8" stroke-width="1.6"/>
 
   <rect x="28" y="742" width="1864" height="38" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
-  <rect x="504.0" y="753" width="16" height="16" rx="4" fill="#0D9488"/><text x="528.0" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Seleksi</text><rect x="625.2" y="753" width="16" height="16" rx="4" fill="#2563EB"/><text x="649.2" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Bootcamp &amp; Prototyping</text><rect x="860.4" y="753" width="16" height="16" rx="4" fill="#D97706"/><text x="884.4" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Demo Day</text><rect x="989.2" y="753" width="16" height="16" rx="4" fill="#7C3AED"/><text x="1013.2" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Business Matching</text><rect x="1186.4" y="753" width="16" height="16" rx="4" fill="#059669"/><text x="1210.4" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Pilot Testing &amp; Hilirisasi</text>
+  <rect x="507.8" y="753" width="16" height="16" rx="4" fill="#0D9488"/><text x="531.8" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Seleksi</text><rect x="629.0" y="753" width="16" height="16" rx="4" fill="#2563EB"/><text x="653.0" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Bootcamp &amp; Prototyping</text><rect x="864.2" y="753" width="16" height="16" rx="4" fill="#D97706"/><text x="888.2" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Demo Day</text><rect x="993.0" y="753" width="16" height="16" rx="4" fill="#7C3AED"/><text x="1017.0" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Business Matching</text><rect x="1190.2" y="753" width="16" height="16" rx="4" fill="#059669"/><text x="1214.2" y="765.5" font-family="'Open Sans', sans-serif" font-size="12.6" font-weight="600" fill="#334155">Uji Lapangan &amp; Hilirisasi</text>
 
   <rect x="28" y="796" width="1864" height="36" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
   <text x="960" y="818.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kolom 1-4 = Minggu ke-1 s.d. ke-4 Setiap Bulan  |  Rincian Bulan 1–3: Gambar 08b (Bab 9.7)  |  Acuan Durasi Tahap: Buku Pedoman Hackathon UNJ 2026, Hal. 4</text>

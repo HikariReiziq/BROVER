@@ -41,12 +41,12 @@
         <!-- Fokus BROVER Box -->
         <rect x="60" y="438" width="316" height="122" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
         <text x="72" y="459" font-family="'Montserrat', sans-serif" font-size="10.2" font-weight="800" fill="#475569">FOKUS PENGEMBANGAN BROVER</text>
-        <circle cx="74" cy="480" r="4" fill="#0D9488"/><text x="86" y="484" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Rover Tahap 1 dirakit &amp; lulus uji jalan</text><circle cx="74" cy="508" r="4" fill="#0D9488"/><text x="86" y="512" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Kendali web Wi-Fi lokal &amp; rem 500 ms</text><circle cx="74" cy="536" r="4" fill="#0D9488"/><text x="86" y="540" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Dasbor web versi awal berjalan</text>
+        <circle cx="74" cy="480" r="4" fill="#0D9488"/><text x="86" y="484" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Purwarupa awal dirakit (4WD, RPi, webcam)</text><circle cx="74" cy="508" r="4" fill="#0D9488"/><text x="86" y="512" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Kendali web Wi-Fi lokal, rem 500 ms, SHT</text><circle cx="74" cy="536" r="4" fill="#0D9488"/><text x="86" y="540" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Dasbor awal jalan; sensor gas menyusul</text>
 
         <!-- Bukti Lulus Pill -->
         <rect x="60" y="572" width="316" height="54" rx="11" fill="#CCFBF1" stroke="#5EEAD4" stroke-width="1.2"/>
         <text x="72" y="592" font-family="'Montserrat', sans-serif" font-size="10.0" font-weight="800" fill="#0F766E">BUKTI KELULUSAN</text>
-        <text x="72" y="612" font-family="'Open Sans', sans-serif" font-size="11.8" font-weight="700" fill="#0F172A">Video uji jalan rover &amp; dasbor awal</text>
+        <text x="72" y="612" font-family="'Open Sans', sans-serif" font-size="11.8" font-weight="700" fill="#0F172A">Video uji purwarupa awal &amp; dasbor</text>
         
         <g filter="url(#cardShadow)">
           <rect x="432" y="198" width="348" height="394" rx="18" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
@@ -107,12 +107,12 @@
         <!-- Fokus BROVER Box -->
         <rect x="836" y="338" width="316" height="122" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
         <text x="848" y="359" font-family="'Montserrat', sans-serif" font-size="10.2" font-weight="800" fill="#475569">FOKUS PENGEMBANGAN BROVER</text>
-        <circle cx="850" cy="380" r="4" fill="#7C3AED"/><text x="862" y="384" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Pilot 1–2 siklus di kandang mitra</text><circle cx="850" cy="408" r="4" fill="#7C3AED"/><text x="862" y="412" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Validasi skrining bersama dokter hewan</text><circle cx="850" cy="436" r="4" fill="#7C3AED"/><text x="862" y="440" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Kalibrasi SEN0567 &amp; SOP sanitasi roda</text>
+        <circle cx="850" cy="380" r="4" fill="#7C3AED"/><text x="862" y="384" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Uji lapangan 1–2 siklus di kandang</text><circle cx="850" cy="408" r="4" fill="#7C3AED"/><text x="862" y="412" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Validasi skrining bersama dokter hewan</text><circle cx="850" cy="436" r="4" fill="#7C3AED"/><text x="862" y="440" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Kalibrasi SEN0567 &amp; SOP sanitasi roda</text>
 
         <!-- Bukti Lulus Pill -->
         <rect x="836" y="472" width="316" height="54" rx="11" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1.2"/>
         <text x="848" y="492" font-family="'Montserrat', sans-serif" font-size="10.0" font-weight="800" fill="#6D28D9">BUKTI KELULUSAN</text>
-        <text x="848" y="512" font-family="'Open Sans', sans-serif" font-size="11.8" font-weight="700" fill="#0F172A">Laporan pilot &amp; evaluasi deplesi, FCR</text>
+        <text x="848" y="512" font-family="'Open Sans', sans-serif" font-size="11.8" font-weight="700" fill="#0F172A">Laporan uji lapangan, deplesi &amp; FCR</text>
         
         <g filter="url(#cardShadow)">
           <rect x="1208" y="98" width="348" height="394" rx="18" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="2"/>
@@ -141,12 +141,12 @@
         <!-- Fokus BROVER Box -->
         <rect x="1224" y="288" width="316" height="122" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
         <text x="1236" y="309" font-family="'Montserrat', sans-serif" font-size="10.2" font-weight="800" fill="#475569">FOKUS PENGEMBANGAN BROVER</text>
-        <circle cx="1238" cy="330" r="4" fill="#059669"/><text x="1250" y="334" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">HKI terdaftar &amp; produksi batch kecil</text><circle cx="1238" cy="358" r="4" fill="#059669"/><text x="1250" y="362" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Lanjutan: CV navigasi &amp; jadwal otomatis</text><circle cx="1238" cy="386" r="4" fill="#059669"/><text x="1250" y="390" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Riset: CO₂, kamera termal, mikrofon tetap</text>
+        <circle cx="1238" cy="330" r="4" fill="#059669"/><text x="1250" y="334" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">HKI terdaftar &amp; produksi batch kecil</text><circle cx="1238" cy="358" r="4" fill="#059669"/><text x="1250" y="362" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Lanjutan: CV navigasi &amp; jadwal otomatis</text><circle cx="1238" cy="386" r="4" fill="#059669"/><text x="1250" y="390" font-family="'Open Sans', sans-serif" font-size="12.0" fill="#1E293B">Riset: kamera termal, CO₂ &amp; aplikasi HP</text>
 
         <!-- Bukti Lulus Pill -->
         <rect x="1224" y="422" width="316" height="54" rx="11" fill="#DCFCE7" stroke="#6EE7B7" stroke-width="1.2"/>
         <text x="1236" y="442" font-family="'Montserrat', sans-serif" font-size="10.0" font-weight="800" fill="#047857">BUKTI KELULUSAN</text>
-        <text x="1236" y="462" font-family="'Open Sans', sans-serif" font-size="11.8" font-weight="700" fill="#0F172A">Paket Saku &amp; Kandang dipakai peternak</text>
+        <text x="1236" y="462" font-family="'Open Sans', sans-serif" font-size="11.8" font-weight="700" fill="#0F172A">Skema Sewa &amp; Pembelian Unit berjalan</text>
         
 
   <!-- Test-environment scale bar per TKT definitions (Permenristekdikti 42/2016) -->

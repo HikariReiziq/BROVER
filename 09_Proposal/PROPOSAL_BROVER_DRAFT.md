@@ -13,10 +13,10 @@
 **Nama Tim Inovator:** Asprak
 
 - **Ketua Tim:** M. Hikari Reiziq Rakhmadinta
-- **Anggota Tim 1:** Ahmad Syauqi Reza
-- **Anggota Tim 2:** Arya Bisma Putra Refman
-- **Anggota Tim 3:** Aditya Reza Daffansyah
-- **Anggota Tim 4:** Dr. drh. Atin Supiyani, M.Si.
+- **Anggota Tim 1:** Dr. drh. Atin Supiyani, M.Si.
+- **Anggota Tim 2:** Ahmad Syauqi Reza
+- **Anggota Tim 3:** Arya Bisma Putra Refman
+- **Anggota Tim 4:** Aditya Reza Daffansyah
 
 **Institusi:** Institut Teknologi Sepuluh Nopember dan Universitas Negeri Jakarta
 
@@ -32,10 +32,10 @@
 | Kategori Focus Challenge | D-FARM UNJ, Smart Poultry Production |
 | Ketua Tim, Nama Lengkap | M. Hikari Reiziq Rakhmadinta |
 | Ketua Tim, NIM, Prodi, Fakultas, Instansi, Pekerjaan, No. HP/WA, Email | Diisi pada salinan docx di luar repositori |
-| Anggota Tim 1 | Ahmad Syauqi Reza, Mahasiswa ITS |
-| Anggota Tim 2 | Arya Bisma Putra Refman, Mahasiswa ITS |
-| Anggota Tim 3 | Aditya Reza Daffansyah, Mahasiswa ITS |
-| Anggota Tim 4 | Dr. drh. Atin Supiyani, M.Si., Dosen UNJ |
+| Anggota Tim 1 | Dr. drh. Atin Supiyani, M.Si., Dosen UNJ |
+| Anggota Tim 2 | Ahmad Syauqi Reza, Mahasiswa ITS |
+| Anggota Tim 3 | Arya Bisma Putra Refman, Mahasiswa ITS |
+| Anggota Tim 4 | Aditya Reza Daffansyah, Mahasiswa ITS |
 
 Tempat, tanggal, nama pihak yang mengetahui, dan tanda tangan diisi pada salinan docx.
 
@@ -43,13 +43,13 @@ Tempat, tanggal, nama pihak yang mengetahui, dan tanda tangan diisi pada salinan
 
 ## 1. Executive Summary
 
-Populasi ayam broiler Indonesia mencapai 3,32 miliar ekor per tahun [1], dengan sekitar 40 persen pasokan berasal dari peternak kecil dan menengah yang mayoritas masih mengoperasikan kandang terbuka secara manual [2]. Di lapangan, penyakit klinis broiler didominasi CRD, colibacillosis, dan koksidiosis [3] yang kerap muncul sebagai koinfeksi [4], namun keputusan pemberian antibiotik di peternakan mandiri hampir selalu diambil tanpa dokter hewan [5]. Tekanan mikroklimat tropis memperberat kerentanan tersebut: survei pada 14 peternakan di Jawa Barat menunjukkan 62 persen titik ukur berada pada zona THI *severe discomfort* dengan kelembapan rerata 81,9 persen [6], sementara paparan amonia 50 sampai 75 ppm menurunkan bobot akhir broiler 6 sampai 9 persen [7]. Di sisi ekonomi, harga ayam hidup di kandang per Oktober 2026 berada di bawah biaya produksi peternak [8], sehingga solusi pemantauan harus terjangkau dan dibayar mengikuti siklus panen.
+Populasi ayam broiler Indonesia mencapai 3,32 miliar ekor per tahun [1], namun sebagian besar kandang rakyat masih dipantau secara manual. Di lapangan, penyakit klinis broiler didominasi CRD, colibacillosis, dan koksidiosis [2], sementara keputusan pemberian antibiotik di peternakan mandiri hampir selalu diambil tanpa dokter hewan [3]. Tekanan iklim tropis memperberat risiko ini karena survei pada 14 peternakan di Jawa Barat menemukan 62 persen titik ukur berada pada zona panas tidak nyaman dengan kelembapan rerata 81,9 persen [4]. Tekanan penyakit, panas lembap, amonia, dan tipisnya margin peternak menuntut alat pemantauan yang terjangkau, bekerja tanpa internet, serta dibayar mengikuti siklus panen.
 
-Menjawab permasalahan tersebut, BROVER hadir sebagai sistem inspeksi multisensor yang membantu peternak dan anak kandang memeriksa feses serta kondisi udara harian secara tercatat, membandingkannya dengan standar umur, lalu meneruskan bukti terstruktur ke dokter hewan tanpa mengklaim diagnosis. Solusi *deeptech* ini memadukan empat bagian utama. Pertama, Rover Inspeksi berkeliling lorong kandang sesuai jadwal yang diatur peternak lewat Wi-Fi lokal untuk memotret kotoran ayam memakai kamera pada servo dua posisi dan lampu LED seragam. Kedua, sensor suhu, kelembapan, dan sensor amonia di rover mencatat udara setiap menit selama 24 jam, baik saat berkeliling maupun saat parkir di dok. Ketiga, model *computer vision* feses berlisensi Apache-2.0 dikuantisasi INT8 dan berjalan di komputer *edge* ber-NPU agar inti sistem tetap bekerja tanpa internet. Keempat, dasbor web menampilkan standar umur Cobb 500 dan Ross 308, tren deplesi, pakan, dan air, triase tiga tombol, serta laporan satu klik ke dokter hewan.
+Menjawab hal tersebut, BROVER hadir sebagai sistem inspeksi multisensor untuk memeriksa feses dan kondisi kandang harian, membandingkannya dengan standar umur, lalu meneruskan laporan ke dokter hewan tanpa mengklaim diagnosis. Solusi ini memadukan empat komponen *deeptech*. Pertama, Rover Inspeksi berkeliling lorong kandang sesuai jadwal peternak lewat Wi-Fi lokal untuk memotret kotoran memakai kamera dan lampu LED. Kedua, sensor suhu, kelembapan, dan amonia di rover memantau kondisi kandang selama 24 jam, baik saat berkeliling maupun saat parkir di dok. Ketiga, model *computer vision* feses berlisensi Apache-2.0 dikuantisasi INT8 agar berjalan *offline* di *edge computer*. Keempat, dasbor web menampilkan standar umur seperti Cobb 500 dan Ross 308, tren deplesi, pakan, dan air, triase tiga tombol, serta lapor ke dokter hewan.
 
-Kebaruan BROVER terletak pada integrasi menyeluruh untuk kondisi kandang Indonesia: foto feses seragam di titik zona yang sama setiap hari, pencatatan udara 24 jam, penyusunan data uji lokal feses broiler di atas sekam yang belum tersedia pada data publik [9], serta alur verifikasi dokter hewan. Dari sisi biaya, solusi ini jauh lebih terjangkau dibanding robot impor seperti Octopus XO seharga 20 sampai 34 ribu euro [10]. Untuk menjangkau dua skala usaha, BROVER Saku berbasis foto HP ditawarkan seharga Rp75 ribu per siklus bagi peternak kecil, sedangkan BROVER Kandang dengan rover per kandang ditawarkan seharga Rp750 ribu per siklus atau Pembelian Unit Rp11,5 juta bagi peternak menengah dan besar. Biaya paket tertutup apabila 2,1 sampai 3,4 ekor ayam terselamatkan per siklus pada BROVER Saku, atau 21 sampai 34 ekor pada BROVER Kandang.
+Kebaruan BROVER terletak pada penyatuan foto feses per zona di kandang, pemantauan kondisi kandang 24 jam, penyusunan data uji lokal feses broiler di atas sekam berlabel dokter hewan, serta verifikasi dokter hewan. Biayanya jauh di bawah robot kandang impor Octopus XO seharga 20 sampai 34 ribu euro [5]. BROVER ditawarkan lewat Sewa per Siklus Rp750 ribu per kandang dengan perawatan ditanggung tim, atau Pembelian Unit Rp11,5 juta bagi peternak menengah ke atas dan pembangun kandang. Di kandang 10.000 ekor, biaya sewa impas bila 21 sampai 34 ekor ayam terselamatkan per siklus, kurang dari 0,4 persen populasi, atau perbaikan efisiensi pakan 0,004, dengan umur pakai perangkat 4 tahun.
 
-Sebagai target hasil akhir, pada akhir *bootcamp* Bulan 3 tim menargetkan purwarupa terintegrasi yang didemonstrasikan di lingkungan relevan pada target TKT 6, data uji lokal feses broiler berlabel dokter hewan, serta KPI terukur, didahului penandatanganan kesepakatan uji coba tertulis bersama Dinas Pangan dan Pertanian Kota Cimahi dan peternakan mitra pada Bulan 2. Selanjutnya, pada akhir tahap hilirisasi, tim menargetkan uji lapangan satu sampai dua siklus pada target TKT 7, evaluasi efek terhadap deplesi dan FCR, serta penyusunan draf HKI.
+Pada akhir *bootcamp* Bulan 3, tim kami menargetkan purwarupa terintegrasi di lingkungan relevan pada TKT 6, data uji lokal berlabel dokter hewan, dan KPI terukur, didahului kesepakatan uji coba secara lisan bersama Dinas Perikanan dan Peternakan Kabupaten Bandung Barat serta peternakan mitra pada Bulan 2. Pada akhir tahap hilirisasi, tim menargetkan uji lapangan satu sampai dua siklus pada TKT 7, evaluasi efek terhadap deplesi dan FCR, serta draf HKI.
 
 ---
 
@@ -57,56 +57,55 @@ Sebagai target hasil akhir, pada akhir *bootcamp* Bulan 3 tim menargetkan purwar
 
 ### 2.1. Deskripsi Permasalahan dan Target Pengguna
 
-Rumusan masalah yang dijawab BROVER adalah sebagai berikut:
+Rumusan masalah yang dijawab BROVER:
 
-1. Bagaimana merancang sistem inspeksi berbasis rover, *computer vision* feses, dan sensor udara 24 jam agar menghasilkan catatan harian terstandar untuk diverifikasi dokter hewan?
-2. Bagaimana menjaga pemantauan suhu, kelembapan, tren amonia 24 jam, dan skrining feses tetap andal di kandang tanpa bergantung pada internet?
-3. Seberapa andal kinerja skrining feses pada foto kamera rover di atas sekam dibandingkan dengan foto HP yang sudut dan pencahayaannya beragam?
-4. Apakah biaya pemantauan BROVER per siklus tertutup oleh ayam yang terselamatkan atau perbaikan FCR dibanding siklus sebelumnya?
+1. Bagaimana menyatukan rover, *computer vision* feses, dan monitoring kondisi kandang 24 jam menjadi laporan terstandar bagi dokter hewan?
+2. Bagaimana menjaga pemantauan suhu, kelembapan, amonia 24 jam, dan skrining feses tetap berjalan tanpa internet?
+3. Seberapa andal skrining feses dari kamera rover berlampukan LED seragam dibanding foto ponsel cadangan?
+4. Apakah biaya sewa BROVER per siklus tertutup oleh ayam terselamatkan atau perbaikan FCR dibanding siklus sebelumnya?
 
 *Tabel 1. Calon pengguna dan kebutuhannya.*
 
-| Pengguna | Kebutuhan | Paket |
+| Pengguna | Kebutuhan | Skema |
 | :--- | :--- | :--- |
-| Peternak kecil 3.000 sampai 5.000 ekor, umumnya kandang terbuka | Murah dan tanpa perangkat | BROVER Saku |
-| Peternak menengah dan besar mulai 10.000 ekor | Data per zona yang tetap tercatat tanpa internet | BROVER Kandang |
-| Mitra pembangun kandang seperti PT Zara Propertifarm Indonesia | Peta jalannya menyebut AI dan IoT untuk pemantauan kesehatan ayam dan FCR [11] | Pembelian Unit |
-| Dokter hewan, TSO, dan Dinas Pangan dan Pertanian Kota Cimahi lewat UPTD Puskeswan [12] | Laporan dengan bukti terstruktur | Penerima laporan |
+| Peternak broiler menengah dan besar mulai 10.000 ekor | Monitoring kondisi kandang 24 jam dan skrining feses *offline* | Sewa per Siklus atau Pembelian Unit |
+| Pembangun kandang seperti PT Zara Propertifarm Indonesia | Paket AI dan IoT untuk kesehatan ayam dan FCR | Pembelian Unit |
+| Dokter hewan, TSO, dan Dispernakan Kabupaten Bandung Barat | Laporan kondisi kandang berisi foto dan grafik terstruktur | Penerima laporan |
 
 ### 2.2. Solusi dan Teknologi
 
-BROVER adalah kendaraan inspeksi beroda pembawa kamera dan seperangkat sensor yang berkeliling lorong kandang sesuai jadwal peternak [13]. Saat berkeliling, BROVER memotret kotoran ayam yang ditemukan dengan cahaya seragam untuk diskrining kecerdasan buatan sekaligus memantau suhu, kelembapan, dan tren gas amonia di tiap zona, lalu tetap mencatat udara 24 jam saat parkir di dok. Seluruh hasil dikirim ke aplikasi website untuk evaluasi standar umur dan laporan dokter hewan. Tahap awal memakai kendali web nirkabel dan diarahkan menuju pergerakan otomatis.
+BROVER adalah kendaraan inspeksi beroda pembawa kamera dan seperangkat sensor yang berkeliling lorong kandang sesuai jadwal peternak. Saat berkeliling, BROVER memotret kotoran ayam dengan cahaya seragam untuk diskrining AI sambil memantau suhu, kelembapan, dan tren amonia per zona, lalu tetap memantau kondisi kandang 24 jam saat parkir di dok. Bila lorong terhalang, pekerja dapat mengunggah foto ponsel sebagai cadangan lewat Wi-Fi lokal rover. Tahap awal memakai kendali web nirkabel menuju gerak otomatis.
 
-Agar tetap berjalan saat sinyal putus, BROVER menerapkan arsitektur *edge-cloud*. Komputer mini Raspberry Pi atau Orange Pi di rover mengolah foto dan menyimpan data lokal tanpa internet, lalu menyinkronkannya ke server *cloud* dan aplikasi website saat koneksi pulih. BROVER Saku memproses foto ponsel di *cloud*.
+Dengan arsitektur *edge-cloud*, komputer mini Raspberry Pi atau Orange Pi di rover mengolah foto dan menyimpan data lokal tanpa internet, lalu menyinkronkannya ke *cloud* dan website saat koneksi pulih.
 
 *Tabel 2. Komponen deeptech.*
 
 | Komponen | Peran di BROVER | Manfaat |
 | :--- | :--- | :--- |
-| *Computer vision* di *edge* | Model AI terbuka Apache-2.0 untuk menandai kotoran abnormal di komputer mini rover | Tetap jalan tanpa internet dan legal dijual |
-| IoT dan sistem tertanam | Kendali gerak berem otomatis setengah detik, serta sensor suhu, kelembapan, dan amonia | Aman dekat ayam dan mencatat udara 24 jam |
-| Robotika lapangan | Rover empat roda, kamera dua arah atas-bawah, dan dok pengisian | Foto seragam dan udara banyak zona dalam satu alat |
-| Arsitektur *edge-cloud* | Orange Pi atau Raspberry Pi penyimpan lokal tersinkron ke *cloud* dan web | Data aman saat *offline*, laporan dan Saku mudah diakses |
+| *Computer vision* di *edge* | Model AI Apache-2.0 penanda kotoran abnormal di komputer mini | Jalan *offline* dan legal dijual |
+| IoT dan sistem tertanam | Rem otomatis setengah detik, sensor suhu, kelembapan, amonia | Aman dekat ayam, pantau 24 jam |
+| Robotika lapangan | Rover empat roda, kamera dua posisi, dok pengisian | Foto seragam dan banyak zona |
+| Arsitektur *edge-cloud* | Raspberry Pi atau Orange Pi tersinkron ke *cloud* dan web | Data aman *offline*, akses mudah |
 
 *Tabel 3. BROVER dibanding cara konvensional.*
 
 | Aspek | Cara Konvensional | BROVER |
 | :--- | :--- | :--- |
-| Pengamatan feses | Dilihat sekilas, tidak tercatat | Foto seragam per zona, ditandai AI, dan diarsipkan |
-| Udara | Termometer dinding dibaca sesekali | Suhu, kelembapan, dan tren amonia tercatat 24 jam |
-| Standar umur | Tabel kertas | Evaluasi otomatis ke standar Cobb 500 dan Ross 308 [14, 15] |
-| Laporan | Foto tercecer lewat pesan singkat | Paket bukti terstruktur satu klik |
+| Pengamatan feses | Dilihat sekilas, tidak tercatat | Foto seragam per zona, ditandai AI |
+| Kondisi kandang | Termometer dinding sesekali | Suhu, kelembapan, tren amonia 24 jam |
+| Standar umur | Tabel kertas | Evaluasi otomatis Cobb 500 dan Ross 308 |
+| Laporan | Foto tercecer lewat pesan singkat | Lapor ke dokter hewan satu klik |
 
 *Tabel 4. Posisi terhadap solusi yang ada.*
 
-| Solusi | Fungsi Menurut Sumber Resmi | Perbedaan BROVER |
+| Solusi | Fungsi Sumber Resmi | Perbedaan BROVER |
 | :--- | :--- | :--- |
-| ChickenBoy [16] | Robot di rel atas ayam dengan kamera dan sensor iklim, tanpa harga resmi | Tanpa rel dan dibayar per siklus |
-| Octopus XO [10] | Robot penggaru sekam pencatat iklim seharga 20 sampai 34 ribu euro | Fokus skrining feses, Rp750 ribu per siklus |
-| BroilerX dan Chickin [17] | Kontrol iklim IoT dan pencatatan harian | Skrining feses per zona belum tersedia di laman resmi |
-| Henomaly [18] | Kamera tetap untuk skrining feses | Akurasi turun ke 74,6 sampai 78,2 persen pada data PCR |
+| ChickenBoy | Robot rel atas ayam dengan kamera dan sensor | Tanpa rel, sewa per siklus |
+| Octopus XO | Robot penggaru sekam 20 sampai 34 ribu euro | Fokus feses, Rp750 ribu per siklus |
+| BroilerX dan Chickin | Kontrol iklim IoT dan pencatatan harian | Skrining feses per zona belum ada |
+| Henomaly | Kamera tetap skrining feses | Akurasi turun ke 74,6 sampai 78,2 persen di PCR |
 
-Kebaruan BROVER meliputi foto feses seragam dan udara 24 jam dalam satu alat, data uji lokal feses broiler di atas sekam berlabel dokter hewan yang belum tersedia di data publik [9], serta evaluasi otomatis dengan verifikasi dokter hewan tanpa diagnosis. Batasannya, sensor amonia bersifat kualitatif [19] sehingga ditampilkan sebagai tren, dan akurasi model dilaporkan terpisah untuk foto rover dan HP [20].
+Batasannya, sensor amonia bersifat kualitatif sehingga tampil sebagai tren, dan akurasi dilaporkan terpisah untuk foto rover dan ponsel cadangan.
 
 ### 2.3. Arsitektur dan Cara Kerja Prototype
 
@@ -114,34 +113,32 @@ Kebaruan BROVER meliputi foto feses seragam dan udara 24 jam dalam satu alat, da
 
 *Gambar 1. Arsitektur dan cara kerja BROVER. Sumber: rancangan Tim Asprak.*
 
-BROVER bekerja dalam empat langkah.
+BROVER bekerja dalam empat tahap:
 
-1. **Ambil data:** sensor mencatat udara 24 jam dan rover memotret feses di titik zona sesuai jadwal. Pada BROVER Saku, peternak memotret feses dengan HP.
-2. **Olah:** model CV feses berjalan di komputer *edge* untuk BROVER Kandang dan di server untuk BROVER Saku, sedangkan data udara dibandingkan dengan standar umur.
-3. **Tampilkan:** dasbor menyajikan peringatan, tren harian, dan triase tiga tombol.
-4. **Tindak lanjut:** ABK memeriksa zona, dan laporan satu klik dikirim ke dokter hewan hanya atas persetujuan peternak.
+1. **Ambil data:** sensor memantau kondisi kandang 24 jam dan rover memotret feses terjadwal, dengan ponsel via Wi-Fi lokal sebagai cadangan.
+2. **Olah:** model CV feses berjalan *offline* di *edge* rover, sedangkan data kondisi kandang dibandingkan otomatis dengan standar Cobb 500 dan Ross 308.
+3. **Tampilkan:** dasbor web menyajikan peringatan, tren deplesi, pakan, air, dan triase tiga tombol.
+4. **Tindak lanjut:** ABK memeriksa zona, dan laporan dikirim ke dokter hewan hanya atas izin peternak.
 
-Tabel 5 mengacu pada Permenristekdikti Nomor 42 Tahun 2016 [21].
+*Tabel 5. TKT per subsistem mengacu Permenristekdikti Nomor 42 Tahun 2016.*
 
-*Tabel 5. TKT per subsistem.*
-
-| Subsistem | TKT Saat Ini | Akhir *Bootcamp* | Akhir Program |
+| Subsistem | Saat Ini | Akhir *Bootcamp* | Akhir Program |
 | :--- | :-: | :-: | :-: |
-| Gerak, kendali web, dan rem darurat, rover Tahap 1 sudah lulus uji | 4 | 6 | 7 |
-| Dasbor web, versi awal sudah berjalan | 4 | 6 | 7 |
-| Sensor udara 24 jam dan dok | 3 | 5 | 7 |
+| Gerak, kendali web, rem darurat, purwarupa awal teruji | 4 | 6 | 7 |
+| Dasbor web awal sudah berjalan | 4 | 6 | 7 |
+| Sensor kondisi kandang, suhu dan kelembapan dirakit, amonia dan dok menyusul | 4 | 5 | 7 |
 | CV feses, model belum dilatih | 3 | 5 | 6 sampai 7 |
 | **Sistem utuh** | **3** | **6** | **7** |
 
 ### 2.4. Potensi Pasar, Model Bisnis, dan Rencana Hilirisasi
 
-Jawa Barat memproduksi 765,74 juta ekor broiler per tahun [1]. Target awal adalah peternak binaan Dinas Pangan dan Pertanian Kota Cimahi, peternakan mitra pilot, dan 6 farm mitra PT Zara di Bogor dengan 85.000 ekor. Model dan dasbor yang sama dijual dalam dua paket untuk dua segmen [22]. Survei 100 peternak broiler menunjukkan pengetahuan, bukan biaya, yang paling menentukan kesiapan adopsi IoT [23], sehingga BROVER Saku menjadi jalur coba sebelum BROVER Kandang.
+Produksi broiler Jawa Barat mencapai 765,74 juta ekor per tahun [1], termasuk 11,04 juta ekor di Kabupaten Bandung Barat [6]. Pasar awal mencakup peternak binaan Dispernakan Kabupaten Bandung Barat, peternakan mitra uji coba, serta 6 farm mitra PT Zara di Bogor berkapasitas 85.000 ekor. Wawancara awal dengan Ibu Nirowati, Medik Veteriner Ahli Muda Dispernakan Kabupaten Bandung Barat, mengarahkan BROVER ke peternakan menengah ke atas dengan penekanan pada kejelasan titik impas dan daya tahan alat.
 
-Satu ekor ayam terselamatkan bernilai Rp22.100 sampai Rp36.400, yaitu harga ayam hidup [24, 25] dikurangi sisa pakan pada FCR 1,61 [26] dan harga pakan GPMT [27]. BROVER Kandang impas bagi peternak pada 21 sampai 34 ekor per siklus atau perbaikan FCR sekitar 0,004 pada kandang 10.000 ekor. Tagihan dibayar setelah panen karena RHPP kemitraan terbit 3 sampai 7 hari setelah panen [28].
+Berdasarkan harga ayam, pakan, dan FCR 1,61 [7], satu ekor ayam terselamatkan bernilai Rp22.100 sampai Rp36.400. Di kandang 10.000 ekor, sewa Rp750 ribu per siklus impas pada 21 sampai 34 ekor terselamatkan, kurang dari 0,4 persen populasi, atau perbaikan FCR 0,004. Tagihan dibayar setelah panen mengikuti RHPP 3 sampai 7 hari [8].
 
-Biaya kunjungan tim dihitung dari UMK Kota Cimahi [29] per jam [30] dan umur alat 4 tahun [31], sehingga modal unit kembali dalam 9,7 sampai 13,5 siklus. Pembelian Unit berada di atas batas bawah biaya Rp8,5 sampai 9,4 juta, dan cicilan KUR [32] per siklusnya lebih rendah daripada langganan.
+Biaya perawatan mengacu UMK Kabupaten Bandung Barat 2026 [9] dan umur alat 4 tahun [10], memberi margin kontribusi sewa 81 sampai 92 persen dengan balik modal unit 9,7 sampai 13,4 siklus. Pembelian Unit Rp11,5 juta memberi margin kotor 19 sampai 39 persen dengan cicilan KUR lebih ringan daripada sewa.
 
-Hilirisasi dimulai dengan izin foto Bulan 1, wawancara harga sekitar 10 peternak dan kesepakatan uji coba tertulis Bulan 2, lalu pilot satu sampai dua siklus pada tahap hilirisasi. Tahun 2027 ditargetkan dua unit pilot, tahun 2028 delapan sampai sebelas unit bila LoI PT Zara terwujud, dan tahun 2029 sepuluh sampai lima belas unit agar tim impas, hanya 0,29 persen produksi Jawa Barat [33].
+Hilirisasi dimulai izin foto Bulan 1, wawancara harga dan kesepakatan uji coba Bulan 2, lalu uji lapangan 1 sampai 2 siklus. Target adopsi: 2 unit uji lapangan 2027, 8 sampai 11 unit 2028 bila LoI PT Zara terwujud, dan 10 sampai 15 unit 2029 agar usaha impas.
 
 ---
 
@@ -149,31 +146,31 @@ Hilirisasi dimulai dengan izin foto Bulan 1, wawancara harga sekitar 10 peternak
 
 ![Business Model Canvas BROVER](../06_Project_Concept_BROVER/assets/07_business_model_canvas_brover.png)
 
-*Gambar 2. Business Model Canvas BROVER. Sumber: BPS 2025, paparan PT Zara dan PT Edura, riset harga 29 November 2026, dan olahan Tim Asprak.*
+*Gambar 2. Business Model Canvas BROVER. Sumber: BPS 2025, BPS Jawa Barat 2024, paparan PT Zara dan PT Edura, riset harga 30 November 2026, dan olahan Tim Asprak.*
 
-BMC dibaca dari kanan, yaitu untuk siapa dan nilai apa yang diberikan, lalu ke kiri, yaitu cara menghasilkannya, lalu ke bawah, yaitu biaya dan pendapatan [34]. Isi setiap blok dirangkum pada Tabel 6.
+BMC dibaca dari kanan, yaitu untuk siapa dan nilai apa yang diberikan, lalu ke kiri, yaitu cara menghasilkannya, lalu ke bawah, yaitu biaya dan pendapatan. Isi sembilan blok dirangkum pada Tabel 6.
 
 *Tabel 6. Isi Business Model Canvas BROVER.*
 
 | No | Blok | Pertanyaan Penuntun | Isi |
 | :-: | :--- | :--- | :--- |
-| 1 | *Customer Segments* | Untuk siapa? | Peternak kecil 3.000 sampai 5.000 ekor memakai BROVER Saku. Peternak menengah dan besar mulai 10.000 ekor memakai BROVER Kandang. Pembangun kandang seperti PT Zara memakai Pembelian Unit. |
-| 2 | *Value Propositions* | Mengapa peternak memilih BROVER? | Udara kandang terpantau 24 jam terhadap standar umur. Feses dicek sesuai jadwal lewat foto seragam yang ditandai AI. Bukti terstruktur ke dokter hewan dalam satu klik. Tetap jalan tanpa internet dan dibayar setelah panen. |
-| 3 | *Channels* | Lewat mana sampai ke peternak? | Uji lapangan bersama Dinas Pangan dan Pertanian Kota Cimahi, *bundling* bersama pembangun kandang, serta kanal TSO, *poultry shop*, dan koperasi. |
-| 4 | *Customer Relationships* | Bagaimana pelanggan dijaga? | Pendampingan pasang dok, notifikasi dan grup WhatsApp, serta kunjungan dan laporan hasil per siklus agar kontrak diperpanjang. |
-| 5 | *Revenue Streams* | Dari mana pendapatan? | BROVER Saku Rp75.000 per siklus, BROVER Kandang Rp750.000 per siklus minimal 6 siklus, dan Pembelian Unit Rp11,5 juta. |
-| 6 | *Key Resources* | Apa yang dibutuhkan? | Tim TI ITS dan dokter hewan UNJ, model CV feses dan data uji lokal, armada unit rover, serta HKI berupa hak cipta perangkat lunak dan desain. |
-| 7 | *Key Activities* | Apa yang dikerjakan tim? | Rakit dan uji unit, latih model, kunjungan perawatan dan sanitasi, serta pilot bersama dokter hewan. |
-| 8 | *Key Partners* | Siapa yang membantu? | PT Edura Cipta Gemilang untuk dukungan *in-kind*, PT Zara Propertifarm Indonesia, dokter hewan dan Biologi UNJ, Dinas Pangan dan Pertanian Kota Cimahi, serta pemasok lokal. |
-| 9 | *Cost Structure* | Biaya apa saja? | Modal unit, biaya variabel, dan biaya tetap, dijelaskan di bawah. |
+| 1 | *Customer Segments* | Untuk siapa? | Peternak broiler menengah dan besar mulai 10.000 ekor memakai skema Sewa per Siklus atau Pembelian Unit, serta pembangun kandang seperti PT Zara memakai Pembelian Unit. |
+| 2 | *Value Propositions* | Mengapa peternak memilih BROVER? | Monitoring kondisi kandang 24 jam untuk suhu, kelembapan, dan amonia dibanding standar umur Cobb dan Ross, jalan tanpa internet karena data tersimpan dan diproses di rover, feses dicek terjadwal dengan foto seragam yang ditandai AI, bayar setelah panen mengikuti RHPP dengan perawatan ditanggung pada skema sewa, serta lapor ke dokter hewan lewat bukti foto dan grafik dalam satu klik. |
+| 3 | *Channels* | Lewat mana sampai ke peternak? | Demo dan uji lapangan bersama Dispernakan Kabupaten Bandung Barat lewat UPT Puskeswan, paket bersama pembangun kandang baru, serta kanal TSO dan *poultry shop*. |
+| 4 | *Customer Relationships* | Bagaimana pelanggan dijaga? | Pendampingan pasang dok dan pelatihan ABK di lokasi, notifikasi WhatsApp untuk pengingat putaran dan peringatan, serta kunjungan perawatan dan laporan hasil per siklus agar kontrak berlanjut. |
+| 5 | *Revenue Streams* | Dari mana pendapatan? | Sewa per Siklus Rp750.000 per kandang minimal 6 siklus dengan bayar setelah panen, perawatan ditanggung tim, dan margin kontribusi 81 sampai 92 persen. Pembelian Unit Rp11,5 juta per unit dengan garansi satu tahun, opsi KUR, dan margin kotor 19 sampai 39 persen. |
+| 6 | *Key Resources* | Apa yang dibutuhkan? | Tim multidisiplin TI, teknisi IoT, dan dokter hewan, armada unit rover untuk skema sewa, model CV feses terbuka Apache-2.0 dan data uji lokal feses broiler berlabel dokter hewan, serta HKI berupa hak cipta perangkat lunak dan desain industri. |
+| 7 | *Key Activities* | Apa yang dikerjakan tim? | Rakit dan uji unit rover, sensor, dan dok, latih model AI CV feses dari data uji lokal, kunjungan perawatan dan sanitasi unit, serta uji lapangan di kandang mitra bersama dokter hewan. |
+| 8 | *Key Partners* | Siapa yang membantu? | PT Zara Propertifarm Indonesia untuk paket kandang baru, PT Edura Cipta Gemilang untuk dukungan *in-kind*, Dispernakan Kabupaten Bandung Barat, peternakan broiler mitra uji coba, serta pemasok komponen dan jasa manufaktur lokal. |
+| 9 | *Cost Structure* | Biaya apa saja? | Modal unit, biaya variabel per siklus, dan biaya tetap, dijelaskan di bawah. |
 
 Arti setiap biaya pada blok *Cost Structure* dan posisi HKI dijelaskan berikut ini.
-- **Modal unit:** HPP Rp8,18 juta eceran atau sekitar Rp6,71 juta grosir, kembali dari langganan dalam 9,7 sampai 13,5 siklus.
-- **Biaya variabel:** biaya yang bertambah setiap ada satu unit lagi yang dilayani, yaitu kunjungan teknisi 2 sampai 4 jam sesuai upah UMK per jam, BBM, dan cadangan sensor, sebesar Rp54.600 sampai 120.500 per unit per siklus.
-- **Biaya tetap:** biaya yang dibayar berapa pun jumlah unitnya, yaitu server Rp139.000 per bulan. Mulai 10 sampai 15 unit, usaha menggaji satu teknisi tetap.
-- **HKI** masuk *Key Resources* sebagai sumber daya intelektual. Biayanya kecil dan sekali, yaitu Rp200.000 per pencatatan ciptaan dan Rp250.000 per desain industri untuk lembaga pendidikan [35].
+- **Modal unit:** HPP Rp8,18 juta eceran atau sekitar Rp6,71 juta grosir, kembali dari skema sewa dalam 9,7 sampai 13,4 siklus sebelum umur ekonomis 4 tahun berakhir.
+- **Biaya variabel:** biaya yang bertambah setiap ada satu unit sewa yang dilayani, yaitu kunjungan teknisi 2 sampai 4 jam berbasis UMK Kabupaten Bandung Barat per jam, BBM, dan cadangan penggantian sensor, sebesar Rp53.400 sampai Rp118.000 per unit per siklus.
+- **Biaya tetap:** biaya yang dibayar berapa pun jumlah unitnya, yaitu server Rp139.000 per bulan. Mulai 10 sampai 15 unit aktif, usaha menggaji satu teknisi penuh waktu dengan total biaya tetap Rp49,48 juta per tahun.
+- **HKI** masuk *Key Resources* sebagai sumber daya intelektual. Tarif pendaftaran untuk lembaga pendidikan kecil dan sekali bayar, yaitu Rp200.000 per pencatatan ciptaan dan Rp250.000 per desain industri sesuai PP Nomor 45 Tahun 2024.
 
-Unit hanya melayani satu kandang selama kontrak. Bila dipindahkan, unit menjalani protokol pembersihan dan disinfeksi delapan langkah yang mengacu pada WOAH Bab 6.5 [36].
+Satu unit sewa hanya melayani satu kandang selama masa kontrak minimal enam siklus. Sewa antarpeternakan jangka pendek dilarang. Apabila unit dipindahkan ke peternakan lain setelah kontrak selesai, unit wajib menjalani protokol delapan langkah pembersihan dan disinfeksi peralatan sesuai pedoman biosekuriti unggas Organisasi Kesehatan Hewan Dunia.
 
 ---
 
@@ -194,25 +191,25 @@ Masa *bootcamp* dan *prototyping* berlangsung tiga bulan, yaitu Bulan 1 sampai B
 | 5 | Firmware: sensor jarak, pencatatan 24 jam, pengingat putaran | Reza |  | ■ | ■ | ■ | ■ |  |  |  |  |  |  |  |
 | 6 | Dasbor tahap 1: standar umur, catatan ABK, notifikasi | Reza, Daffan |  |  | ■ | ■ | ■ | ■ |  |  |  |  |  |  |
 | 7 | Rakit Tahap 3: motor, driver, baterai, ban, casing, *carrier PCB* | Hikari |  |  |  | ■ | ■ | ■ |  |  |  |  |  |  |
-| 8 | Data uji lokal: foto rover dan HP berpasangan, validasi label | Arya, Bu Atin |  |  |  | ■ | ■ | ■ | ■ |  |  |  |  |  |
+| 8 | Data uji lokal: foto kamera rover dan ponsel cadangan, validasi label | Arya, Bu Atin |  |  |  | ■ | ■ | ■ | ■ |  |  |  |  |  |
 | 9 | Wawancara kesediaan membayar sekitar 10 peternak | Daffan |  |  |  |  | ■ | ■ | ■ |  |  |  |  |  |
 | 10 | Kesepakatan uji coba tertulis dengan Dinas dan peternakan mitra | Hikari, Bu Atin |  |  |  |  |  | ■ | ■ | ■ |  |  |  |  |
 | 11 | Migrasi model INT8 ke komputer *edge* ber-NPU | Arya |  |  |  |  |  | ■ | ■ | ■ |  |  |  |  |
 | 12 | Uji bak sekam lembap | Hikari, Reza |  |  |  |  |  |  | ■ | ■ |  |  |  |  |
 | 13 | Dasbor tahap 2: triase 3 tombol dan laporan 1-klik | Reza, Daffan |  |  |  |  |  |  | ■ | ■ | ■ |  |  |  |
 | 14 | Dok, uji baterai minimal 3 jam, dan kalibrasi sensor amonia | Hikari, Bu Atin |  |  |  |  |  |  |  |  | ■ | ■ |  |  |
-| 15 | Jalur server BROVER Saku | Arya |  |  |  |  |  |  |  |  | ■ | ■ | ■ |  |
+| 15 | Evaluasi ulang, optimasi akurasi, dan uji ketahanan model INT8 di komputer *edge* | Arya |  |  |  |  |  |  |  |  | ■ | ■ | ■ |  |
 | 16 | Integrasi, uji KPI, dan sesi pendek di kandang mitra | Seluruh tim |  |  |  |  |  |  |  |  |  | ■ | ■ | ■ |
 | 17 | *Pitch deck*, BMC final, video demo | Daffan, Hikari |  |  |  |  |  |  |  |  |  |  | ■ | ■ |
 
 Target akhir setiap bulan mengikuti batang pada Tabel 7.
 - **Bulan 1:** rover Tahap 2 dan model *baseline* berjalan, komponen Tahap 3 tiba, dan izin foto dari peternakan mitra ditandatangani.
 - **Bulan 2:** rover lolos uji bak sekam, model berjalan di komputer *edge* ber-NPU, data uji lokal terkumpul, wawancara harga selesai, dan kesepakatan uji coba tertulis ditandatangani.
-- **Bulan 3:** purwarupa utuh siap demo, KPI terukur, dan video demo selesai.
+- **Bulan 3:** purwarupa utuh siap demo, model INT8 teroptimasi dan teruji ketahanannya, KPI terukur, serta video demo selesai.
 
 ### 4.2. Peta Jalan dan Target Kesiapterapan Teknologi
 
-Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada TKT 4. Targetnya TKT 6 pada akhir *bootcamp* Bulan 3, yaitu demonstrasi purwarupa di lingkungan relevan, dan TKT 7 pada akhir tahap hilirisasi, yaitu demonstrasi di kandang mitra. Kenaikan dibuat bertahap karena uji di lingkungan relevan harus mendahului uji di lingkungan sebenarnya [37], dan teknologi peternakan presisi unggas belum banyak menjadi produk komersial [38]. Target F1 0,80 dipilih karena akurasi model feses turun ke 0,69 sampai 0,78 saat diuji pada data dari sumber berbeda [18, 20].
+Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak, dasbor awal, dan rakitan sensor suhu serta kelembapan di TKT 4. Targetnya TKT 6 pada akhir *bootcamp* Bulan 3, yaitu demonstrasi di lingkungan relevan, dan TKT 7 pada akhir tahap hilirisasi di kandang mitra. Kenaikan bertahap memastikan uji lingkungan relevan mendahului uji sebenarnya. Target F1 0,80 dipilih karena akurasi model feses sering turun ke 0,69 sampai 0,78 pada sumber foto kandang berbeda.
 
 *Tabel 8. Milestone teknis.*
 
@@ -220,17 +217,17 @@ Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada T
 | :--- | :--- | :--- |
 | M1 | Akhir Bulan 1 | Servo kamera dan sensor tampil di dasbor, model *baseline* berjalan di Raspberry Pi |
 | M2 | Akhir Bulan 2 | Rover lolos bak sekam lembap, model INT8 berjalan di komputer *edge*, kesepakatan uji coba tertulis |
-| M3 | Akhir Bulan 3 | Video FPV di bawah 400 ms, rem aktif paling lama 500 ms, *runtime* minimal 3 jam, data sensor 24 jam minimal 95 persen lengkap, dan F1 per sumber foto dengan target 0,80 |
+| M3 | Akhir Bulan 3 | Video FPV di bawah 400 ms, rem aktif paling lama 500 ms, *runtime* minimal 3 jam, data sensor 24 jam minimal 95 persen lengkap, dan F1 dengan target 0,80 |
 | M4 | Demo Day dan Business Matching | Demo alat dan LoI adopsi |
-| M5 | Tahap hilirisasi, 4 bulan | Pilot satu sampai dua siklus, laporan evaluasi efek, draf HKI |
+| M5 | Tahap hilirisasi, 4 bulan | Uji lapangan satu sampai dua siklus, laporan evaluasi efek, draf HKI |
 
 *Tabel 9. Risiko dan mitigasi.*
 
 | Risiko Teknis | Mitigasi |
 | :--- | :--- |
 | Rover kandas di sekam lembap | Ban besar dan motor *metal-gear*, diuji di bak sekam Bulan 2 |
-| Akurasi turun pada foto HP | Data uji berpasangan rover dan HP, Saku dirilis setelah akurasi terukur |
-| Sensor amonia kualitatif | Ditampilkan sebagai tren dan dikalibrasi terhadap alat acuan saat pilot |
+| Akurasi turun di kandang baru | Lampu LED seragam, data uji lokal berlabel dokter hewan, tombol Terlihat Normal |
+| Sensor amonia kualitatif | Ditampilkan sebagai tren dan dikalibrasi terhadap alat acuan saat uji lapangan |
 
 ### 4.3. Target Luaran dan Indikator Keberhasilan
 
@@ -238,14 +235,14 @@ Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada T
 
 | Jenis Luaran | Luaran | Indikator Keberhasilan | Waktu |
 | :--- | :--- | :--- | :--- |
-| Produk fisik | Purwarupa BROVER Kandang: rover, seperangkat sensor, dan dok | Lulus KPI keselamatan, *runtime* minimal 3 jam, uji bak sekam, dan sesi pendek di kandang | Akhir Bulan 3 |
+| Produk fisik | Purwarupa BROVER: rover, seperangkat sensor, dan dok | Lulus KPI keselamatan, *runtime* minimal 3 jam, uji bak sekam, dan sesi pendek di kandang | Akhir Bulan 3 |
 | Produk digital | Dasbor PWA dan halaman kendali rover | Panel standar umur, tren harian, triase, dan laporan satu klik berjalan | Akhir Bulan 3 |
-| Model AI | Detektor feses Apache-2.0 dalam format ONNX dan INT8 untuk NPU | F1 pada data uji lokal dilaporkan per sumber foto | Akhir Bulan 3 |
+| Model AI | Detektor feses Apache-2.0 dalam format ONNX dan INT8 untuk NPU | F1 pada data uji lokal dilaporkan terpisah untuk foto rover dan ponsel cadangan | Akhir Bulan 3 |
 | Data | Data uji lokal feses broiler di atas sekam dengan label yang divalidasi dokter hewan | Jumlah sampel dan sebaran kelas dilaporkan | Bulan 2 |
-| Dokumentasi | Laporan uji fungsi, spesifikasi teknis, SOP sanitasi, protokol pemindahan unit | Dokumen lengkap dan dipakai saat pilot | Bulan 3 sampai Demo Day |
+| Dokumentasi | Laporan uji fungsi, spesifikasi teknis, SOP sanitasi, protokol pemindahan unit | Dokumen lengkap dan dipakai saat uji lapangan | Bulan 3 sampai Demo Day |
 | HKI | Draf hak cipta perangkat lunak dan desain *carrier PCB*, kajian paten sederhana | Draf diajukan | Tahap hilirisasi |
 | Kesiapan adopsi | *Pitch deck*, BMC, kesepakatan uji coba tertulis, LoI adopsi | Dokumen bertanda tangan | Kesepakatan Bulan 2 dan LoI saat Business Matching |
-| Pilot | Data satu sampai dua siklus penuh | Deplesi dan FCR dibandingkan dengan pembanding dan titik impas | Akhir tahap hilirisasi |
+| Uji lapangan | Data satu sampai dua siklus penuh | Deplesi dan FCR dibandingkan dengan pembanding dan titik impas | Akhir tahap hilirisasi |
 
 ---
 
@@ -254,10 +251,10 @@ Sistem utuh saat ini berada pada TKT 3, dengan subsistem gerak dan dasbor pada T
 | No | Nama Anggota | Program Studi atau Keahlian | Peran dalam Tim |
 | :-: | :--- | :--- | :--- |
 | 1 | M. Hikari Reiziq Rakhmadinta, Ketua | Teknologi Informasi ITS, bidang perancangan produk, konsep produk IoT, dan manajemen proyek. Sedang menyusun Tugas Akhir tentang deteksi objek feses ayam di perangkat *edge* | *Hustler*: perancangan produk dan konsep produk IoT, pengadaan dan perakitan perangkat keras, kemitraan, *pitching*, manajemen tim, administrasi |
-| 2 | Ahmad Syauqi Reza, Anggota 1 | Teknologi Informasi ITS, bidang arsitektur sistem, IoT, website, dan *backend* | *Hacker*: arsitektur sistem, IoT dan firmware ESP32, website, *backend* Golang |
-| 3 | Arya Bisma Putra Refman, Anggota 2 | Teknologi Informasi ITS, bidang *deep learning* dan *computer vision* | *Hacker*: CV feses, yaitu data, pelatihan, kuantisasi INT8, evaluasi, inferensi, dan server BROVER Saku |
-| 4 | Aditya Reza Daffansyah, Anggota 3 | Teknologi Informasi ITS, bidang desain produk dan UI/UX | *Hipster*: desain UI/UX dasbor dan casing, BMC, proposal, wawancara harga |
-| 5 | Dr. drh. Atin Supiyani, M.Si., Anggota 4 | Biologi UNJ, bidang fisiologi dan kesehatan hewan | Pakar domain veteriner: validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan |
+| 2 | Dr. drh. Atin Supiyani, M.Si., Anggota 1 | Biologi UNJ, bidang fisiologi dan kesehatan hewan | Pakar domain veteriner: validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan |
+| 3 | Ahmad Syauqi Reza, Anggota 2 | Teknologi Informasi ITS, bidang arsitektur sistem, IoT, website, dan *backend* | *Hacker*: arsitektur sistem, IoT dan firmware ESP32, website, *backend* Golang |
+| 4 | Arya Bisma Putra Refman, Anggota 3 | Teknologi Informasi ITS, bidang *deep learning* dan *computer vision* | *Hacker*: CV feses, yaitu data, pelatihan, kuantisasi INT8, evaluasi, dan optimasi inferensi di perangkat *edge* |
+| 5 | Aditya Reza Daffansyah, Anggota 4 | Teknologi Informasi ITS, bidang desain produk dan UI/UX | *Hipster*: desain UI/UX dasbor dan casing, BMC, proposal, wawancara harga |
 
 Rekam jejak setiap anggota, yaitu prestasi, publikasi, dan proyek, **diisi tim**.
 
@@ -269,7 +266,7 @@ Hikari sebagai ketua bertindak sebagai manajer proyek. Tim rapat sinkronisasi IT
 | :--- | :--- | :--- |
 | Produk dan konsep produk IoT, pengadaan, serta rakit perangkat keras | Hikari | Reza |
 | Arsitektur sistem, firmware, website, dan *backend* | Reza | Daffan untuk desain UI |
-| *Computer vision* feses dan server BROVER Saku | Arya | Bu Atin untuk validasi label |
+| *Computer vision* feses dan inferensi *edge* | Arya | Bu Atin untuk validasi label |
 | Validasi biologi dan etika uji lapangan | Bu Atin | Hikari |
 | Kemitraan, *pitching*, dan administrasi | Hikari | Daffan |
 | Desain, BMC, proposal, dan wawancara harga | Daffan | Hikari |
@@ -282,7 +279,7 @@ Portofolio ketua dan anggota tim dilampirkan pada salinan docx di luar repositor
 - formulir pendaftaran
 - kartu identitas atau KTM
 - pakta integritas
-- tautan foto atau video purwarupa, **diisi tim**, yaitu rover Tahap 1 berjalan lewat web, uji rem darurat 500 ms, dan dasbor awal
+- dokumentasi wawancara lapangan dan tautan foto atau video purwarupa awal, yaitu rover berjalan lewat web, uji rem darurat 500 ms, dan dasbor awal
 - hasil pengisian Katsinov.
 
 ---
@@ -290,43 +287,15 @@ Portofolio ketua dan anggota tim dilampirkan pada salinan docx di luar repositor
 ## 6. Daftar Pustaka
 
 1. Badan Pusat Statistik. Produksi daging ayam ras pedaging menurut provinsi [Internet]. Jakarta: BPS; 2025 [dikutip 28 Nov 2026]. Tersedia dari: https://www.bps.go.id/id/statistics-table/2/NDg4IzI=/produksi-daging-ayam-ras-pedaging-menurut-provinsi.html
-2. Sumiati, Fadilah R, Darmawan A, Nadia R. Invited review: challenges and constraints to the sustainability of poultry farming in Indonesia. Anim Biosci. 2025;38(4):802-817. doi:10.5713/ab.24.0678
-3. PT Medion Technical Education & Consultation. Overview of poultry disease analysis 2025 & disease projection 2026 [Internet]. Bandung: PT Medion; 2026 [dikutip 28 Nov 2026]. Tersedia dari: https://www.medion.co.id/en/info-medion/overview-of-poultry-disease-analysis-2025-disease-projection-2026/
-4. Hartady T, Sugandi SD, Viqih M. A Case of Avian Influenza Co-Infection and Multifactorial Diseases in a Broiler Chicken Farm in Majalengka, West Java, Indonesia. Vet Sci. 2026;13(4):364. doi:10.3390/vetsci13040364
-5. Sunandar, Suandy I, Nurbiyanti N, Arief RA, Rachmawati AD, Pertela G, et al. Pola penggunaan anti mikrob pada peternakan mandiri ayam broiler di Kabupaten Bogor. Acta Vet Indones. 2024;12(1):83-90.
-6. Wilcox CH, Anang A, Asmara IY, Mayasari N, Siahaan MN, Sandilands V. Factors affecting animal welfare on commercial broiler chicken farms in West Java, Indonesia. Anim Welf. 2025;34:e78. doi:10.1017/awf.2025.10052
-7. Miles DM, Branton SL, Lott BD. Atmospheric Ammonia is Detrimental to the Performance of Modern Commercial Broilers. Poult Sci. 2004;83(10):1650-1654. doi:10.1093/ps/83.10.1650
-8. detikFinance. Harga ayam di kandang anjlok lagi [Internet]. Jakarta: detikcom; 4 Okt 2026 [dikutip 28 Nov 2026]. Tersedia dari: https://finance.detik.com/berita-ekonomi-bisnis/d-8691259/harga-ayam-di-kandang-anjlok-lagi
-9. Machuve D, Nwankwo E, Mduma N, Mbelwa J. Poultry diseases diagnostics models using deep learning. Front Artif Intell. 2022;5:733345. doi:10.3389/frai.2022.733345
-10. Octopus Biosafety. FAQ: XO broiler robot [Internet] [dikutip 28 Nov 2026]. Tersedia dari: https://www.octopusbiosafety.com/en/faq/xo-en/
-11. PT Zara Propertifarm Indonesia. Bedah syarat dan tuntas proposal Hackathon 2026: case study in poultry business industry [materi sosialisasi]. Jakarta: Hackathon Deep Tech UNJ 2026; 2026. hal. 11.
-12. Dinas Pangan dan Pertanian Kota Cimahi. Rencana strategis Dinas Pangan dan Pertanian tahun 2025-2029 [Internet]. Cimahi: Pemerintah Kota Cimahi; 2025 [dikutip 28 Nov 2026]. Tersedia dari: https://ppid.cimahikota.go.id/image/document/dinas-pangan-dan-pertanian-rencana-strategis-dinas-pangan-dan-pertanian-tahun-2025-2029.pdf
-13. Dennis IC, Abeyesinghe SM, Demmers TGM. The behaviour of commercial broilers in response to a mobile robot. Br Poult Sci. 2020;61(5):483-492. doi:10.1080/00071668.2020.1759785
-14. Cobb-Vantress. Cobb broiler management guide [Internet]. Siloam Springs: Cobb; 2021 [dikutip 28 Nov 2026]. Tersedia dari: https://www.cobbgenetics.com/assets/Cobb-Files/Broiler-Guide_English-2021-min.pdf
-15. Aviagen. Ross broiler management handbook [Internet]. Huntsville: Aviagen; 2025 [dikutip 28 Nov 2026]. Tersedia dari: https://aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-Handbook-EN.pdf
-16. Big Dutchman. ChickenBoy [brosur] [dikutip 28 Nov 2026]. Tersedia dari: https://cdn.bigdutchman.com/fileadmin/content/poultry/products/en/Poultry-growing-ChickenBoy-Big-Dutchman-en.pdf
-17. BroilerX. Smartfarm IoT [Internet]. Yogyakarta: BroilerX [dikutip 28 Nov 2026]. Tersedia dari: https://www.broilerx.com/teknologi/iot
-18. Rai R. Henomaly dan dasbor aremyhens.fit [perangkat lunak]. GitHub; 2026 [dikutip 28 Nov 2026]. Tersedia dari: https://github.com/RishitRai/Henomaly
-19. DFRobot. SEN0567 NH3 sensor wiki [Internet] [dikutip 28 Nov 2026]. Tersedia dari: https://wiki.dfrobot.com/sen0567/
-20. Chidziwisano G, Samikwa E, Daka C. Deep learning methods for poultry disease prediction using images. Comput Electron Agric. 2025;230:109765. doi:10.1016/j.compag.2024.109765
-21. Kementerian Riset, Teknologi, dan Pendidikan Tinggi RI. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 42 Tahun 2016 tentang Pengukuran dan Penetapan Tingkat Kesiapterapan Teknologi. Berita Negara RI Tahun 2016 Nomor 1010.
-22. Shapiro C, Varian HR. Versioning: the smart way to sell information. Harv Bus Rev. 1998;76(6):106-114.
-23. Sutanto A, Tonda R, Rahayu ID, Widodo W, Saadu M, Rahmawati A, et al. Analysis of Readiness Factors Influencing IoT Adoption in the Broiler Industry: Economic Implications in Malang Raya. BIO Web Conf. 2025;201:04001. doi:10.1051/bioconf/202520104001
-24. detikFinance. Alasan harga ayam di peternak dipatok paling murah Rp 19.500/kg [Internet]. Jakarta: detikcom; 7 Jul 2026 [dikutip 28 Nov 2026]. Tersedia dari: https://finance.detik.com/berita-ekonomi-bisnis/d-8562724/alasan-harga-ayam-di-peternak-dipatok-paling-murah-rp-19-500-kg
-25. Badan Pangan Nasional. Peraturan Badan Pangan Nasional Nomor 6 Tahun 2024 tentang Harga Acuan Pembelian di Tingkat Produsen dan Harga Acuan Penjualan di Tingkat Konsumen Komoditas Jagung, Telur Ayam Ras, dan Daging Ayam Ras. Jakarta: Bapanas; 2024.
-26. Zulfan, Daud M, Ikram F. Performance comparison of broiler chickens reared in closed versus stage slatted-floor open-sided houses: a case study of broiler farmers under an inti-plasma partnership model in Indonesia. Acta Sci Anim Sci. 2025;48:e74435. doi:10.4025/actascianimsci.v48i1.74435
-27. Kontan. Harga pakan naik, peternak ayam hadapi tekanan margin [Internet]. 2026 Sep 19 [dikutip 29 Nov 2026]. Tersedia dari: https://industri.kontan.co.id/news/harga-pakan-naik-peternak-ayam-hadapi-tekanan-margin
-28. Amam, Harsita PA. Evaluasi usaha ternak ayam broiler sistem kemitraan inti plasma berbasis index performance (IP). Jurnal Peternakan. 2024;21(1):48-57.
-29. Hukumonline. Besaran UMP dan UMK Jawa Barat 2026 [Internet]. 2026 Jan 2 [dikutip 29 Nov 2026]. Tersedia dari: https://www.hukumonline.com/berita/a/ump-dan-umk-jabar-2026-lt695805af72d43
-30. Pemerintah Republik Indonesia. Peraturan Pemerintah Nomor 35 Tahun 2021 tentang Perjanjian Kerja Waktu Tertentu, Alih Daya, Waktu Kerja dan Waktu Istirahat, dan Pemutusan Hubungan Kerja. Jakarta; 2021.
-31. Kementerian Keuangan RI. Peraturan Menteri Keuangan Nomor 72 Tahun 2023 tentang Penyusutan Harta Berwujud dan/atau Amortisasi Harta Tak Berwujud untuk Keperluan Perpajakan. Jakarta: Kementerian Keuangan; 2023.
-32. Kontan. Pemerintah gelontorkan penyaluran kredit program Rp 332 triliun pada 2026 [Internet]. 2026 Jan 27 [dikutip 29 Nov 2026]. Tersedia dari: https://nasional.kontan.co.id/news/pemerintah-gelontorkan-penyaluran-kredit-program-rp-332-triliun-pada-2026
-33. Rogers EM. Diffusion of innovations. 5th ed. New York: Free Press; 2003.
-34. Osterwalder A, Pigneur Y. Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers. Hoboken: John Wiley & Sons; 2010.
-35. Pemerintah Republik Indonesia. Peraturan Pemerintah Nomor 45 Tahun 2024 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Hukum dan Hak Asasi Manusia. Jakarta; 2024. Tersedia dari: https://peraturan.go.id/files/pp-no-45-tahun-2024.pdf
-36. World Organisation for Animal Health. Terrestrial Animal Health Code: Chapter 6.5 Biosecurity procedures in poultry production [Internet]. Paris: WOAH [dikutip 28 Nov 2026]. Tersedia dari: https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf
-37. Mankins JC. Technology readiness assessments: A retrospective. Acta Astronaut. 2009;65(9-10):1216-1223. doi:10.1016/j.actaastro.2009.03.058
-38. Rowe E, Dawkins MS, Gebhardt-Henrich SG. A Systematic Review of Precision Livestock Farming in the Poultry Sector: Is Technology Focussed on Improving Bird Welfare? Animals. 2019;9(9):614. doi:10.3390/ani9090614
+2. PT Medion Technical Education & Consultation. Overview of poultry disease analysis 2025 & disease projection 2026 [Internet]. Bandung: PT Medion; 2026 [dikutip 28 Nov 2026]. Tersedia dari: https://www.medion.co.id/en/info-medion/overview-of-poultry-disease-analysis-2025-disease-projection-2026/
+3. Sunandar, Suandy I, Nurbiyanti N, Arief RA, Rachmawati AD, Pertela G, et al. Pola penggunaan anti mikrob pada peternakan mandiri ayam broiler di Kabupaten Bogor. Acta Vet Indones. 2024;12(1):83-90.
+4. Wilcox CH, Anang A, Asmara IY, Mayasari N, Siahaan MN, Sandilands V. Factors affecting animal welfare on commercial broiler chicken farms in West Java, Indonesia. Anim Welf. 2025;34:e78. doi:10.1017/awf.2025.10052
+5. Octopus Biosafety. FAQ: XO broiler robot [Internet] [dikutip 28 Nov 2026]. Tersedia dari: https://www.octopusbiosafety.com/en/faq/xo-en/
+6. Badan Pusat Statistik Provinsi Jawa Barat. Populasi ternak unggas menurut kabupaten/kota dan jenis unggas di Provinsi Jawa Barat tahun 2023 [Internet]. Bandung: BPS Provinsi Jawa Barat; 2024 [dikutip 30 Nov 2026]. Tersedia dari: https://jabar.bps.go.id/id
+7. Zulfan, Daud M, Ikram F. Performance comparison of broiler chickens reared in closed versus stage slatted-floor open-sided houses: a case study of broiler farmers under an inti-plasma partnership model in Indonesia. Acta Sci Anim Sci. 2025;48:e74435. doi:10.4025/actascianimsci.v48i1.74435
+8. Amam, Harsita PA. Evaluasi usaha ternak ayam broiler sistem kemitraan inti plasma berbasis index performance (IP). Jurnal Peternakan. 2024;21(1):48-57.
+9. Hukumonline. Besaran UMP dan UMK Jawa Barat 2026 [Internet]. 2026 Jan 2 [dikutip 29 Nov 2026]. Tersedia dari: https://www.hukumonline.com/berita/a/ump-dan-umk-jabar-2026-lt695805af72d43
+10. Kementerian Keuangan RI. Peraturan Menteri Keuangan Nomor 72 Tahun 2023 tentang Penyusutan Harta Berwujud dan/atau Amortisasi Harta Tak Berwujud untuk Keperluan Perpajakan. Jakarta: Kementerian Keuangan; 2023.
 
 ---
 
@@ -336,11 +305,11 @@ Dihitung otomatis tanpa nomor sitasi dan sintaks gambar; isi tabel ikut dihitung
 
 | Bagian | Batas Template | Jumlah Kata |
 | :--- | :-: | :-: |
-| 1. Executive Summary | 500 | 480 |
-| 2.1 Deskripsi permasalahan dan target pengguna | bagian dari 1.000 | 175 |
-| 2.2 Solusi dan teknologi | 500 | 430 |
-| 2.3 Arsitektur dan cara kerja | 250 | 154 |
-| 2.4 Pasar, model bisnis, dan hilirisasi | 250 | 233 |
-| **Total Bab 2** | **1.000** | **992** |
-| 4.2 Peta jalan dan target TKT | 250 | 246 |
+| 1. Executive Summary | 500 | 386 |
+| 2.1 Deskripsi permasalahan dan target pengguna | bagian dari 1.000 | 140 |
+| 2.2 Solusi dan teknologi | 500 | 325 |
+| 2.3 Arsitektur dan cara kerja | 250 | 145 |
+| 2.4 Pasar, model bisnis, dan hilirisasi | 250 | 216 |
+| **Total Bab 2** | **1.000** | **826** |
+| 4.2 Peta jalan dan target TKT | 250 | 233 |
 

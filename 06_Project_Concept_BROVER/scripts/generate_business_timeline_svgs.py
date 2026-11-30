@@ -227,18 +227,18 @@ def build_svg_4c() -> str:
 
     nodes = "\n".join([
         uf_node(cx[0], y_l1, nw, nh, "1", "Setup Awal Siklus",
-                "Pilih paket, bibit Cobb/Ross,", "& tanggal DOC masuk (1×)", *green),
+                "Pilih bibit Cobb/Ross,", "tanggal DOC & populasi (1×)", *green),
         uf_node(cx[1], y_l1, nw, nh, "2", "Foto Feses Terjadwal",
-                "Kandang: notifikasi, setir rover", "Saku: foto feses dari HP", *green),
+                "Notifikasi, setir rover; atau", "foto HP cadangan via Wi-Fi lokal", *green),
         uf_node(cx[2], y_l1, nw, nh, "3", "Isi Catatan Harian",
                 "Deplesi, pakan, air, vaksin", "& ceklis gejala pernapasan", *green),
         uf_node(cx[4], y_l1, nw, nh, "6", "Triase 3 Tombol",
                 "Akan Saya Cek, Terlihat", "Normal, atau Laporkan",
                 "#F59E0B", "#D97706", "#FFFFFF", bg="#FFFBEB"),
         uf_node(cx[5], y_l1, nw, nh, "7", "Selesai & Sanitasi",
-                "Kandang: rover ke dok lalu", "sikat, disinfeksi, keringkan", *green),
+                "Rover kembali ke dok lalu", "sikat, disinfeksi, keringkan", *green),
         uf_node(cx[1], y_l2, nw, nh, "4", "Skrining Feses (CV)",
-                "Kandang: di edge, offline", "Saku: antre, lalu ke server",
+                "Berjalan offline di komputer", "edge rover (Apache-2.0 INT8)",
                 "#0D9488", "#0F766E", "#FFFFFF"),
         uf_node(cx[2], y_l2, nw, nh, "5", "Evaluasi & Bukti",
                 "Udara 24 jam vs standar umur,", "cuaca BMKG & catatan ABK", *blue),
@@ -262,7 +262,7 @@ def build_svg_4c() -> str:
     <line x1="{cx[0] + nw + 2:.1f}" y1="{m1}" x2="{cx[1] - 4:.1f}" y2="{m1}" stroke="#059669" stroke-width="3" marker-end="url(#arrGreen)"/>
     <line x1="{cx[1] + nw + 2:.1f}" y1="{m1}" x2="{cx[2] - 4:.1f}" y2="{m1}" stroke="#059669" stroke-width="3" marker-end="url(#arrGreen)"/>
     <line x1="{vx(1):.1f}" y1="{y_l1 + nh + 2}" x2="{vx(1):.1f}" y2="{y_l2 - 4}" stroke="#0D9488" stroke-width="3" marker-end="url(#arrTeal)"/>
-    {tag(vx(1) + 8, l1_y + l1_h - 6, 128, "Wi-Fi lokal / unggah", "#CCFBF1", "#0F766E")}
+    {tag(vx(1) + 8, l1_y + l1_h - 6, 128, "Wi-Fi lokal rover", "#CCFBF1", "#0F766E")}
     <line x1="{vx(2):.1f}" y1="{y_l1 + nh + 2}" x2="{vx(2):.1f}" y2="{y_l2 - 4}" stroke="#2563EB" stroke-width="3" marker-end="url(#arrBlue)"/>
     {tag(vx(2) + 8, l1_y + l1_h - 6, 86, "Data harian", "#DBEAFE", "#1D4ED8")}
     <line x1="{cx[1] + nw + 2:.1f}" y1="{m2}" x2="{cx[2] - 4:.1f}" y2="{m2}" stroke="#2563EB" stroke-width="3" marker-end="url(#arrBlue)"/>
@@ -293,7 +293,7 @@ def build_svg_4c() -> str:
         lane(l1_y, l1_h, "#ECFDF5", "#6EE7B7", "#059669", ic_farmer(cxr, l1_y + 66, "#047857"),
              "PETERNAK / ABK", "Operator & Penentu", "Tindakan di Kandang", "#D1FAE5", 66)
         + lane(l2_y, l2_h, "#EFF6FF", "#93C5FD", "#2563EB", ic_rover_web(cxr, l2_y + 66, "#1D4ED8"),
-               "SISTEM BROVER", "Kandang: Komputer Edge", "Saku: Server Pusat", "#DBEAFE", 66)
+               "SISTEM BROVER", "Komputer Edge (Offline)", "& Sinkron Server Cloud", "#DBEAFE", 66)
         + lane(l3_y, l3_h, "#FFF1F2", "#FDA4AF", "#E11D48", ic_vet(cxr, l3_y + 58, "#BE123C"),
                "DOKTER HEWAN", "Pemeriksaan Klinis &", "Keputusan Pengobatan", "#FFE4E6", 58)
     )
@@ -305,7 +305,7 @@ def build_svg_4c() -> str:
   <rect x="{pb_x:.1f}" y="{pb_y}" width="{pb_w:.1f}" height="104" rx="12" fill="#FFFFFF" stroke="#FECDD3" stroke-width="1.4"/>
   <text x="{pb_x + 18:.1f}" y="{pb_y + 26}" font-family="'Montserrat', sans-serif" font-size="11.8" font-weight="700" fill="#9F1239">Privasi, Persetujuan &amp; Batas Peran AI:</text>
   <text x="{pb_x + 18:.1f}" y="{pb_y + 48}" {body}>Data kandang hanya dikirim ke dokter hewan bila peternak menekan tombol Laporkan.</text>
-  <text x="{pb_x + 18:.1f}" y="{pb_y + 67}" {body}>Foto BROVER Saku disimpan di server hanya dengan persetujuan peternak.</text>
+  <text x="{pb_x + 18:.1f}" y="{pb_y + 67}" {body}>Data inti disimpan lokal di rover (SQLite) dan disinkronkan saat internet tersedia.</text>
   <text x="{pb_x + 18:.1f}" y="{pb_y + 86}" {body}>AI hanya skrining, bukan diagnosis; dasbor tidak pernah menampilkan resep atau dosis antibiotik.</text>"""
 
     return f"""<?xml version="1.0" encoding="UTF-8"?>
@@ -324,7 +324,7 @@ def build_svg_4c() -> str:
   <rect x="{w / 2 - 202}" y="16" width="404" height="24" rx="12" fill="#DCFCE7"/>
   <text x="{w / 2}" y="32" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#166534">USER FLOW SISTEM INSPEKSI BROVER</text>
   <text x="{w / 2}" y="69" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="25" font-weight="800" fill="#0F172A">Alur Penggunaan Harian: Peternak, Sistem &amp; Dokter Hewan</text>
-  <text x="{w / 2}" y="96" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.5" fill="#475569">BROVER Kandang mengambil data dengan rover, BROVER Saku dengan foto HP; keduanya memakai evaluasi, triase 3 tombol &amp; laporan yang sama</text>
+  <text x="{w / 2}" y="96" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.5" fill="#475569">Rover memotret feses dan mencatat udara 24 jam secara offline (foto HP via Wi-Fi lokal sebagai cadangan), bermuara di triase 3 tombol &amp; laporan 1-klik</text>
   {lanes}
   {privacy}
   {nodes}
@@ -364,11 +364,11 @@ def build_svg_06() -> str:
             "meaning_1": "Pembuktian konsep & uji fungsi di lab",
             "meaning_2": "(Permenristekdikti No. 42 Tahun 2016)",
             "bullets": [
-                "Rover Tahap 1 dirakit & lulus uji jalan",
-                "Kendali web Wi-Fi lokal & rem 500 ms",
-                "Dasbor web versi awal berjalan",
+                "Purwarupa awal dirakit (4WD, RPi, webcam)",
+                "Kendali web Wi-Fi lokal, rem 500 ms, SHT",
+                "Dasbor awal jalan; sensor gas menyusul",
             ],
-            "proof": "Video uji jalan rover & dasbor awal",
+            "proof": "Video uji purwarupa awal & dasbor",
         },
         {
             "tkt": "TKT 5–6",
@@ -404,11 +404,11 @@ def build_svg_06() -> str:
             "meaning_1": "Demonstrasi sistem di kandang sebenarnya",
             "meaning_2": "(Permenristekdikti No. 42 Tahun 2016)",
             "bullets": [
-                "Pilot 1–2 siklus di kandang mitra",
+                "Uji lapangan 1–2 siklus di kandang",
                 "Validasi skrining bersama dokter hewan",
                 "Kalibrasi SEN0567 & SOP sanitasi roda",
             ],
-            "proof": "Laporan pilot & evaluasi deplesi, FCR",
+            "proof": "Laporan uji lapangan, deplesi & FCR",
         },
         {
             "tkt": "TKT 8–9",
@@ -426,9 +426,9 @@ def build_svg_06() -> str:
             "bullets": [
                 "HKI terdaftar & produksi batch kecil",
                 "Lanjutan: CV navigasi & jadwal otomatis",
-                "Riset: CO₂, kamera termal, mikrofon tetap",
+                "Riset: kamera termal, CO₂ & aplikasi HP",
             ],
-            "proof": "Paket Saku & Kandang dipakai peternak",
+            "proof": "Skema Sewa & Pembelian Unit berjalan",
         },
     ]
 
@@ -605,63 +605,61 @@ def build_svg_07() -> str:
     # Numbers follow the Strategyzer design order; subtitles are guiding questions for lay readers.
     blocks = "\n".join([
         bmc_block(xs[0], top_y, col_w, top_h, "8 · Key Partners", "Siapa yang membantu?", [
+            ("PT Zara Propertifarm", "Paket bersama kandang baru"),
             ("PT Edura Cipta Gemilang", "Dukungan in-kind alat & rakit"),
-            ("PT Zara Propertifarm", "Calon mitra bundling kandang"),
-            ("Dokter Hewan & Biologi UNJ", "Validasi gejala & label data"),
-            ("Dinas Pangan & Pertanian", "Uji lapangan Kota Cimahi"),
-            ("Pemasok Lokal", "Komponen & server dalam negeri"),
+            ("Dispernakan Kab. Bandung Barat", "Uji lapangan & UPT Puskeswan"),
+            ("Peternakan Broiler Mitra", "Lokasi data uji & uji lapangan"),
+            ("Pemasok Lokal", "Komponen & jasa manufaktur RI"),
         ], "#0F766E", "#F0FDFA", "#5EEAD4", "#0D9488", ic_handshake),
 
         bmc_block(xs[1], top_y, col_w, half_h, "7 · Key Activities", "Apa yang dikerjakan tim?", [
-            ("Rakit & Uji Unit", "Rover, sensor & dok"),
-            ("Latih Model AI", "CV feses dari data lokal"),
-            ("Kunjungan Perawatan", "Servis & sanitasi unit"),
-            ("Pilot Bersama Dokter Hewan", "Uji di kandang mitra"),
+            ("Rakit & Uji Unit", "Rover, sensor & dok pengisian"),
+            ("Latih Model AI", "CV feses dari data uji lokal"),
+            ("Kunjungan Perawatan", "Servis berkala & sanitasi unit"),
+            ("Uji Lapangan di Kandang Mitra", "Validasi bersama dokter hewan"),
         ], "#2563EB", "#EFF6FF", "#93C5FD", "#2563EB", ic_checklist),
 
         bmc_block(xs[1], top_y + half_h + gap, col_w, half_h, "6 · Key Resources", "Apa yang dibutuhkan?", [
-            ("Tim ITS & Dokter Hewan UNJ", "4 TI + 1 dokter hewan"),
-            ("Model AI & Data Uji Lokal", "Berlabel dokter hewan"),
-            ("Armada Unit Rover", "Modal paket langganan"),
-            ("HKI", "Hak cipta software & desain"),
+            ("Tim Multidisiplin", "TI, teknisi IoT & dokter hewan"),
+            ("Armada Unit Rover", "Modal skema sewa per kandang"),
+            ("Model AI & Data Lokal", "Apache-2.0 & foto berlabel drh."),
+            ("HKI", "Hak cipta software & desain PCB"),
         ], "#0284C7", "#F0F9FF", "#7DD3FC", "#0284C7", ic_layers),
 
         bmc_block(xs[2], top_y, col_w, top_h, "2 · Value Propositions", "Mengapa peternak memilih BROVER?", [
-            ("Udara Terpantau 24 Jam", "Dibanding standar umur Cobb/Ross"),
-            ("Feses Dicek Terjadwal", "Foto seragam, ditandai AI"),
-            ("Bukti Terstruktur ke Dokter Hewan", "Laporan 1 klik: foto & grafik"),
-            ("Tetap Jalan Tanpa Internet", "Data tersimpan di rover"),
-            ("Bayar Setelah Panen", "Rp75 rb atau Rp750 rb/siklus"),
+            ("Monitoring Kondisi Kandang 24 Jam", "Suhu, kelembapan & amonia vs Cobb/Ross"),
+            ("Jalan Tanpa Internet", "Data tersimpan & diproses di rover"),
+            ("Feses Dicek Terjadwal", "Foto seragam yang ditandai AI"),
+            ("Bayar Setelah Panen", "Ikut RHPP; perawatan ditanggung sewa"),
+            ("Lapor ke Dokter Hewan", "Bukti foto & grafik dalam satu klik"),
         ], "#D97706", "#FFFBEB", "#FCD34D", "#D97706", ic_bulb),
 
         bmc_block(xs[3], top_y, col_w, half_h, "4 · Customer Relationships", "Bagaimana pelanggan dijaga?", [
-            ("Pendampingan Pasang", "Pasang dok & latih ABK"),
-            ("Notifikasi & WhatsApp", "Pengingat putaran & peringatan"),
-            ("Kunjungan per Siklus", "Laporan hasil agar kontrak lanjut"),
+            ("Pendampingan Pasang", "Pasang dok & latih ABK di lokasi"),
+            ("Notifikasi WhatsApp", "Pengingat putaran & peringatan"),
+            ("Perawatan & Laporan Siklus", "Kunjungan rutin agar sewa berlanjut"),
         ], "#7C3AED", "#F5F3FF", "#C4B5FD", "#7C3AED", ic_chat),
 
         bmc_block(xs[3], top_y + half_h + gap, col_w, half_h, "3 · Channels", "Lewat mana sampai ke peternak?", [
-            ("Dinas Pangan & Pertanian", "Demo & uji lapangan"),
+            ("Dispernakan Kab. Bandung Barat", "Demo & uji lapangan Puskeswan"),
             ("Pembangun Kandang", "Dipaketkan dengan kandang baru"),
-            ("TSO, Poultry Shop, Koperasi", "Dekat peternak sehari-hari"),
+            ("TSO & Poultry Shop", "Kanal dekat peternak sehari-hari"),
         ], "#6366F1", "#EEF2FF", "#A5B4FC", "#6366F1", ic_truck),
 
         bmc_block(xs[4], top_y, col_w, top_h, "1 · Customer Segments", "Untuk siapa?", [
-            ("Peternak Kecil", "3.000–5.000 ekor → BROVER Saku"),
-            ("Peternak Menengah–Besar", "≥10.000 ekor → BROVER Kandang"),
-            ("Pembangun Kandang (B2B)", "PT Zara/KANOPIS → Pembelian Unit"),
+            ("Peternak Menengah–Besar", "Mulai 10.000 ekor · Sewa / Beli Unit"),
+            ("Pembangun Kandang", "PT Zara / KANOPIS · Pembelian Unit"),
         ], "#059669", "#ECFDF5", "#6EE7B7", "#059669", ic_users),
 
         bmc_block(m, bot_y, bot_w, bot_h, "9 · Cost Structure", "Biaya apa saja?", [
-            ("Modal Unit: HPP Rp8,18 jt eceran · Rp6,71 jt grosir", "Investasi per rover, kembali dalam 9,7–13,5 siklus"),
-            ("Biaya Variabel: Rp54.600–120.500 per unit per siklus", "Naik setiap unit bertambah: kunjungan teknisi, BBM, cadangan sensor"),
-            ("Biaya Tetap: server Rp139 rb per bulan", "Dibayar berapa pun jumlah unit; teknisi tetap saat 10–15 unit"),
+            ("Modal Unit: HPP Rp8,18 jt eceran · Rp6,71 jt grosir", "Umur ekonomis 4 tahun; balik modal sewa 9,7–13,4 siklus"),
+            ("Biaya Variabel: Rp53.400–118.000 per unit per siklus", "Teknisi 2–4 jam (UMK KBB Rp23.033/jam), BBM, cadangan sensor"),
+            ("Biaya Tetap: server Rp139 rb/bulan (Rp49,48 jt/thn saat 10–15 unit)", "Mulai 10–15 unit aktif usaha menggaji 1 teknisi penuh waktu"),
         ], "#BE123C", "#FFF1F2", "#FDA4AF", "#E11D48", ic_receipt),
 
         bmc_block(m + bot_w + gap, bot_y, bot_w, bot_h, "5 · Revenue Streams", "Dari mana pendapatan?", [
-            ("BROVER Saku: Rp75.000 per siklus", "Foto HP, tanpa perangkat, dibayar setelah panen"),
-            ("BROVER Kandang: Rp750.000 per siklus", "Rover per kandang, kontrak minimal 6 siklus"),
-            ("Pembelian Unit: Rp11,5 juta", "Termasuk cloud 6 siklus, lalu opsional Rp75 rb/siklus"),
+            ("Sewa per Siklus: Rp750.000/siklus per kandang", "Min. 6 siklus, bayar setelah panen, perawatan tim · margin kontribusi 81–92%"),
+            ("Pembelian Unit: Rp11,5 juta per unit", "Kepemilikan penuh, garansi 1 tahun, opsi KUR · margin kotor 19–39%"),
         ], "#047857", "#ECFDF5", "#6EE7B7", "#059669", ic_coin),
     ])
 
@@ -675,12 +673,12 @@ def build_svg_07() -> str:
   <rect width="{w}" height="{h}" fill="#FFFFFF"/>
 
   <text x="800" y="44" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="27" font-weight="800" fill="#0F172A">Business Model Canvas BROVER</text>
-  <text x="800" y="69" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13" fill="#475569">Baca dari kanan: untuk siapa dan nilai apa (1–2), lalu cara sampai dan menjaga pelanggan (3–4), pendapatan (5), sumber daya dan kegiatan (6–8), dan biaya (9)</text>
+  <text x="800" y="69" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13" fill="#475569">Satu produk BROVER dengan dua aliran pendapatan utama: Sewa per Siklus dan Pembelian Unit</text>
 
   {blocks}
 
   <rect x="36" y="892" width="1528" height="34" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="800" y="913.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kerangka: Osterwalder &amp; Pigneur (2010)  |  Sumber angka: BPS 2025, paparan mitra, riset harga 29 November 2026, concept Bab 9.2</text>
+  <text x="800" y="913.5" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kerangka: Osterwalder &amp; Pigneur (2010)  |  Sumber: BPS 2025, BPS Jabar 2024, paparan mitra, UMK KBB 2026, riset harga 30 November 2026</text>
 </svg>
 """
 
@@ -712,7 +710,7 @@ def build_svg_08() -> str:
         (1, 3, "BOOTCAMP & PROTOTYPING", "#2563EB"),
         (4, 1, "DEMO DAY", "#D97706"),
         (5, 1, "MATCHING", "#7C3AED"),
-        (6, 4, "PILOT TESTING & HILIRISASI", "#059669"),
+        (6, 4, "UJI LAPANGAN & HILIRISASI", "#059669"),
     ]
 
     # Phase duration strip (replaces explicit calendar year strip)
@@ -721,7 +719,7 @@ def build_svg_08() -> str:
         (1, 3, "3 Bulan Purwarupa (Bulan 1–3)"),
         (4, 1, "1 Bln"),
         (5, 1, "1 Bln"),
-        (6, 4, "4 Bulan Hilirisasi & Pilot"),
+        (6, 4, "4 Bulan Uji Lapangan & Hilirisasi"),
     ]
 
     # 13 one-line tasks in staircase order (start_week, end_week in [0..40], end exclusive); Bulan 1-3 rows match Bab 9.7
@@ -731,14 +729,14 @@ def build_svg_08() -> str:
         ("3", "Rover Tahap 2 & Pengadaan Tahap 3", 4, 7, "#1D4ED8", "Unit Tahap 2 berjalan"),
         ("4", "Model CV Feses Apache-2.0 → INT8 di NPU", 4, 12, "#3B82F6", "Model ONNX & INT8"),
         ("5", "Dasbor Web, Catatan ABK & Laporan 1-Klik", 6, 13, "#0284C7", "Dasbor siap uji"),
-        ("6", "Data Uji Lokal Foto Rover & HP Berpasangan", 7, 11, "#0369A1", "Data berlabel dokter hewan"),
+        ("6", "Data Uji Lokal Foto Rover & Ponsel Cadangan", 7, 11, "#0369A1", "Data berlabel dokter hewan"),
         ("7", "Rakit Tahap 3 & Uji Bak Sekam", 7, 12, "#1E40AF", "Traksi teruji"),
         ("8", "Kesepakatan Uji Coba Tertulis dengan Mitra", 9, 12, "#7C3AED", "Surat bertanda tangan"),
-        ("9", "Jalur Server BROVER Saku & Integrasi KPI", 12, 16, "#1E3A8A", "Purwarupa siap demo"),
+        ("9", "Optimasi Model INT8 Edge & Integrasi KPI", 12, 16, "#1E3A8A", "Purwarupa siap demo"),
         ("10", "Pitch Deck, Demo Alat & Demo Day", 14, 20, "#D97706", "Demonstrasi di depan juri"),
         ("11", "Business Matching, LoI & Pendampingan HKI", 20, 24, "#7C3AED", "LoI adopsi"),
-        ("12", "Pilot Siklus Penuh di Kandang Mitra", 24, 40, "#059669", "Data 1–2 siklus penuh"),
-        ("13", "Pendaftaran HKI & Laporan Akhir", 28, 40, "#047857", "Draf HKI & laporan pilot"),
+        ("12", "Uji Lapangan Siklus Penuh di Kandang", 24, 40, "#059669", "Data 1–2 siklus penuh"),
+        ("13", "Pendaftaran HKI & Laporan Akhir", 28, 40, "#047857", "Draf HKI & laporan uji"),
     ]
 
     hdr_h1 = 30  # Phase row
@@ -816,7 +814,7 @@ def build_svg_08() -> str:
         ("#2563EB", "Bootcamp & Prototyping"),
         ("#D97706", "Demo Day"),
         ("#7C3AED", "Business Matching"),
-        ("#059669", "Pilot Testing & Hilirisasi"),
+        ("#059669", "Uji Lapangan & Hilirisasi"),
     ]
     # Center legend nicely across 1864px bar
     total_leg_w = sum(len(t) * 7.6 + 68 for _, t in legend_items) - 36
@@ -907,20 +905,20 @@ def build_svg_08b() -> str:
         ("5", "Firmware: sensor jarak, pencatatan 24 jam, pengingat putaran", "Reza", 2, 5, HW),
         ("6", "Dasbor tahap 1: standar umur, catatan ABK, notifikasi", "Reza, Daffan", 3, 6, SW),
         ("7", "Rakit Tahap 3: motor, driver, baterai, ban, casing, carrier PCB", "Hikari", 4, 6, HW),
-        ("8", "Data uji lokal: foto rover dan HP berpasangan, validasi label", "Arya, Bu Atin", 4, 7, AI),
+        ("8", "Data uji lokal: foto kamera rover dan ponsel cadangan, validasi label", "Arya, Bu Atin", 4, 7, AI),
         ("9", "Wawancara kesediaan membayar sekitar 10 peternak", "Daffan", 5, 7, PARTNER),
         ("10", "Kesepakatan uji coba tertulis dengan Dinas dan peternakan mitra", "Hikari, Bu Atin", 6, 8, PARTNER),
         ("11", "Migrasi model INT8 ke komputer edge ber-NPU", "Arya", 6, 8, AI),
         ("12", "Uji bak sekam lembap", "Hikari, Reza", 7, 8, HW),
         ("13", "Dasbor tahap 2: triase 3 tombol dan laporan 1-klik", "Reza, Daffan", 7, 9, SW),
         ("14", "Dok, uji baterai minimal 3 jam, dan kalibrasi sensor amonia", "Hikari, Bu Atin", 9, 10, HW),
-        ("15", "Jalur server BROVER Saku", "Arya", 9, 11, SW),
+        ("15", "Evaluasi ulang, optimasi akurasi, dan uji ketahanan model INT8 di komputer edge", "Arya", 9, 11, AI),
         ("16", "Integrasi, uji KPI, dan sesi pendek di kandang mitra", "Seluruh tim", 10, 12, SW),
         ("17", "Pitch deck, BMC final, video demo", "Daffan, Hikari", 11, 12, SW),
     ]
     month_targets = [(0, "Rover Tahap 2 & model jalan; izin foto"),
                      (4, "Lolos uji sekam; model di edge; kesepakatan"),
-                     (8, "Purwarupa siap demo; KPI terukur")]
+                     (8, "Model INT8 teroptimasi; purwarupa siap demo")]
     table_h = hdr_tot + len(tasks) * row_h + ms_h
     ms_y = ty + hdr_tot + len(tasks) * row_h
 
@@ -1017,34 +1015,33 @@ def build_svg_08b() -> str:
 
 
 # ==============================================================================
-# DIAGRAM 09: Farmer break-even per package vs normal mortality + price comparison
+# DIAGRAM 09: Farmer break-even (Sewa & Pembelian Unit) + What-If ROI Simulation
 # ==============================================================================
 def build_svg_09() -> str:
     w, h = 1600, 820
-    KAND, SAKU, TRACK = "#2563EB", "#D97706", "#CBD5E1"
+    SEWA, BELI, TRACK = "#2563EB", "#059669", "#CBD5E1"
     INK, INK2, MUTE = "#0F172A", "#334155", "#64748B"
-    v_low, v_high = 22_118, 36_358      # Rp per saved bird (Bab 9.2 D, model_v2)
+    v_low, v_high = 22_126, 36_364      # Rp per saved bird (Bab 9.2 D)
     lp_x, lp_y, lp_w, lp_h = 36, 92, 960, 664
     lab_x = lp_x + 28
-    x0 = lp_x + 300
-    x1 = lp_x + lp_w - 70
+    x0 = lp_x + 306
+    x1 = lp_x + lp_w - 72
     vmax = 500.0
 
     def sx(v: float) -> float:
         return x0 + v / vmax * (x1 - x0)
 
-    # colour, package line, house line, normal deaths (drawn), deaths label, package price, BE label, share label
+    # colour, scheme line, house line, normal deaths (drawn), deaths label, eff_price_per_cycle, BE label, share label
     rows = [
-        (KAND, "BROVER Kandang · Rp750 rb", "Kandang tertutup 10.000 ekor", 247.0, "247 ekor", 750_000, "21–34 ekor", "8,4–13,7%"),
-        (KAND, "BROVER Kandang · Rp750 rb", "Kandang tertutup 15.000 ekor", 370.5, "370 ekor", 750_000, "21–34 ekor", "5,6–9,2%"),
-        (KAND, "BROVER Kandang · Rp750 rb", "Kandang tertutup 20.000 ekor", 494.0, "494 ekor", 750_000, "21–34 ekor", "4,2–6,9%"),
-        (SAKU, "BROVER Saku · Rp75 rb", "Kandang terbuka 3.000 ekor", 136.2, "136 ekor", 75_000, "2,1–3,4 ekor", "1,5–2,5%"),
-        (SAKU, "BROVER Saku · Rp75 rb", "Kandang terbuka 5.000 ekor", 227.0, "227 ekor", 75_000, "2,1–3,4 ekor", "0,9–1,5%"),
+        (SEWA, "Sewa BROVER · Rp750 rb/siklus", "Kandang tertutup 10.000 ekor", 247.0, "247 ekor", 750_000, "21–34 ekor (<0,4% pop.)", "8,4–13,7%"),
+        (SEWA, "Sewa BROVER · Rp750 rb/siklus", "Kandang tertutup 15.000 ekor", 370.5, "370 ekor", 750_000, "21–34 ekor (<0,3% pop.)", "5,6–9,2%"),
+        (SEWA, "Sewa BROVER · Rp750 rb/siklus", "Kandang tertutup 20.000 ekor", 494.0, "494 ekor", 750_000, "21–34 ekor (<0,2% pop.)", "4,2–6,9%"),
+        (BELI, "Beli Unit · Rp11,5 jt (4 thn)", "Rata-rata per siklus (10.000 ekor)", 247.0, "247 ekor", 383_333, "8–17 ekor/siklus", "3,3–7,0%"),
     ]
-    first_yc, step = lp_y + 168, 88
-    bar_h = 20
+    first_yc, step = lp_y + 178, 108
+    bar_h = 22
     plot = []
-    axis_y = first_yc + (len(rows) - 1) * step + 34
+    axis_y = first_yc + (len(rows) - 1) * step + 40
     for tick in range(0, 501, 100):
         gx = sx(tick)
         plot.append(f'<line x1="{gx:.1f}" y1="{first_yc - 44}" x2="{gx:.1f}" y2="{axis_y}" stroke="#E2E8F0" stroke-width="1"/>'
@@ -1055,14 +1052,15 @@ def build_svg_09() -> str:
     for i, (col, pkg, house, deaths, deaths_lbl, price, be_lbl, share_lbl) in enumerate(rows):
         yc = first_yc + i * step
         by = yc - bar_h / 2
-        be_min, be_max = price / v_high, price / v_low
+        be_min = (11_500_000 / 39 / v_high) if col == BELI else (price / v_high)
+        be_max = (11_500_000 / 30 / v_low) if col == BELI else (price / v_low)
         x_min = max(sx(be_min), x0 + 2.5)
         x_max = max(sx(be_max), x_min + 1.5)
         plot.append(
             f'<circle cx="{lab_x + 6}" cy="{yc - 10}" r="6" fill="{col}"/>'
-            f'<text x="{lab_x + 20}" y="{yc - 6}" font-family="\'Montserrat\', sans-serif" font-size="12.4" font-weight="800" fill="{INK}">{escape(pkg)}</text>'
-            f'<text x="{lab_x + 20}" y="{yc + 13}" font-family="\'Open Sans\', sans-serif" font-size="11.6" fill="{INK2}">{escape(house)}</text>'
-            f'<text x="{x0}" y="{by - 8}" font-family="\'Open Sans\', sans-serif" font-size="11.4" fill="{INK2}">Titik impas <tspan font-weight="800" fill="{INK}">{escape(be_lbl)}</tspan> = {escape(share_lbl)} dari kematian normal</text>'
+            f'<text x="{lab_x + 20}" y="{yc - 6}" font-family="\'Montserrat\', sans-serif" font-size="12.2" font-weight="800" fill="{INK}">{escape(pkg)}</text>'
+            f'<text x="{lab_x + 20}" y="{yc + 13}" font-family="\'Open Sans\', sans-serif" font-size="11.4" fill="{INK2}">{escape(house)}</text>'
+            f'<text x="{x0}" y="{by - 8}" font-family="\'Open Sans\', sans-serif" font-size="11.4" fill="{INK2}">Titik impas <tspan font-weight="800" fill="{INK}">{escape(be_lbl)}</tspan> = {escape(share_lbl)} kematian normal</text>'
             f'<rect x="{x0}" y="{by}" width="{sx(deaths) - x0:.1f}" height="{bar_h}" rx="4" fill="{TRACK}"/>'
             f'<rect x="{x0}" y="{by}" width="{x_max - x0:.1f}" height="{bar_h}" rx="4" fill="{col}" opacity="0.45"/>'
             f'<rect x="{x0}" y="{by}" width="{x_min - x0:.1f}" height="{bar_h}" rx="4" fill="{col}"/>'
@@ -1070,22 +1068,22 @@ def build_svg_09() -> str:
             f'<text x="{sx(deaths) + 8:.1f}" y="{yc + 4.5}" font-family="\'Montserrat\', sans-serif" font-size="12" font-weight="800" fill="{INK}">{deaths_lbl}</text>'
         )
 
-    leg_y = lp_y + 98
+    leg_y = lp_y + 100
     legend = (
-        f'<rect x="{lab_x}" y="{leg_y - 11}" width="14" height="14" rx="3" fill="{KAND}"/>'
-        f'<text x="{lab_x + 20}" y="{leg_y}" font-family="\'Open Sans\', sans-serif" font-size="11.4" font-weight="600" fill="{INK2}">BROVER Kandang</text>'
-        f'<rect x="{lab_x + 142}" y="{leg_y - 11}" width="14" height="14" rx="3" fill="{SAKU}"/>'
-        f'<text x="{lab_x + 162}" y="{leg_y}" font-family="\'Open Sans\', sans-serif" font-size="11.4" font-weight="600" fill="{INK2}">BROVER Saku</text>'
-        f'<rect x="{lab_x + 268}" y="{leg_y - 11}" width="14" height="14" rx="3" fill="{KAND}" opacity="0.45"/>'
-        f'<text x="{lab_x + 288}" y="{leg_y}" font-family="\'Open Sans\', sans-serif" font-size="11.4" font-weight="600" fill="{INK2}">Warna pucat: rentang sampai nilai ayam terendah</text>'
-        f'<rect x="{lab_x + 610}" y="{leg_y - 11}" width="14" height="14" rx="3" fill="{TRACK}"/>'
-        f'<text x="{lab_x + 630}" y="{leg_y}" font-family="\'Open Sans\', sans-serif" font-size="11.4" font-weight="600" fill="{INK2}">Kematian normal per siklus</text>'
+        f'<rect x="{lab_x}" y="{leg_y - 11}" width="14" height="14" rx="3" fill="{SEWA}"/>'
+        f'<text x="{lab_x + 20}" y="{leg_y}" font-family="\'Open Sans\', sans-serif" font-size="11.4" font-weight="600" fill="{INK2}">Sewa per Siklus</text>'
+        f'<rect x="{lab_x + 136}" y="{leg_y - 11}" width="14" height="14" rx="3" fill="{BELI}"/>'
+        f'<text x="{lab_x + 156}" y="{leg_y}" font-family="\'Open Sans\', sans-serif" font-size="11.4" font-weight="600" fill="{INK2}">Pembelian Unit (4 thn)</text>'
+        f'<rect x="{lab_x + 314}" y="{leg_y - 11}" width="14" height="14" rx="3" fill="{SEWA}" opacity="0.45"/>'
+        f'<text x="{lab_x + 334}" y="{leg_y}" font-family="\'Open Sans\', sans-serif" font-size="11.4" font-weight="600" fill="{INK2}">Rentang nilai ayam terendah</text>'
+        f'<rect x="{lab_x + 528}" y="{leg_y - 11}" width="14" height="14" rx="3" fill="{TRACK}"/>'
+        f'<text x="{lab_x + 548}" y="{leg_y}" font-family="\'Open Sans\', sans-serif" font-size="11.4" font-weight="600" fill="{INK2}">Kematian normal per siklus</text>'
     )
 
     rx, rw = 1020, 544
-    c1_y, c1_h = 92, 214
-    c2_y, c2_h = 322, 270
-    c3_y, c3_h = 608, 148
+    c1_y, c1_h = 92, 212
+    c2_y, c2_h = 320, 200
+    c3_y, c3_h = 536, 220
 
     def card(y: float, hh: float, head: str, title: str, tint: str, border: str) -> str:
         return (f'<rect x="{rx}" y="{y}" width="{rw}" height="{hh}" rx="18" fill="{tint}" stroke="{border}" stroke-width="1.8" filter="url(#cardShadow)"/>'
@@ -1097,12 +1095,12 @@ def build_svg_09() -> str:
                 f'font-weight="{weight}" fill="{fill}">{escape(s)}</text>')
 
     c1 = (card(c1_y, c1_h, "#0F766E", "Nilai 1 Ekor Ayam Terselamatkan", "#FFFFFF", "#5EEAD4")
-          + txt(rx + 22, c1_y + 84, "Rp22.100 – Rp36.400 per ekor", 22, 800, INK, font="Montserrat")
-          + txt(rx + 22, c1_y + 112, "= bobot panen 2,0 kg × harga ayam hidup Rp19.500–25.000/kg", 11.6, 600)
-          + txt(rx + 22, c1_y + 132, "− sisa pakan ~1,73 kg × harga pakan Rp7.882–9.754/kg", 11.6, 600)
-          + txt(rx + 22, c1_y + 158, "Ayam terselamatkan hari ke-21 (0,925 kg); FCR grower–finisher 1,61", 10.6, 400, MUTE)
-          + txt(rx + 22, c1_y + 175, "(Zulfan et al., 2025). Harga ayam: Kementan 2026 dan Perbadan 6/2024.", 10.6, 400, MUTE)
-          + txt(rx + 22, c1_y + 192, "Harga pakan: simulasi GPMT Mei 2025 & Agustus 2026 (Kontan, 19 Sep 2026).", 10.6, 400, MUTE))
+          + txt(rx + 22, c1_y + 82, "Rp22.100 – Rp36.400 per ekor", 22, 800, INK, font="Montserrat")
+          + txt(rx + 22, c1_y + 110, "= bobot panen 2,0 kg × harga ayam hidup Rp19.500–25.000/kg", 11.6, 600)
+          + txt(rx + 22, c1_y + 130, "− sisa pakan ~1,73 kg × harga pakan Rp7.882–9.754/kg", 11.6, 600)
+          + txt(rx + 22, c1_y + 156, "Ayam terselamatkan hari ke-21 (0,925 kg); FCR 1,61 (Zulfan et al., 2025).", 10.6, 400, MUTE)
+          + txt(rx + 22, c1_y + 174, "Umur pakai ekonomis perangkat: 4 tahun / 30–39 siklus (PMK 72/2023).", 10.6, 400, MUTE)
+          + txt(rx + 22, c1_y + 192, "Harga ayam: Kementan 2026 & Perbadan 6/2024; pakan: GPMT 2025–2026.", 10.6, 400, MUTE))
 
     def price_row(y: float, dot: str, ring: bool, name: str, price: str, desc: str) -> str:
         mark = (f'<circle cx="{rx + 30}" cy="{y - 4}" r="6" fill="#FFFFFF" stroke="{dot}" stroke-width="2.4"/>' if ring
@@ -1111,24 +1109,23 @@ def build_svg_09() -> str:
                 + txt(rx + rw - 22, y, price, 12.6, 800, INK, anchor="end", font="Montserrat")
                 + txt(rx + 44, y + 19, desc, 11, 400, "#475569"))
 
-    c2 = (card(c2_y, c2_h, "#1D4ED8", "Harga Paket BROVER", "#FFFFFF", "#93C5FD")
-          + price_row(c2_y + 78, SAKU, False, "BROVER Saku", "Rp75.000 / siklus", "Foto HP, tanpa perangkat, tanpa kontrak minimum")
-          + f'<line x1="{rx + 22}" y1="{c2_y + 110}" x2="{rx + rw - 22}" y2="{c2_y + 110}" stroke="#E2E8F0" stroke-width="1"/>'
-          + price_row(c2_y + 138, KAND, False, "BROVER Kandang · Langganan", "Rp750.000 / siklus", "Rover per kandang, minimal 6 siklus, perawatan oleh tim")
-          + f'<line x1="{rx + 22}" y1="{c2_y + 170}" x2="{rx + rw - 22}" y2="{c2_y + 170}" stroke="#E2E8F0" stroke-width="1"/>'
-          + price_row(c2_y + 198, KAND, True, "BROVER Kandang · Pembelian Unit", "Rp11,5 jt / unit", "Termasuk cloud 6 siklus, lalu iuran opsional Rp75 rb/siklus")
-          + txt(rx + 22, c2_y + 250, "Ditagih setelah panen, saat RHPP terbit (Amam & Harsita, 2024).", 10.6, 400, MUTE))
+    c2 = (card(c2_y, c2_h, "#1D4ED8", "Dua Skema Komersial BROVER", "#FFFFFF", "#93C5FD")
+          + price_row(c2_y + 82, SEWA, False, "Sewa per Siklus", "Rp750.000 / siklus", "Per kandang, min. 6 siklus, perawatan tim, margin 81–92%")
+          + f'<line x1="{rx + 22}" y1="{c2_y + 116}" x2="{rx + rw - 22}" y2="{c2_y + 116}" stroke="#E2E8F0" stroke-width="1"/>'
+          + price_row(c2_y + 144, BELI, False, "Pembelian Unit", "Rp11,5 jt / unit", "Garansi 1 thn, opsi KUR Rp425–563 rb/siklus, margin 19–39%")
+          + txt(rx + 22, c2_y + 184, "Tagihan sewa dibayar setelah panen saat RHPP terbit (Amam & Harsita, 2024).", 10.5, 400, MUTE))
 
     def fcr_row(y: float, dot: str, name: str, val: str) -> str:
         return (f'<circle cx="{rx + 30}" cy="{y - 4}" r="5.5" fill="{dot}"/>'
-                + txt(rx + 44, y, name, 11.8, 600, INK2)
-                + txt(rx + rw - 22, y, val, 12.4, 800, INK, anchor="end", font="Montserrat"))
+                + txt(rx + 44, y, name, 11.4, 600, INK2)
+                + txt(rx + rw - 22, y, val, 11.8, 800, INK, anchor="end", font="Montserrat"))
 
-    c3 = (card(c3_y, c3_h, "#047857", "Atau Impas lewat Perbaikan FCR", "#FFFFFF", "#6EE7B7")
-          + fcr_row(c3_y + 72, KAND, "Kandang, tertutup 10.000 ekor", "FCR turun 0,004–0,005")
-          + fcr_row(c3_y + 95, KAND, "Kandang, tertutup 20.000 ekor", "FCR turun 0,002")
-          + fcr_row(c3_y + 118, SAKU, "Saku, terbuka 3.000 ekor", "FCR turun 0,0013–0,0017")
-          + txt(rx + 22, c3_y + 138, "Pembanding: selisih FCR kandang tertutup dan terbuka 0,21 (Zulfan et al., 2025).", 10.6, 400, MUTE))
+    c3 = (card(c3_y, c3_h, "#047857", "Simulasi Manfaat & FCR (Hipotesis Uji Lapangan)", "#FFFFFF", "#6EE7B7")
+          + fcr_row(c3_y + 78, SEWA, "Impas lewat FCR (10.000 / 20.000 ekor)", "FCR −0,004 / −0,002")
+          + fcr_row(c3_y + 108, SEWA, "Simulasi 34 ekor selamat (10.000 ekor)", "ROI 0% – 65%")
+          + fcr_row(c3_y + 138, BELI, "Simulasi 50 ekor selamat (0,5% populasi)", "ROI 47% – 143%")
+          + fcr_row(c3_y + 168, BELI, "Simulasi FCR −0,01 (hemat Rp1,90 jt)", "ROI ~154%")
+          + txt(rx + 22, c3_y + 202, "Angka simulasi diuji terhadap RHPP saat uji lapangan; bukan klaim manfaat saat ini.", 10.3, 400, MUTE))
 
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
@@ -1138,24 +1135,24 @@ def build_svg_09() -> str:
     </filter>
   </defs>
   <rect width="{w}" height="{h}" fill="#FFFFFF"/>
-  <text x="{w / 2}" y="46" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="26.5" font-weight="800" fill="#0F172A">Titik Impas Paket BROVER bagi Peternak</text>
-  <text x="{w / 2}" y="72" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.2" fill="#475569">Berapa ekor ayam yang harus terselamatkan per siklus agar biaya paket tertutup? Ini hipotesis pilot, bukan klaim manfaat.</text>
+  <text x="{w / 2}" y="46" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="26.5" font-weight="800" fill="#0F172A">Titik Impas (BEP) &amp; Simulasi Manfaat BROVER</text>
+  <text x="{w / 2}" y="72" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="13.2" fill="#475569">Berapa ekor ayam yang harus terselamatkan per siklus agar biaya tertutup? Ini hipotesis uji lapangan, bukan klaim manfaat.</text>
 
   <rect x="{lp_x}" y="{lp_y}" width="{lp_w}" height="{lp_h}" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6" filter="url(#cardShadow)"/>
   <text x="{lab_x}" y="{lp_y + 34}" font-family="'Montserrat', sans-serif" font-size="16" font-weight="800" fill="{INK}">Titik Impas vs Kematian Normal per Siklus</text>
-  <text x="{lab_x}" y="{lp_y + 56}" font-family="'Open Sans', sans-serif" font-size="11.6" fill="#475569">Titik impas = harga paket ÷ nilai 1 ekor ayam terselamatkan (Rp22.100–36.400).</text>
-  <text x="{lab_x}" y="{lp_y + 74}" font-family="'Open Sans', sans-serif" font-size="11.6" fill="#475569">Kematian normal: deplesi 2,47% kandang tertutup dan 4,54% kandang terbuka (Zulfan et al., 2025).</text>
+  <text x="{lab_x}" y="{lp_y + 56}" font-family="'Open Sans', sans-serif" font-size="11.6" fill="#475569">Titik impas = biaya per siklus ÷ nilai 1 ekor ayam terselamatkan (Rp22.100–36.400).</text>
+  <text x="{lab_x}" y="{lp_y + 74}" font-family="'Open Sans', sans-serif" font-size="11.6" fill="#475569">Kematian normal kandang tertutup: deplesi 2,47% (Zulfan et al., 2025). Umur pakai alat: 4 tahun (30–39 siklus).</text>
   {legend}
   {''.join(plot)}
-  <text x="{lab_x}" y="{lp_y + lp_h - 34}" font-family="'Open Sans', sans-serif" font-size="11" fill="{MUTE}">Cara baca: bagian berwarna adalah ayam yang harus terselamatkan agar biaya paket tertutup; abu-abu adalah kematian normal satu siklus.</text>
-  <text x="{lab_x}" y="{lp_y + lp_h - 16}" font-family="'Open Sans', sans-serif" font-size="11" fill="{MUTE}">Pengaruh BROVER belum diukur; pilot membandingkan deplesi dan FCR dengan RHPP siklus sebelumnya (Bab 9.6).</text>
+  <text x="{lab_x}" y="{lp_y + lp_h - 34}" font-family="'Open Sans', sans-serif" font-size="11" fill="{MUTE}">Cara baca: bagian berwarna adalah ayam yang harus terselamatkan agar biaya tertutup; abu-abu adalah kematian normal satu siklus.</text>
+  <text x="{lab_x}" y="{lp_y + lp_h - 16}" font-family="'Open Sans', sans-serif" font-size="11" fill="{MUTE}">Pengaruh BROVER belum diukur; uji lapangan membandingkan deplesi dan FCR dengan RHPP siklus sebelumnya (Bab 9.6).</text>
 
   {c1}
   {c2}
   {c3}
 
   <rect x="36" y="{h - 50}" width="{w - 72}" height="34" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="{w / 2}" y="{h - 28.5}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Riset harga 29 November 2026  |  Sumber: Zulfan et al. (2025), Kementan via detikFinance (7 Jul 2026), Perbadan 6/2024, GPMT via Kontan (19 Sep 2026)  |  Hipotesis pilot</text>
+  <text x="{w / 2}" y="{h - 28.5}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.2" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Riset harga 30 November 2026  |  Sumber: Zulfan et al. (2025), Kementan 2026, Perbadan 6/2024, GPMT, PMK 72/2023  |  Hipotesis uji lapangan</text>
 </svg>
 """
 
@@ -1168,12 +1165,12 @@ def svg_size(svg: str) -> tuple[int, int]:
 def main() -> None:
     os.makedirs(ASSETS_DIR, exist_ok=True)
     for builder, svg_p, png_p, tag in [
-        (build_svg_4c, SVG_4C, PNG_4C, "04c User Flow (Kandang & Saku)"),
+        (build_svg_4c, SVG_4C, PNG_4C, "04c User Flow BROVER"),
         (build_svg_06, SVG_06, PNG_06, "06 Roadmap TKT"),
-        (build_svg_07, SVG_07, PNG_07, "07 BMC (Saku & Kandang)"),
+        (build_svg_07, SVG_07, PNG_07, "07 BMC BROVER (Sewa & Pembelian Unit)"),
         (build_svg_08, SVG_08, PNG_08, "08 Timeline 10 Bulan"),
         (build_svg_08b, SVG_08B, PNG_08B, "08b Jadwal Purwarupa 3 Bulan"),
-        (build_svg_09, SVG_09, PNG_09, "09 Titik Impas Paket"),
+        (build_svg_09, SVG_09, PNG_09, "09 Titik Impas & Simulasi Manfaat"),
     ]:
         svg_content = builder()
         w, h = svg_size(svg_content)
