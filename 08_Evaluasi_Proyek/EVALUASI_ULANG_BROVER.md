@@ -1,6 +1,6 @@
 # Evaluasi Ulang Proyek BROVER, Diperbarui 30 November 2026
 
-**Lingkup:** seluruh berkas aktif proyek BROVER milik Tim Asprak untuk Hackathon Deep Tech UNJ 2026 jalur D-FARM, setelah sinkronisasi terhadap keputusan final tim per 28 November 2026, pembaruan 29 November 2026, dan penyempurnaan bisnis serta proposal 30 November 2026.
+**Lingkup:** seluruh berkas aktif proyek BROVER milik Tim Asprak untuk Proyek BROVER jalur D-FARM, setelah sinkronisasi terhadap keputusan final tim per 28 November 2026, pembaruan 29 November 2026, dan penyempurnaan bisnis serta proposal 30 November 2026.
 
 **Acuan pembanding:** `08_Evaluasi_Proyek/EVALUASI_OBJEKTIF_BROVER.md` sebagai baseline. Berkas baseline tidak diubah.
 

@@ -45,7 +45,7 @@ Kombinasi 4 mahasiswa Teknologi Informasi **ITS** dan 1 Doktor Dokter Hewan **UN
 ## 4. Hard Constraints & Ruang Lingkup Tim
 
 ### A. Batasan Mutlak (Dilarang / Dikecualikan)
-- **Hanya Jalur Pangan (`D-FARM UNJ`):** Fokus 100% pada sub-program pangan & ketahanan pangan (khususnya peternakan ayam broiler, *open* & *closed house*). Abaikan sepenuhnya jalur kesehatan manusia (**D-MARC UNJ**) dan materi **PTML**.
+- **Hanya Jalur Pangan (`Program Pangan`):** Fokus 100% pada sub-program pangan & ketahanan pangan (khususnya peternakan ayam broiler, *open* & *closed house*). Abaikan sepenuhnya jalur kesehatan manusia (**D-MARC UNJ**) dan materi **PTML**.
 - **Tolak Topik Pengolahan Limbah / Sampah:** Tim **TIDAK tertarik** dan mengecualikan:
   - Challenge ke-4 D-FARM: *Circular Food Production & Waste-to-Value* (kompos, biogas, maggot, pakan dari limbah).
   - Area *Food Waste Reduction Technology* apabila merujuk pada pengolahan limbah/sampah.

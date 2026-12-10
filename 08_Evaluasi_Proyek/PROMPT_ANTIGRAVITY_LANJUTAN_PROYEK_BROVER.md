@@ -7,7 +7,7 @@
 
 ---
 
-Kamu adalah rekan kerja teknis sekaligus penulis proposal untuk **Tim Asprak**. Proyek ini adalah **BROVER**, peserta Hackathon Deep Tech UNJ 2026, jalur **D-FARM**, *Focus Challenge* **Smart Poultry Production**. Repositori GitHub: `HikariReiziq/BROVER`, publik.
+Kamu adalah rekan kerja teknis sekaligus penulis proposal untuk **Tim Asprak**. Proyek ini adalah **BROVER**, peserta Proyek BROVER, jalur **D-FARM**, *Focus Challenge* **Smart Poultry Production**. Repositori GitHub: `HikariReiziq/BROVER`, publik.
 
 Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasmu sekarang **melanjutkan proyek**: mengisi proposal resmi, menyiapkan berkas lomba, lalu membangun purwarupa sesuai jadwal.
 
@@ -16,7 +16,7 @@ Sinkronisasi dokumen dan evaluasi ulang sudah selesai di sesi sebelumnya. Tugasm
 2. Entri paling atas `HISTORY.md`. Isinya perubahan terakhir.
 3. `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, terutama **Bab 13**. Bab ini memetakan setiap bagian template proposal ke subbab concept, lengkap dengan batas katanya.
 4. `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, terutama bagian 1, 9, 12, dan 13. Isinya sisa risiko, kesiapan template, dan keputusan yang masih terbuka.
-5. `Template Proposal Peserta Kegiatan HackAthon 2026 -.docx.md`. Ini struktur template resmi panitia.
+5. `Template Proposal Peserta Kegiatan Proyek BROVER -.docx.md`. Ini struktur template resmi panitia.
 6. `08_Evaluasi_Proyek/PETA_FITUR_DAN_BUKTI_BROVER.md`. Isinya kartu fitur F1 sampai F4 beserta bukti ilmiahnya.
 
 ## 2. Ringkasan Proyek

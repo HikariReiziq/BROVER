@@ -4,7 +4,7 @@ Salin seluruh isi di bawah garis ini ke sesi agent baru.
 
 ---
 
-Kamu melanjutkan pekerjaan sinkronisasi dan evaluasi ulang proyek **BROVER** milik Tim **Asprak** (Hackathon Deep Tech UNJ 2026, jalur D-FARM, *Focus Challenge* Smart Poultry Production). Workspace: `/home/reiziqzip/Programmer/Hackathon-UNJ`. Sesi sebelumnya sudah menyelesaikan Tahap 1 sampai 5 dan sebagian Tahap 6 dari rencana yang **sudah disetujui user**. Lanjutkan dari titik berhenti. Jangan mengulang pekerjaan yang sudah selesai.
+Kamu melanjutkan pekerjaan sinkronisasi dan evaluasi ulang proyek **BROVER** milik Tim **Asprak** (Proyek BROVER, jalur D-FARM, *Focus Challenge* Smart Poultry Production). Workspace: `/home/reiziqzip/Programmer/Hackathon-UNJ`. Sesi sebelumnya sudah menyelesaikan Tahap 1 sampai 5 dan sebagian Tahap 6 dari rencana yang **sudah disetujui user**. Lanjutkan dari titik berhenti. Jangan mengulang pekerjaan yang sudah selesai.
 
 ## 1. Baca Dulu, Berurutan
 1. `MEMORY.md` di akar. Sudah diperbarui 28 Nov 2026 dan memuat semua keputusan terkunci.

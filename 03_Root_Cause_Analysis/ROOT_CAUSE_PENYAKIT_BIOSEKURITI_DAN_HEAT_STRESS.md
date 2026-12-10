@@ -1,6 +1,6 @@
 # DEEP ROOT CAUSE ANALYSIS (RCA): MASALAH #1 (WABAH PENYAKIT & BIOSEKURITI) DAN MASALAH #2 (HEAT STRESS & MIKROKLIMAT) DI PETERNAKAN UNGGAS INDONESIA
 
-> **Status Tahapan:** *Root Cause Analysis (RCA)* Mendalam, Tim Asprak, Hackathon Deep Tech UNJ 2026, Jalur Pangan `D-FARM UNJ` (Challenge #1: *Smart Poultry / Smart Egg Production*).  
+> **Status Tahapan:** *Root Cause Analysis (RCA)* Mendalam, Tim Asprak, Proyek BROVER, Jalur Pangan `Program Pangan` (Challenge #1: *Smart Poultry / Smart Egg Production*).  
 > **Batasan Ketat Dokumen:** Dokumen ini **berfokus sepenuhnya pada penggalian akar penyebab permasalahan (*Root Cause Analysis*)** untuk **Masalah #1** dan **Masalah #2** hasil triangulasi V3 pada peternakan ayam pedaging (*broiler*) dan petelur (*layer*) di Indonesia. Dokumen ini **tidak mengusulkan solusi, konsep proyek, nama produk, fitur aplikasi, desain perangkat IoT/CV, maupun arsitektur Hackathon**, serta mengecualikan seluruh topik pengolahan limbah/sampah dan jalur kesehatan (`D-MARC`). Arsip `01_Context_Memory/` dan `02_Problem_Research/` dipertahankan utuh tanpa perubahan.
 
 ---

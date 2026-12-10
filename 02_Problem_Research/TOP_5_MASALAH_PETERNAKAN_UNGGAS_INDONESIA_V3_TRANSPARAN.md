@@ -1,6 +1,6 @@
 # AUDIT TRANSPARAN & TRIANGULASI V3: TOP 5 MASALAH TEKNIS-OPERASIONAL PETERNAKAN UNGGAS & PRODUKSI TELUR DI INDONESIA
 
-> **Status Tahapan:** *Problem Discovery*, Audit Metodologi, dan Triangulasi Lapangan Daring (**V3**), Tim Asprak, Hackathon Deep Tech UNJ 2026, Jalur Pangan `D-FARM UNJ` (Challenge #1: *Smart Poultry / Smart Egg Production*).  
+> **Status Tahapan:** *Problem Discovery*, Audit Metodologi, dan Triangulasi Lapangan Daring (**V3**), Tim Asprak, Proyek BROVER, Jalur Pangan `Program Pangan` (Challenge #1: *Smart Poultry / Smart Egg Production*).  
 > **Batasan Ketat Dokumen:** Dokumen ini **berfokus sepenuhnya pada pemetaan masalah empiris, audit transparansi peran AI Agent, dan triangulasi literatur Tier-1 terhadap suara peternak lapangan Indonesia**. Dokumen ini **tidak mengusulkan solusi, konsep proyek, nama produk, maupun arsitektur aplikasi Hackathon**, serta mengecualikan seluruh topik pengolahan limbah/sampah (kotoran, kompos, biogas, maggot) dan jalur kesehatan (`D-MARC`). Dokumen V3 ini menggantikan draf awal V1 dan V2 yang telah dihapus dari repository.
 
 ---

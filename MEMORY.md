@@ -8,7 +8,7 @@
 
 ## 1. Identitas Proyek & Tim Terkunci
 
-- **Kompetisi:** Hackathon Deep Tech UNJ 2026, Jalur Pangan **`D-FARM UNJ`**, *Focus Challenge* **Smart Poultry Production** (Pedoman hal. 2; portal menulis *Smart Egg Production*).
+- **Kompetisi:** Proyek BROVER, Jalur Pangan **`Program Pangan`**, *Focus Challenge* **Smart Poultry Production** (Pedoman hal. 2; portal menulis *Smart Egg Production*).
 - **Judul Final Proyek:**
   > **`BROVER: Sistem Inspeksi Multisensor Berbasis AI dan Edge-Cloud untuk Skrining Gejala Penyakit serta Pemantauan Mikroklimat Kandang Ayam Broiler`**
   > Kepanjangan merek `BROVER` = *Broiler Inspection & Health Rover*, hanya ditulis di bagian filosofi. Kata kunci produk adalah **skrining**; kata *deteksi dini*, *multi-modal*, dan *prediksi* tidak dipakai.
@@ -62,7 +62,7 @@
 
 ## 3. *Hard Constraints* & Aturan Anti-*Overclaim* (WAJIB DIPATUHI)
 
-1. **Hanya Jalur `D-FARM UNJ` (ayam broiler, *open* & *closed house*):** tolak topik pengolahan limbah/sampah (*waste-to-value*, kompos, biogas, maggot), abaikan `D-MARC`/PTML, dan **jangan** gunakan sensor tembak suhu tubuh (*thermogun/IR*).
+1. **Hanya Jalur `Program Pangan` (ayam broiler, *open* & *closed house*):** tolak topik pengolahan limbah/sampah (*waste-to-value*, kompos, biogas, maggot), abaikan `D-MARC`/PTML, dan **jangan** gunakan sensor tembak suhu tubuh (*thermogun/IR*).
 2. **Pembedaan Veteriner (Organisasi Kesehatan Hewan Dunia / WOAH & masukan Ibu Nirowati):** `BROVER` adalah **alat inspeksi dan skrining gejala penyakit**, bukan alat biosekuriti dan bukan alat diagnosis otomatis; tidak pernah menampilkan resep atau dosis antibiotik.
 3. **Anti-*Overclaim* Teknis & Ilmiah:**
    - *Preprint* (`arXiv`, `bioRxiv`, `medRxiv`, `SSRN`) tidak boleh menjadi bukti utama; gunakan jurnal *peer-reviewed* dan panduan resmi (`Cobb 500`, `Ross 308`, Kementan RI, WOAH).
@@ -89,7 +89,7 @@
 | [`HISTORY.md`](./HISTORY.md) | **Aktif (Wajib Log)** | Log kronologis seluruh perubahan repository. |
 | [`.agent/rules/hackathon-context.md`](./.agent/rules/hackathon-context.md) | **Aktif (Rule)** | Aturan permanen AI agent untuk workspace ini. |
 | [`00 Materi Sosialisasi/`](./00%20Materi%20Sosialisasi/) & PDF Pedoman di akar | **Arsip Resmi (Jangan Ubah)** | Dokumen asli panitia & mitra (PT ECG, PT Zara, Pedoman 2026). |
-| `Template Proposal Peserta Kegiatan HackAthon 2026 -.docx` & `.docx.md` | **Arsip Resmi** | Template proposal panitia; versi markdown dipakai untuk membaca struktur. Pemetaan isinya ada di Bab 13 concept. |
+| `Template Proposal Peserta Kegiatan Proyek BROVER -.docx` & `.docx.md` | **Arsip Resmi** | Template proposal panitia; versi markdown dipakai untuk membaca struktur. Pemetaan isinya ada di Bab 13 concept. |
 | [`01_Context_Memory/`](./01_Context_Memory/) | **Aktif** | Profil Tim `Asprak`, aturan D-FARM & rubrik juri, profil PT Edura & PT Zara. |
 | [`02_Problem_Research/`](./02_Problem_Research/) | **Referensi Riset** | Riset Top 5 masalah unggas Indonesia (`V3_TRANSPARAN.md` + `assets_v3/` + PDF). |
 | [`03_Root_Cause_Analysis/`](./03_Root_Cause_Analysis/) | **Referensi Riset** | Bedah Ishikawa 6 dimensi, *5 Whys*, & *Vicious Cycle* penyakit + mikroklimat (+ PDF). |

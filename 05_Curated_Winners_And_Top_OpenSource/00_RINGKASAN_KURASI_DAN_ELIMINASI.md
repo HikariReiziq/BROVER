@@ -1,6 +1,6 @@
 # 00 — RINGKASAN KURASI KETAT, AUDIT ELIMINASI & TOP 15 WAJIB DICEK PERTAMA
 
-> **Status Tahapan:** Audit Kuantitatif & Kurasi Ketat Referensi *Open-Source* Berkualitas Tinggi — Tim Asprak, Hackathon Deep Tech UNJ 2026 (`D-FARM UNJ`, Challenge #1: Ayam Pedaging/Broiler & Petelur/Layer).  
+> **Status Tahapan:** Audit Kuantitatif & Kurasi Ketat Referensi *Open-Source* Berkualitas Tinggi — Tim Asprak, Proyek BROVER (`Program Pangan`, Challenge #1: Ayam Pedaging/Broiler & Petelur/Layer).  
 > **Disiplin Tahapan:** Dokumen ini **100% murni laporan audit metrik aktual dan kurasi referensi publik** untuk dicek secara manual. **Tidak ada usulan konsep produk, nama produk, atau arsitektur final Tim Asprak.**  
 > **Proteksi Arsip:** Folder `00 Materi Sosialisasi/`, `01_Context_Memory/`, `02_Problem_Research/`, `03_Root_Cause_Analysis/`, serta arsip mentah `04_OpenSource_Solution_Discovery/` dipertahankan utuh tanpa modifikasi.
 

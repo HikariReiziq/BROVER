@@ -58,7 +58,7 @@
 ---
 
 ## [2026-11-29 08:46 WIB] — `docs(team): generalize veterinarian domain expert role across proposal, concept, and memory`
-- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Penyelarasan deskripsi tugas **Dr. drh. Atin Supiyani, M.Si.** antara formulir portal Hackathon Deep Tech UNJ 2026 dan seluruh dokumen aktif agar lebih ringkas, umum, dan tidak merinci istilah internal seperti *kamus gejala* atau *ambang THI dan amonia* di kolom peran tim.
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Penyelarasan deskripsi tugas **Dr. drh. Atin Supiyani, M.Si.** antara formulir portal Proyek BROVER dan seluruh dokumen aktif agar lebih ringkas, umum, dan tidak merinci istilah internal seperti *kamus gejala* atau *ambang THI dan amonia* di kolom peran tim.
 - **Ringkasan Perubahan:**
   - Memperbarui deskripsi peran **Dr. drh. Atin Supiyani, M.Si.** menjadi: **"validasi biologi dan klinis produk, validasi data feses serta standar lingkungan kandang, dan pendampingan etika uji lapangan"** pada:
     - `09_Proposal/sumber/PROPOSAL_SOURCE.md` (Bab 4 Profil Tim)
@@ -408,7 +408,7 @@
   - `[MODIFY]` `.agent/rules/hackathon-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
   - `[MODIFY]` `08_Evaluasi_Proyek/PETA_FITUR_DAN_BUKTI_BROVER.md`, `08_Evaluasi_Proyek/tools/notes.py`
   - `[NEW]` `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `08_Evaluasi_Proyek/tools/md_to_pdf.py`, `08_Evaluasi_Proyek/PROMPT_LANJUTAN_SINKRONISASI_TAHAP6_SAMPAI_11.md`, `08_Evaluasi_Proyek/PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`
-  - `[NEW]` pertama kali dilacak: `07_IoT_Hardware_Guide/` (panduan, foto komponen, skrip), `08_Evaluasi_Proyek/` (evaluasi, peta fitur, prompt, `tools/`), `Template Proposal Peserta Kegiatan HackAthon 2026 -.docx` & `.docx.md`
+  - `[NEW]` pertama kali dilacak: `07_IoT_Hardware_Guide/` (panduan, foto komponen, skrip), `08_Evaluasi_Proyek/` (evaluasi, peta fitur, prompt, `tools/`), `Template Proposal Peserta Kegiatan Proyek BROVER -.docx` & `.docx.md`
   - `[MODIFY]` `02_Problem_Research/TOP_5_MASALAH_PETERNAKAN_UNGGAS_INDONESIA_V3_TRANSPARAN.md` (+ `_tmp.html`, `.md.pdf`), `03_Root_Cause_Analysis/ROOT_CAUSE_PENYAKIT_BIOSEKURITI_DAN_HEAT_STRESS.md` (+ `_tmp.html`, `.md.pdf`)
   - `[MODIFY]` `07_IoT_Hardware_Guide/01_*.md`, `02_*.md`, `03_*.md`, `scripts/fetch_component_images.py`; `[MOVE]` 3 foto mikrofon ke `07_IoT_Hardware_Guide/assets/history/`
 - **Alasan / Keputusan Penting:** dokumen lama masih memuat skema *Multi-Modal AI*, audio, sewa per siklus, beli sepaket Rp11,5 juta, dan ROI 498% yang sudah diganti keputusan tim 28 November 2026; concept juga harus menjadi sumber lengkap untuk mengisi template proposal, termasuk jadwal purwarupa maksimal 3 bulan.
@@ -766,4 +766,4 @@
   - Menambahkan dokumen resmi panitia & mitra (`00 Materi Sosialisasi/`, `01 Panduan Platform Hackathon UNJ.pdf`, `02 Buku Pedoman Hackathon 2026.pdf`).
   - Menambahkan basis konteks (`01_Context_Memory/`), riset masalah peternakan unggas Indonesia (`02_Problem_Research/` V1–V3), *Root Cause Analysis* (`03_Root_Cause_Analysis/`), katalog & kurasi solusi *open-source* (`04_OpenSource_Solution_Discovery/`, `05_Curated_Winners_And_Top_OpenSource/`), serta dokumen konsep awal `BROVER` (`06_Project_Concept_BROVER/`).
 - **File Terdampak:** `97 files` (inisialisasi awal repository).
-- **Alasan / Keputusan Penting:** Membangun fondasi riset berbasis bukti (*demand-driven innovation*) untuk Hackathon Deep Tech UNJ 2026 jalur `D-FARM UNJ`.
+- **Alasan / Keputusan Penting:** Membangun fondasi riset berbasis bukti (*demand-driven innovation*) untuk Proyek BROVER jalur `Program Pangan`.
