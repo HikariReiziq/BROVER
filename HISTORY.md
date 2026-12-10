@@ -26,13 +26,13 @@
   - **Model Bisnis & BMC 9 Blok:** menghapus paket `BROVER Saku`, label paket `BROVER Kandang`, dan layanan pascajual terpisah; memfokuskan 1 produk inti `BROVER` untuk **2 segmen** (**Peternak Menengah–Besar `≥10.000` ekor** & **Pembangun Kandang**) dan **2 aliran pendapatan** (**Sewa per Siklus** `Rp750.000/siklus` per kandang min. 6 siklus bayar setelah panen, margin kontribusi `81%–92%`; **Pembelian Unit** `Rp11,5 juta/unit`, garansi 1 tahun, opsi KUR, margin kotor `19%–39%`); menyelaraskan 9 blok BMC dengan bahasa ringkas (**Monitoring Kondisi Kandang 24 Jam**, **Jalan Tanpa Internet**, **Feses Dicek Terjadwal**, **Bayar Setelah Panen**, **Lapor ke Dokter Hewan**, **Pendampingan Pasang**, **Notifikasi WhatsApp**, **Perawatan & Laporan Siklus**, tanpa SDG/B2B/Koperasi); *Key Resources* generik berbasis peran; *Key Partners* murni eksternal (tanpa Prodi Biologi UNJ karena Bu Atin anggota tim internal); menambahkan TAM–SAM–SOM, umur pakai 4 tahun & ketahanan komponen (Bab 8.3), penyederhanaan bahasa titik impas (`21–34 ekor` atau `<0,4%` populasi kandang `10.000` ekor), serta simulasi ROI *What-If* berlabel hipotesis uji lapangan (Bab 9.2 D).
   - **Mitra Dinas, UMK 2026, & Pembersihan Panduan Wawancara:** mengganti seluruh rujukan `Kota Cimahi` menjadi **Dinas Perikanan dan Peternakan (Dispernakan) Kabupaten Bandung Barat**; menghitung ulang biaya teknisi memakai **UMK Kabupaten Bandung Barat 2026** (`Rp3.984.711/bulan` → `Rp23.033/jam`), populasi broiler KBB `11,04 juta ekor` (BPS Provinsi Jawa Barat 2024); mengintegrasikan hasil wawancara awal **Ibu Nirowati** (Fungsional Medik Veteriner Ahli Muda) ke Concept & Proposal serta menghapus `02_Problem_Research/PANDUAN_WAWANCARA_MEDIK_VETERINER_DINAS.md` yang sudah tidak relevan pasca-wawancara; menempatkan usulan kamera termal di *Future Work* dengan rujukan Giloh dkk. (2012) & Bloch dkk. (2020).
   - **Arsitektur, TKT, Gantt, Urutan Tim, & Proposal:** menyederhanakan inferensi ke 1 jalur komputer *edge* (menghapus server ONNX `BROVER Saku`; foto HP menjadi cadangan lokal via Wi-Fi rover); mengganti istilah *udara terpantau* menjadi *monitoring kondisi kandang* dan istilah *pilot* di proposal/BMC menjadi *uji lapangan*; memperbarui Tabel 5 TKT subsistem sensor kondisi kandang ke `4` secara jujur (suhu & kelembapan sudah dirakit bersama sasis 4WD, webcam, `HC-SR04`, mikrokontroler, `Raspberry Pi`, baterai/BMS, MOSFET, motor; sensor gas amonia & dok menyusul; TKT sistem utuh tetap `3`); mengganti baris 15 Gantt 3 bulan menjadi *Evaluasi ulang, optimasi akurasi, dan uji ketahanan model INT8 di komputer edge*; menyeragamkan urutan tim dengan **Dr. drh. Atin Supiyani, M.Si.** sebagai Anggota Tim 1; mengganti `WOAH Bab 6.5` di proposal menjadi *pedoman biosekuriti unggas Organisasi Kesehatan Hewan Dunia*; merampingkan sitasi proposal dari `38` menjadi **`10` rujukan inti** (hanya di Bab 1 Executive Summary `[1]`–`[5]` & Bab 2.4 Potensi Pasar `[1]`, `[6]`–`[10]`, `0` sitasi di seluruh tabel), serta memadatkan ES dan Bab 2 agar aman jauh di bawah batas kata Google Docs.
-  - **Diagram & Sinkronisasi Repo:** merender ulang `03`, `04b`, `04c`, `06`, `07`, `08`, `08b`, dan `09` (SVG & PNG 2×); menyinkronkan `README.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, `01_TEAM_AND_CONSTRAINTS.md`, `PETA_FITUR_DAN_BUKTI_BROVER.md`, dan `EVALUASI_ULANG_BROVER.md`; membangun ulang `PROPOSAL_BROVER_DRAFT.md`, `.docx`, dan `.pdf` (13 halaman A4).
+  - **Diagram & Sinkronisasi Repo:** merender ulang `03`, `04b`, `04c`, `06`, `07`, `08`, `08b`, dan `09` (SVG & PNG 2×); menyinkronkan `README.md`, `MEMORY.md`, `.agent/rules/Project-context.md`, `01_TEAM_AND_CONSTRAINTS.md`, `PETA_FITUR_DAN_BUKTI_BROVER.md`, dan `EVALUASI_ULANG_BROVER.md`; membangun ulang `PROPOSAL_BROVER_DRAFT.md`, `.docx`, dan `.pdf` (13 halaman A4).
 - **File Terdampak:**
   - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/sumber/refs.py`, `09_Proposal/sumber/build_docx.py`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`
   - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`
   - `06_Project_Concept_BROVER/scripts/generate_architecture_svg.py`, `06_Project_Concept_BROVER/scripts/generate_workflow_svgs.py`, `06_Project_Concept_BROVER/scripts/generate_business_timeline_svgs.py`
   - `06_Project_Concept_BROVER/assets/{03,04b,04c,06,07,08,08b,09}_*.{svg,png}`
-  - `02_Problem_Research/PANDUAN_WAWANCARA_MEDIK_VETERINER_DINAS.md` *(dihapus)*, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`
+  - `02_Problem_Research/PANDUAN_WAWANCARA_MEDIK_VETERINER_DINAS.md` *(dihapus)*, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, `MEMORY.md`, `.agent/rules/Project-context.md`
   - `08_Evaluasi_Proyek/PETA_FITUR_DAN_BUKTI_BROVER.md`, `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `HISTORY.md`
 - **Alasan / Keputusan Penting:**
   - Masukan wawancara Ibu Nirowati dan evaluasi tim mengarahkan fokus ke 1 produk dengan 2 segmen dan 2 aliran pendapatan (Sewa per Siklus & Pembelian Unit) yang lugas tanpa layanan pascajual rumit, bahasa BMC ramah awam (`Monitoring Kondisi Kandang 24 Jam`, `Pendampingan Pasang`, `Notifikasi WhatsApp`, `uji lapangan`), serta 15 sitasi inti agar mudah dibaca juri.
@@ -64,10 +64,10 @@
     - `09_Proposal/sumber/PROPOSAL_SOURCE.md` (Bab 4 Profil Tim)
     - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md` (Tabel Identitas Tim & Bab 9.6)
     - `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md` (Tabel Susunan Tim)
-    - `MEMORY.md` & `.agent/rules/hackathon-context.md`
+    - `MEMORY.md` & `.agent/rules/Project-context.md`
   - Membangun ulang `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`, dan menyinkronkan `README.md`.
 - **File Terdampak:**
-  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`, `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, `HISTORY.md`
+  - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`, `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, `MEMORY.md`, `.agent/rules/Project-context.md`, `HISTORY.md`
 - **Alasan / Keputusan Penting:**
   - Menjaga konsistensi 100% antara isian kolom *Deskripsi Tugas Spesifik Anggota* di portal pendaftaran UNJ dan tabel Profil Tim di proposal serta dokumen konsep.
 - **Verifikasi:**
@@ -159,11 +159,11 @@
     - `PROPOSAL_BROVER_DRAFT.md`, `Proposal_BROVER_HackathonDeepTech2026.docx`, dan `.pdf` (14 halaman) dibangun ulang.
   - **Kesamaan Gantt & Pendukung:**
     - Baris 1 dan 3 Gantt pada `PROJECT_CONCEPT_BROVER.md` Bab 9.7 dan `generate_business_timeline_svgs.py` (`build_svg_08b`) diselaraskan menjadi `Raspberry Pi`, dan `08b` dirender ulang agar ketiga tempat Gantt tetap 100% identik.
-    - `README.md` disinkronkan lewat `sync_readme.py`; `EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, dan `HISTORY.md` diperbarui.
+    - `README.md` disinkronkan lewat `sync_readme.py`; `EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/Project-context.md`, dan `HISTORY.md` diperbarui.
 - **File Terdampak:**
   - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`
   - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `06_Project_Concept_BROVER/scripts/generate_business_timeline_svgs.py`, `06_Project_Concept_BROVER/assets/08b_jadwal_purwarupa_3_bulan_brover.svg`, `06_Project_Concept_BROVER/assets/08b_jadwal_purwarupa_3_bulan_brover.png`, `README.md`
-  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, `HISTORY.md`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/Project-context.md`, `HISTORY.md`
 - **Alasan / Keputusan Penting:**
   - Tidak mencantumkan seri papan di proposal memberi fleksibilitas pemilihan seri `Orange Pi` atau `Raspberry Pi` selama *bootcamp* tanpa menyalahi isi proposal, sementara detail teknis dan acuan harga tetap terdokumentasi di concept dan panduan IoT.
 - **Verifikasi:**
@@ -204,11 +204,11 @@
     - `build_docx.py`: menambahkan `<w:cantSplit/>` pada setiap baris tabel agar baris tabel tidak terpotong antarhalaman; `PROPOSAL_BROVER_DRAFT.md`, `.docx`, dan `.pdf` (14 halaman) dibangun ulang.
   - **Concept & Pendukung:**
     - Concept Bab 3.3 diselaraskan ke empat rumusan masalah *to the point* yang sama; Bab 4.5 A baris `*Edge-Cloud* & data` menyebut `Raspberry Pi 4` dan `Orange Pi 3B`.
-    - `README.md` disinkronkan lewat `sync_readme.py`; `EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, dan `HISTORY.md` diperbarui.
+    - `README.md` disinkronkan lewat `sync_readme.py`; `EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/Project-context.md`, dan `HISTORY.md` diperbarui.
 - **File Terdampak:**
   - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/sumber/build_docx.py`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.pdf`
   - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`
-  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, `HISTORY.md`
+  - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `MEMORY.md`, `.agent/rules/Project-context.md`, `HISTORY.md`
 - **Alasan / Keputusan Penting:**
   - Latar belakang permasalahan sudah dipaparkan di Executive Summary (dan Bab 2–3.2 pada concept), sehingga rumusan masalah cukup langsung menyatakan pertanyaan inti yang dijawab sistem.
   - Penyebutan `Raspberry Pi 4` dan `Orange Pi 3B` pada 2.2 memperjelas implementasi perangkat keras dalam arsitektur *edge-cloud* bagi penilai.
@@ -221,7 +221,7 @@
 ---
 
 ## [2026-11-29 10:00 WIB] — `docs(brover): month 1-3 schedule without calendar months and layperson sensor terms in proposal`
-- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Verifikasi `02 Buku Pedoman Hackathon 2026.pdf` hal. 4 menunjukkan jadwal resmi Pelaksanaan Hackathon adalah Desember 2026 – Februari 2027 dan Demo Day Maret 2027 (tidak mendukung pergeseran ke Januari–Maret 2027). Atas arahan user, jadwal purwarupa dan tahapan proyek tidak lagi mengeksplisitkan nama bulan kalender, melainkan memakai Bulan 1, Bulan 2, dan Bulan 3 untuk masa *bootcamp* serta nama tahap program untuk Demo Day, Business Matching, dan tahap hilirisasi; di proposal, kode sensor `SHT31` dan `SEN0567` diganti bahasa awam.
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`). Verifikasi `02 Buku Pedoman Project 2026.pdf` hal. 4 menunjukkan jadwal resmi Pelaksanaan Project adalah Desember 2026 – Februari 2027 dan Demo Day Maret 2027 (tidak mendukung pergeseran ke Januari–Maret 2027). Atas arahan user, jadwal purwarupa dan tahapan proyek tidak lagi mengeksplisitkan nama bulan kalender, melainkan memakai Bulan 1, Bulan 2, dan Bulan 3 untuk masa *bootcamp* serta nama tahap program untuk Demo Day, Business Matching, dan tahap hilirisasi; di proposal, kode sensor `SHT31` dan `SEN0567` diganti bahasa awam.
 - **Ringkasan Perubahan:**
   - **Concept & README:**
     - Ringkasan Eksekutif, Tabel KPI 4.4 B, Judul Bab 8, Rencana pembuktian 9.2 I (sekaligus mengoreksi rujukan baris wawancara ke baris 9), Risk Register R02, Bab 9.5 (timeline, tabel TKT, milestone M0–M5), Bab 9.6 (kesepakatan, tahapan uji, jalur hilirisasi), Bab 9.7 (Gantt 3 bulan Bulan 1–3, baris 14 menjadi kalibrasi sensor amonia, target akhir bulan), Bab 9.8 (tabel luaran; luaran Data diselaraskan ke Bulan 2), Bab 10, dan Bab 13 diperbarui tanpa nama bulan kalender eksplisit.
@@ -287,7 +287,7 @@
   - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`
   - `06_Project_Concept_BROVER/scripts/generate_*.py` dan aset 03, 04a, 04b, 04c, 05, 06, 07, 08, 08b
   - `09_Proposal/sumber/PROPOSAL_SOURCE.md`, `09_Proposal/sumber/refs.py`, `09_Proposal/sumber/build_docx.py`, `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx`
-  - `MEMORY.md`, `.agent/rules/hackathon-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
+  - `MEMORY.md`, `.agent/rules/Project-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
   - `07_IoT_Hardware_Guide/02_PANDUAN_TAHAP2_PROTOTYPE_LENGKAP_AI_SENSOR.md`, `07_IoT_Hardware_Guide/03_PANDUAN_IOT_FINAL_FIELD_READY.md`
   - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `08_Evaluasi_Proyek/PETA_FITUR_DAN_BUKTI_BROVER.md`, `08_Evaluasi_Proyek/PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`
 - **Alasan / Keputusan Penting:**
@@ -323,7 +323,7 @@
 - **File Terdampak:**
   - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`, `06_Project_Concept_BROVER/scripts/generate_business_timeline_svgs.py`, dan aset `08b_*`
   - `09_Proposal/*` dan `09_Proposal/sumber/*`
-  - `MEMORY.md`, `HISTORY.md`, `.agent/rules/hackathon-context.md`, dan `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
+  - `MEMORY.md`, `HISTORY.md`, `.agent/rules/Project-context.md`, dan `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
   - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `PETA_FITUR_DAN_BUKTI_BROVER.md`, `PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`, dan `tools/notes.py`
 - **Alasan / Keputusan Penting:** dua paket dipertahankan. BROVER Kandang menjadi produk inti untuk pilot, dan BROVER Saku menjadi versi masuk setelah syarat akurasi foto HP terpenuhi. Bukti terkuat adalah struktur pasar, struktur biaya, dan riset adopsi; bukti kesediaan membayar diuji lewat wawancara sekitar 10 peternak sebelum Demo Day.
 - **Verifikasi:**
@@ -351,7 +351,7 @@
   - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`, `06_Project_Concept_BROVER/scripts/*.py`, dan `06_Project_Concept_BROVER/assets/03` sampai `09`
   - `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/Proposal_BROVER_HackathonDeepTech2026.docx` dan `.pdf`, serta `09_Proposal/sumber/*`
   - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `PETA_FITUR_DAN_BUKTI_BROVER.md`, `PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`, dan `tools/notes.py`
-  - `MEMORY.md`, `HISTORY.md`, `.agent/rules/hackathon-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, dan `07_IoT_Hardware_Guide/01` sampai `03`
+  - `MEMORY.md`, `HISTORY.md`, `.agent/rules/Project-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, dan `07_IoT_Hardware_Guide/01` sampai `03`
 - **Alasan / Keputusan Penting:** laporan dan implementasi harus sama, sehingga spesifikasi yang belum ada di panduan perakitan tidak ditulis. Skor per rubrik adalah estimasi internal, kira-kira 3,3 menjadi 3,6 dari 5. Data wawancara peternak, video purwarupa, dan rekam jejak anggota belum ada dan tidak diisi dengan karangan.
 - **Verifikasi:**
   - grep pola lama 0 di berkas aktif dan SVG;
@@ -375,13 +375,13 @@
     - Bab 12 kelompok K, rujukan 86 sampai 96; Bab 10 dan 13 diperbarui.
   - **Diagram:** 03, 04a, 04b, 04c, 05, 06, 07, 08, 08b, dan 09 dirender ulang. 08b tidak lagi memakai kartu M1 sampai M3 dan memuat baris target akhir bulan serta baris kesepakatan uji coba. 09 memakai angka model baru dan kartu titik impas lewat FCR.
   - **Proposal:** folder baru `09_Proposal/` berisi `PROPOSAL_BROVER_DRAFT.md` beserta sumber dan skrip pembangunnya. Executive Summary 480 kata, Bab 2 862 kata, 4.2 191 kata, 30 rujukan Vancouver.
-  - **Dokumen pendukung:** `README.md` disinkronkan; `MEMORY.md`, `.agent/rules/hackathon-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, peta fitur, dua panduan IoT, prompt Antigravity, dan `EVALUASI_ULANG_BROVER.md` diperbarui; `08_Evaluasi_Proyek/tools/notes.py` ditambah 11 catatan tautan.
+  - **Dokumen pendukung:** `README.md` disinkronkan; `MEMORY.md`, `.agent/rules/Project-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, peta fitur, dua panduan IoT, prompt Antigravity, dan `EVALUASI_ULANG_BROVER.md` diperbarui; `08_Evaluasi_Proyek/tools/notes.py` ditambah 11 catatan tautan.
 - **File Terdampak:**
   - `06_Project_Concept_BROVER/PROJECT_CONCEPT_BROVER.md`, `README.md`
   - `06_Project_Concept_BROVER/scripts/*.py`, `06_Project_Concept_BROVER/assets/03` sampai `09` (SVG dan PNG)
   - `09_Proposal/PROPOSAL_BROVER_DRAFT.md`, `09_Proposal/sumber/*`
   - `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `PETA_FITUR_DAN_BUKTI_BROVER.md`, `PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`, `tools/notes.py`
-  - `MEMORY.md`, `HISTORY.md`, `.agent/rules/hackathon-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, `07_IoT_Hardware_Guide/02_*.md`, `07_IoT_Hardware_Guide/03_*.md`
+  - `MEMORY.md`, `HISTORY.md`, `.agent/rules/Project-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`, `07_IoT_Hardware_Guide/02_*.md`, `07_IoT_Hardware_Guide/03_*.md`
 - **Alasan / Keputusan Penting:** juri menilai Pasar dan Bisnis 15 persen termasuk proyeksi model bisnis, sehingga angka tanpa dasar diganti data resmi atau hitungan kebutuhan. Angka yang belum punya data, yaitu lama kunjungan 2 sampai 4 jam, ditulis sebagai rentang sensitivitas dan diukur saat pilot.
 - **Verifikasi:** semua PNG dilihat langsung; grep SVG bersih dari pola lama; README 0 tautan rusak; `check_style.py` 0 masalah pada evaluasi ulang, peta fitur, dan narasi proposal; 47 tautan evaluasi ulang diuji dua kali dengan hasil sama, yaitu 44 berkode 200 dan 3 DOI dengan judul registri cocok.
 
@@ -393,7 +393,7 @@
   - **Concept (`PROJECT_CONCEPT_BROVER.md`):** ditulis ulang menjadi 13 bab. Tambahan: 3.3 Rumusan Masalah, 3.4 Calon Pengguna, 4.5 Komponen *Deeptech*, matriks paket, 8.3 diagram blok, 9.2 A–G (paket, titik impas, beli putus, protokol pemindahan unit), 9.5 status TKT dan milestone M0–M5, 9.6 pilot dan hilirisasi, 9.7 jadwal purwarupa 12 minggu, 9.8 target luaran, Bab 12 format Vancouver (85 entri), dan Bab 13 pemetaan ke template. Koreksi: rentang BOM, bab WOAH 6.5, tabel Ross 308, titik impas Saku 2,1–3,3 ekor.
   - **Peta fitur (`PETA_FITUR_DAN_BUKTI_BROVER.md`):** bagian yang terdampak keputusan baru diperbarui; urutan penulis Quarles dan Kling dikoreksi; tabel tautan 8.1 ditambah dan diuji dua kali.
   - **Diagram:** 03, 04a, 04b, 04c, 05, 06, 07, dan 08 dirender ulang; ditambah `08b_jadwal_purwarupa_3_bulan_brover` dan `09_titik_impas_paket_brover`. Gambar lama dan `09_proyeksi_keuntungan_5tahun_brover` diarsipkan di `06_Project_Concept_BROVER/assets/history/2026-11-28_sebelum_sinkronisasi/` beserta README.
-  - **Memori & konteks:** `MEMORY.md`, `.agent/rules/hackathon-context.md`, dan `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md` diselaraskan; `README.md` disinkronkan lewat `sync_readme.py`.
+  - **Memori & konteks:** `MEMORY.md`, `.agent/rules/Project-context.md`, dan `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md` diselaraskan; `README.md` disinkronkan lewat `sync_readme.py`.
   - **Panduan IoT:** ketiga panduan dibersihkan dari mikrofon dan audio; ditambah servo dua posisi, tiang sensor, dok, dan mode stasiun; klaim FPS dan suhu baterai yang tidak terverifikasi diganti. Foto mikrofon diarsipkan di `07_IoT_Hardware_Guide/assets/history/`.
   - **TOP5 & RCA:** label ayam petelur pada kasus Hari Farm, catatan verifikasi Wilcox dan Anwar Sani, dan PDF dibuat ulang dengan skrip baru `08_Evaluasi_Proyek/tools/md_to_pdf.py`.
   - **Evaluasi & prompt lanjutan:** `EVALUASI_ULANG_BROVER.md` ditulis; prompt lanjutan proyek untuk sesi agent berikutnya ditambahkan; sebutan nama alat AI di dua prompt lama dinetralkan.
@@ -405,7 +405,7 @@
   - `[NEW]` `06_Project_Concept_BROVER/assets/08b_jadwal_purwarupa_3_bulan_brover.svg/.png`, `09_titik_impas_paket_brover.svg/.png`
   - `[MOVE]` `06_Project_Concept_BROVER/assets/09_proyeksi_keuntungan_5tahun_brover.svg/.png` dan `04_alur_kerja_4lapis_biosekuriti.png` ke `assets/history/2026-11-28_sebelum_sinkronisasi/`
   - `[NEW]` `06_Project_Concept_BROVER/assets/history/2026-11-28_sebelum_sinkronisasi/` (salinan gambar lama + `README.md`)
-  - `[MODIFY]` `.agent/rules/hackathon-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
+  - `[MODIFY]` `.agent/rules/Project-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
   - `[MODIFY]` `08_Evaluasi_Proyek/PETA_FITUR_DAN_BUKTI_BROVER.md`, `08_Evaluasi_Proyek/tools/notes.py`
   - `[NEW]` `08_Evaluasi_Proyek/EVALUASI_ULANG_BROVER.md`, `08_Evaluasi_Proyek/tools/md_to_pdf.py`, `08_Evaluasi_Proyek/PROMPT_LANJUTAN_SINKRONISASI_TAHAP6_SAMPAI_11.md`, `08_Evaluasi_Proyek/PROMPT_ANTIGRAVITY_LANJUTAN_PROYEK_BROVER.md`
   - `[NEW]` pertama kali dilacak: `07_IoT_Hardware_Guide/` (panduan, foto komponen, skrip), `08_Evaluasi_Proyek/` (evaluasi, peta fitur, prompt, `tools/`), `Template Proposal Peserta Kegiatan Proyek BROVER -.docx` & `.docx.md`
@@ -536,7 +536,7 @@
 ---
 
 ## [2026-11-24 18:32 WIB] — `feat(docs,visuals): audit real e-commerce BOM/COGS, add SOTA/KPI/AI Governance/Conclusion, generate User Flow/BMC/Timeline SVGs, and sync root README.md`
-- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`) — Audit ulang harga BOM lintas e-commerce Indonesia & Alibaba, pengayaan proposal hasil benchmarking rubrik Hackathon UNJ 2026, pembuatan 3 diagram vektor baru (`04c`, `07`, `08`), dan pembuatan `README.md` root untuk GitHub.
+- **Kontributor / Konteks:** Tim Asprak (`HikariReiziq`) — Audit ulang harga BOM lintas e-commerce Indonesia & Alibaba, pengayaan proposal hasil benchmarking rubrik Project UNJ 2026, pembuatan 3 diagram vektor baru (`04c`, `07`, `08`), dan pembuatan `README.md` root untuk GitHub.
 - **Ringkasan Perubahan:**
   - **Audit Harga BOM Nyata (Bab 8.2 & Ringkasan Eksekutif):** Memverifikasi ulang 19 item komponen pada Tokopedia, Shopee, Lazada, Blibli (+ grosir Alibaba) serta menambahkan komponen wajib (`Charger LiFePO₄ 14,6V`, `Bracket Motor 37 mm`, `Cleaning Dock`) dan *overhead* perakitan/ongkir/garansi: **HPP Eceran 1 Unit RI `~Rp8,23 juta`** (Direct BOM `Rp5,46–9,65 jt` + overhead `Rp950 rb`) vs **HPP Produksi Batch ≥50 Unit Lokal+Alibaba *landed* `~Rp4,57 juta`** (Direct BOM `~Rp3,72 jt` + overhead `Rp850 rb`); menyelaraskan harga `DFRobot SEN0567` menjadi `Rp175–230 rb`.
   - **Strategi Harga Aman 2-Tahap, Simulasi ROI, Tata Kelola AI, & *Risk Register* (Bab 9):** Menetapkan harga aman anti-rugi (*Pilot* `Rp10,5–11,5 jt` → *Komersial Batch* `Rp7,9–8,9 jt/unit` / Sewa `Rp450–500 rb/siklus` / Cloud `Rp100–150 rb/bln`), simulasi sensitivitas ROI 3 skenario (*Konservatif/Moderat/Optimistis*) berbasis `Pramuwidyatama et al. (2023)`, matriks Tata Kelola AI/Privasi/Etika Veteriner (*explicit consent*, anti-*overtrust*/AMR, transparansi bukti, lisensi AI/BMKG, HKI/NDA UNJ), serta *Risk Register* 8 risiko (`R01–R08`).
@@ -677,7 +677,7 @@
   - Memperbaiki afiliasi **M. Hikari Reiziq Rakhmadinta, Ahmad Syauqi Reza, Arya Bisma Putra Refman, dan Aditya Reza Daffansyah** menjadi **Mahasiswa Teknologi Informasi ITS** (bukan UNJ), berkolaborasi dengan **Dr. drh. Atin Supiyani, M.Si.** (Dosen Aktif Biologi **UNJ**).
   - Memperbarui footer grafik `06_roadmap_tkt_dan_evolusi_brover.png` agar mencantumkan `4 TI ITS + DR. DRH. ATIN SUPIYANI, M.SI. UNJ`.
 - **File Terdampak:**
-  - `[MODIFY]` `.agent/rules/hackathon-context.md`
+  - `[MODIFY]` `.agent/rules/Project-context.md`
   - `[MODIFY]` `MEMORY.md`
   - `[MODIFY]` `HISTORY.md`
   - `[MODIFY]` `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
@@ -712,7 +712,7 @@
 - **Ringkasan Perubahan:**
   - Mengubah penyebutan peran **Dr. drh. Atin Supiyani, M.Si.** (Dosen Biologi UNJ — bidang Fisiologi & Kesehatan Hewan) dari sebelumnya *"Dosen Pembimbing"* menjadi **`Anggota Tim — Pakar Domain Veteriner`** di seluruh dokumen aktif.
 - **File Terdampak:**
-  - `[MODIFY]` `.agent/rules/hackathon-context.md`
+  - `[MODIFY]` `.agent/rules/Project-context.md`
   - `[MODIFY]` `MEMORY.md`
   - `[MODIFY]` `HISTORY.md`
   - `[MODIFY]` `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
@@ -732,11 +732,11 @@
   - **Penyederhanaan Bahasa & Tambahan Referensi:** Mengganti istilah kaku (`LAN-First` → Wi-Fi lokal nirkabel tanpa kabel; `Derau Lingkungan` → `Suara Bising Kandang`) serta melengkapi referensi terverifikasi menjadi **46 rujukan** (WOAH, Cobb 500, Ritz *et al.* 2004, Naseem & King 2018, ISO 8373:2021, Baltrušaitis *et al.* 2019, Shi *et al.* 2016, Edufarmers × PecahTelur — **0 *preprint***).
   - **Regenerasi Grafik Visual:** Memperbarui `generate_concept_visuals.py` dan meregenerasi 4 grafik 300 DPI (`03`, `04`, `05`, `06`) termasuk perbaikan jarak label `Zona B2` vs `Zona C1` pada grafik `04`.
   - **Penyeragaman Label Riset Aktif:** Memperbarui label nama tim menjadi `Tim Asprak` pada 4 dokumen riset aktif di folder `02`–`05` tanpa mengubah substansi maupun angka riset.
-  - **Protokol Memori & Riwayat:** Menambahkan [`MEMORY.md`](./MEMORY.md) dan [`HISTORY.md`](./HISTORY.md) di root repository serta mengunci aturan wajib baca/tulis riwayat dan standar *Conventional Commits* pada [`.agent/rules/hackathon-context.md`](./.agent/rules/hackathon-context.md).
+  - **Protokol Memori & Riwayat:** Menambahkan [`MEMORY.md`](./MEMORY.md) dan [`HISTORY.md`](./HISTORY.md) di root repository serta mengunci aturan wajib baca/tulis riwayat dan standar *Conventional Commits* pada [`.agent/rules/Project-context.md`](./.agent/rules/Project-context.md).
 - **File Terdampak:**
   - `[NEW]` `MEMORY.md`
   - `[NEW]` `HISTORY.md`
-  - `[MODIFY]` `.agent/rules/hackathon-context.md`
+  - `[MODIFY]` `.agent/rules/Project-context.md`
   - `[MODIFY]` `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md`
   - `[MODIFY]` `01_Context_Memory/02_HACKATHON_DFARM_RULES.md`
   - `[MODIFY]` `01_Context_Memory/03_MITRA_PT_ECG_EDURA.md`
@@ -763,7 +763,7 @@
 ## [2026-11-21 13:40 WIB] — `aeba4f7` — `Feat: Adding Project Concept` (Initial Commit)
 - **Kontributor / Konteks:** `HikariReiziq` — Inisialisasi repository dan unggahan seluruh dokumen riset dasar hingga konsep awal `BROVER`.
 - **Ringkasan Perubahan:**
-  - Menambahkan dokumen resmi panitia & mitra (`00 Materi Sosialisasi/`, `01 Panduan Platform Hackathon UNJ.pdf`, `02 Buku Pedoman Hackathon 2026.pdf`).
+  - Menambahkan dokumen resmi panitia & mitra (`00 Materi Sosialisasi/`, `01 Panduan Platform Project UNJ.pdf`, `02 Buku Pedoman Project 2026.pdf`).
   - Menambahkan basis konteks (`01_Context_Memory/`), riset masalah peternakan unggas Indonesia (`02_Problem_Research/` V1–V3), *Root Cause Analysis* (`03_Root_Cause_Analysis/`), katalog & kurasi solusi *open-source* (`04_OpenSource_Solution_Discovery/`, `05_Curated_Winners_And_Top_OpenSource/`), serta dokumen konsep awal `BROVER` (`06_Project_Concept_BROVER/`).
 - **File Terdampak:** `97 files` (inisialisasi awal repository).
 - **Alasan / Keputusan Penting:** Membangun fondasi riset berbasis bukti (*demand-driven innovation*) untuk Proyek BROVER jalur `Program Pangan`.

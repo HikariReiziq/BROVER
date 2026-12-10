@@ -4,7 +4,7 @@
 
 ---
 
-## 1. Profil Singkat & Peran Strategis di Hackathon
+## 1. Profil Singkat & Peran Strategis di Project
 
 | Atribut | Fakta Terverifikasi | Sumber |
 | :--- | :--- | :--- |
@@ -14,7 +14,7 @@
 | **Direktur** | **Sidiq Munajat, S.E., S.T.** | `[PT ECG, Hal. 2–3]` |
 | **Dewan Komisaris** | Dr. Andy Hadiyanto, M.A.; Dr. Ir. Teguh Trianung Djoko Susanto, M.M.; Dr. Widya Parimita, S.E., M.PA. | `[PT ECG, Hal. 3]` |
 | **Skala Omzet** | **Omzet 2025: Rp12 Miliar** \| **Target 2026: Rp15 Miliar+** (sudah berstatus Pengusaha Kena Pajak / PKP karena omzet >Rp4 M). | `[Transkrip Direktur PT ECG]` |
-| **Peran di Hackathon** | **Mitra Utama (*In-Kind Support*) Sub-Tema Pangan** (penyedia hardware, perakitan, sensor) **sekaligus Dewan Juri**. | `[Sos 5 Okt, Hal. 5]`, `[Sos 16 Okt, Hal. 5]`, `[Transkrip Direktur PT ECG]` |
+| **Peran di Project** | **Mitra Utama (*In-Kind Support*) Sub-Tema Pangan** (penyedia hardware, perakitan, sensor) **sekaligus Dewan Juri**. | `[Sos 5 Okt, Hal. 5]`, `[Sos 16 Okt, Hal. 5]`, `[Transkrip Direktur PT ECG]` |
 
 ### Fakta Kritis Struktur Organisasi Internal `[PT ECG, Hal. 3]`
 - **Divisi IT Internal SANGAT RAMPING:** Saat ini hanya diisi **1 orang (Gunawan)** yang merangkap sekaligus jabatan **Desain Grafis** dan **Programmer**.

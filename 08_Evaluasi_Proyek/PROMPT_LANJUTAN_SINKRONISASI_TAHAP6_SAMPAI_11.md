@@ -4,7 +4,7 @@ Salin seluruh isi di bawah garis ini ke sesi agent baru.
 
 ---
 
-Kamu melanjutkan pekerjaan sinkronisasi dan evaluasi ulang proyek **BROVER** milik Tim **Asprak** (Proyek BROVER, jalur D-FARM, *Focus Challenge* Smart Poultry Production). Workspace: `/home/reiziqzip/Programmer/Hackathon-UNJ`. Sesi sebelumnya sudah menyelesaikan Tahap 1 sampai 5 dan sebagian Tahap 6 dari rencana yang **sudah disetujui user**. Lanjutkan dari titik berhenti. Jangan mengulang pekerjaan yang sudah selesai.
+Kamu melanjutkan pekerjaan sinkronisasi dan evaluasi ulang proyek **BROVER** milik Tim **Asprak** (Proyek BROVER, jalur D-FARM, *Focus Challenge* Smart Poultry Production). Workspace: `/home/reiziqzip/Programmer/Project-UNJ`. Sesi sebelumnya sudah menyelesaikan Tahap 1 sampai 5 dan sebagian Tahap 6 dari rencana yang **sudah disetujui user**. Lanjutkan dari titik berhenti. Jangan mengulang pekerjaan yang sudah selesai.
 
 ## 1. Baca Dulu, Berurutan
 1. `MEMORY.md` di akar. Sudah diperbarui 28 Nov 2026 dan memuat semua keputusan terkunci.
@@ -58,7 +58,7 @@ Kamu melanjutkan pekerjaan sinkronisasi dan evaluasi ulang proyek **BROVER** mil
   - Gambar lama diarsipkan di `06_Project_Concept_BROVER/assets/history/2026-11-28_sebelum_sinkronisasi/` beserta README-nya.
   - Grep SVG bersih.
 - **Tahap 4:** `sync_readme.py` sudah dijalankan. Tinggal 1 tautan putus, yaitu `EVALUASI_ULANG_BROVER.md`, karena berkasnya belum ada.
-- **Tahap 5:** `MEMORY.md`, `.agent/rules/hackathon-context.md`, dan `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md` sudah diperbarui. Berkas 02 sampai 04 sudah dicek dan bersih.
+- **Tahap 5:** `MEMORY.md`, `.agent/rules/Project-context.md`, dan `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md` sudah diperbarui. Berkas 02 sampai 04 sudah dicek dan bersih.
 - **Tahap 6 SELESAI:**
   - Panduan 01, 02, dan 03 sudah diperbarui.
   - Ketiga foto mikrofon sudah dipindah ke `07_IoT_Hardware_Guide/assets/history/`, lengkap dengan README.

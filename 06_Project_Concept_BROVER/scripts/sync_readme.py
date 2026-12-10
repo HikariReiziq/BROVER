@@ -6,7 +6,7 @@ while remapping all relative asset and cross-folder markdown links so GitHub ren
 import os
 import re
 
-ROOT = "/home/reiziqzip/Programmer/Hackathon-UNJ"
+ROOT = "/home/reiziqzip/Programmer/Project-UNJ"
 SRC = os.path.join(ROOT, "06_Project_Concept_BROVER", "PROJECT_CONCEPT_BROVER.md")
 DST = os.path.join(ROOT, "README.md")
 

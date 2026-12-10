@@ -4,7 +4,7 @@ Automated Quality-Metric & Link Auditor for 05_Curated_Winners_And_Top_OpenSourc
 1. Audits every unique URL across 05_Curated_Winners_And_Top_OpenSource/01–03_*.md:
    - HTTP 200 verification (no soft-404, no Cloudflare bypass, non-empty GitHub check)
    - Live programmatic metric extraction:
-     * Devpost: Winner badge HTML check, Hackathon name, exact Prize names
+     * Devpost: Winner badge HTML check, Project name, exact Prize names
      * GitHub: stars, forks, license, pushed_at, non-empty root items
      * Kaggle: Official Public API votes, downloads, views, usability
      * Hugging Face: Hub API downloads, likes, runtime stage

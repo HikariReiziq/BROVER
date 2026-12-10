@@ -126,7 +126,7 @@
       "metrics": {
         "is_winner": true,
         "hackathons": [
-          "Global AI Hackathon Series with Qwen Cloud"
+          "Global AI Project Series with Qwen Cloud"
         ],
         "prizes": [
           "Top 10 Honorable Mention Projects"
@@ -168,7 +168,7 @@
       "metrics": {
         "is_winner": true,
         "hackathons": [
-          "AI Hackathon 2026 by LA Hacks"
+          "AI Project 2026 by LA Hacks"
         ],
         "prizes": [
           "QNX",
@@ -190,7 +190,7 @@
       "metrics": {
         "is_winner": true,
         "hackathons": [
-          "2021 CUES ‘Global solution’ Hackathon"
+          "2021 CUES ‘Global solution’ Project"
         ],
         "prizes": [
           "CUiD challenge winner"
@@ -211,7 +211,7 @@
       "metrics": {
         "is_winner": true,
         "hackathons": [
-          "AGCO Acceleration Center Hackathon 2020"
+          "AGCO Acceleration Center Project 2020"
         ],
         "prizes": [
           "Second Place"

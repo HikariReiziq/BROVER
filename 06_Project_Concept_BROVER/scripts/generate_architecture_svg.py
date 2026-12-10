@@ -11,7 +11,7 @@ import os
 from html import escape
 from playwright.sync_api import sync_playwright
 
-BASE_DIR = "/home/reiziqzip/Programmer/Hackathon-UNJ/06_Project_Concept_BROVER"
+BASE_DIR = "/home/reiziqzip/Programmer/Project-UNJ/06_Project_Concept_BROVER"
 ASSETS_DIR = os.path.join(BASE_DIR, "assets")
 SVG_PATH = os.path.join(ASSETS_DIR, "03_arsitektur_sistem_brover.svg")
 PNG_PATH = os.path.join(ASSETS_DIR, "03_arsitektur_sistem_brover.png")

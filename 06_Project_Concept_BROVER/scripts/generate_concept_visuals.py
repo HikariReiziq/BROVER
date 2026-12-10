@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 
-BASE_DIR = "/home/reiziqzip/Programmer/Hackathon-UNJ/06_Project_Concept_BROVER"
+BASE_DIR = "/home/reiziqzip/Programmer/Project-UNJ/06_Project_Concept_BROVER"
 ASSETS_DIR = os.path.join(BASE_DIR, "assets")
 os.makedirs(ASSETS_DIR, exist_ok=True)
 
@@ -422,7 +422,7 @@ def make_fig6_roadmap():
         add_arrow(ax, x_mid - 0.012, 0.365, x_mid + 0.012, 0.365, "", color=MUTED, lw=1.8)
 
     ax.text(0.5, 0.042,
-            "[SINTESIS ROADMAP TIM ASPRAK (4 TI ITS + DR. DRH. ATIN SUPIYANI, M.SI. UNJ) | BERDASARKAN BUKU PEDOMAN HACKATHON DEEP TECH UNJ 2026]",
+            "[SINTESIS ROADMAP TIM ASPRAK (4 TI ITS + DR. DRH. ATIN SUPIYANI, M.SI. UNJ) | BERDASARKAN BUKU PEDOMAN Project DEEP TECH UNJ 2026]",
             ha="center", va="center", fontsize=7.8, fontweight="bold", color=MUTED,
             bbox=dict(boxstyle="round,pad=0.32", fc="#F1F5F9", ec="#CBD5E1"))
 

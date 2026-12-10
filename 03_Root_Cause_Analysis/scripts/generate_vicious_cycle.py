@@ -2,7 +2,7 @@ import os
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 
-OUT_PATH = "/home/reiziqzip/Programmer/Hackathon-UNJ/03_Root_Cause_Analysis/assets/03_vicious_cycle_mikroklimat_dan_penyakit.png"
+OUT_PATH = "/home/reiziqzip/Programmer/Project-UNJ/03_Root_Cause_Analysis/assets/03_vicious_cycle_mikroklimat_dan_penyakit.png"
 os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
 
 plt.rcParams["font.family"] = "DejaVu Sans"

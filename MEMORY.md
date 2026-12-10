@@ -87,14 +87,14 @@
 | [`README.md`](./README.md) | **Aktif (GitHub Root)** | Salinan sinkron dari `PROJECT_CONCEPT_BROVER.md` dengan tautan relatif siap tampil di GitHub. **Jangan diedit manual**; jalankan `06_Project_Concept_BROVER/scripts/sync_readme.py`. |
 | [`MEMORY.md`](./MEMORY.md) | **Aktif (Utama)** | Ringkasan konteks & keputusan terkunci (baca pertama kali). |
 | [`HISTORY.md`](./HISTORY.md) | **Aktif (Wajib Log)** | Log kronologis seluruh perubahan repository. |
-| [`.agent/rules/hackathon-context.md`](./.agent/rules/hackathon-context.md) | **Aktif (Rule)** | Aturan permanen AI agent untuk workspace ini. |
+| [`.agent/rules/Project-context.md`](./.agent/rules/Project-context.md) | **Aktif (Rule)** | Aturan permanen AI agent untuk workspace ini. |
 | [`00 Materi Sosialisasi/`](./00%20Materi%20Sosialisasi/) & PDF Pedoman di akar | **Arsip Resmi (Jangan Ubah)** | Dokumen asli panitia & mitra (PT ECG, PT Zara, Pedoman 2026). |
 | `Template Proposal Peserta Kegiatan Proyek BROVER -.docx` & `.docx.md` | **Arsip Resmi** | Template proposal panitia; versi markdown dipakai untuk membaca struktur. Pemetaan isinya ada di Bab 13 concept. |
 | [`01_Context_Memory/`](./01_Context_Memory/) | **Aktif** | Profil Tim `Asprak`, aturan D-FARM & rubrik juri, profil PT Edura & PT Zara. |
 | [`02_Problem_Research/`](./02_Problem_Research/) | **Referensi Riset** | Riset Top 5 masalah unggas Indonesia (`V3_TRANSPARAN.md` + `assets_v3/` + PDF). |
 | [`03_Root_Cause_Analysis/`](./03_Root_Cause_Analysis/) | **Referensi Riset** | Bedah Ishikawa 6 dimensi, *5 Whys*, & *Vicious Cycle* penyakit + mikroklimat (+ PDF). |
 | [`04_OpenSource_Solution_Discovery/`](./04_OpenSource_Solution_Discovery/) | **Referensi Riset** | Katalog terverifikasi proyek, GitHub, dataset, & model *open-source*. |
-| [`05_Curated_Winners_And_Top_OpenSource/`](./05_Curated_Winners_And_Top_OpenSource/) | **Referensi Riset** | Audit kuantitatif & kurasi pemenang hackathon, repo, dan dataset terbaik. |
+| [`05_Curated_Winners_And_Top_OpenSource/`](./05_Curated_Winners_And_Top_OpenSource/) | **Referensi Riset** | Audit kuantitatif & kurasi pemenang Project, repo, dan dataset terbaik. |
 | [`06_Project_Concept_BROVER/`](./06_Project_Concept_BROVER/) | **Aktif (Utama)** | Concept lengkap **13 Bab** (`PROJECT_CONCEPT_BROVER.md`), gambar (`assets/`), skrip generator (`scripts/`), dan arsip gambar lama (`assets/history/`). |
 | [`07_IoT_Hardware_Guide/`](./07_IoT_Hardware_Guide/) | **Aktif (Panduan 3 Tahap)** | Panduan Tahap 1 mobil kontrol web `192.168.4.1`, Tahap 2 purwarupa `Raspberry Pi 4` + servo kamera + dudukan sensor + dok, dan Tahap 3 final komputer *edge* ber-NPU dengan kandidat saat ini `Orange Pi 3B` + `LiFePO₄` + *carrier PCB*. |
 | [`09_Proposal/`](./09_Proposal/) | **Aktif (Proposal)** | `PROPOSAL_BROVER_DRAFT.md`, `Proposal_BROVER_HackathonDeepTech2026.docx`, dan `.pdf` (13 halaman A4), dibangun dari `sumber/PROPOSAL_SOURCE.md` dengan `build_proposal.py` dan `build_docx.py`. 10 rujukan inti (0 di tabel), 0 titik koma, 0 tanda kurung di isi teks. Data pribadi tidak disimpan di sini. |

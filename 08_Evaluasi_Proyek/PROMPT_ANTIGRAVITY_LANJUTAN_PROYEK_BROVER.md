@@ -1,7 +1,7 @@
 # Prompt Lanjutan Proyek BROVER di Antigravity
 
 **Cara memakai:**
-1. Buka workspace `/home/reiziqzip/Programmer/Hackathon-UNJ`.
+1. Buka workspace `/home/reiziqzip/Programmer/Project-UNJ`.
 2. Pastikan berada di branch `main` atau branch turunan terbaru darinya.
 3. Salin seluruh isi mulai dari garis di bawah ke sesi agent baru.
 

@@ -103,7 +103,7 @@ Kelemahan terbesar yang tersisa bukan lagi soal dokumen, tetapi soal bukti lapan
 | No | Temuan Baseline | Status | Bukti Lokasi |
 | :-: | :--- | :-: | :--- |
 | 1 | Zenodo 5801834 ditulis berlabel YOLO | Selesai | Concept Bab 11 tabel A baris 2 menulis label PCR tanpa label YOLO. Tautan dataset di panduan IoT 02 dan 03 disamakan dengan Bab 11. |
-| 2 | Judul memakai frasa deteksi dini | Selesai | Judul di concept Bab 1, `README.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, dan `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md` memakai kata skrining |
+| 2 | Judul memakai frasa deteksi dini | Selesai | Judul di concept Bab 1, `README.md`, `MEMORY.md`, `.agent/rules/Project-context.md`, dan `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md` memakai kata skrining |
 | 3 | Model fisik bersandar pada ChickenVerse | Digantikan | Model fisik dihapus. Lihat tabel fitur dihapus di concept Bab 4 dan butir 3 Bab 1 peta fitur. |
 | 4 | Batas hari ke-5 sampai 23 meniru Octopus XO | Selesai | Concept Fitur 1 memakai jadwal bawaan yang dimulai setelah masa *brooding* dan bisa diubah peternak. Batas hari ke-5 sampai 23 hanya disebut sebagai milik Octopus XO. |
 | 5 | ROI 498 persen tanpa data efektivitas | Selesai | Concept Bab 9.2 D memakai titik impas. Gambar 09 baru menggantikan grafik lama yang diarsipkan. |
@@ -394,7 +394,7 @@ Setiap tautan diuji dua kali dengan `08_Evaluasi_Proyek/tools/check_links.py` pa
 | 43 | [BPS Provinsi Jawa Barat](https://jabar.bps.go.id/id) | 200 | 200 | Portal resmi BPS Provinsi Jawa Barat: data populasi broiler Kabupaten Bandung Barat 11.039.286 ekor pada publikasi 2024. |
 | 44 | [Sutanto dkk. 2025](https://doi.org/10.1051/bioconf/202520104001) | 403, registri DOI cocok | 403, registri DOI cocok | Crossref judul dan abstrak cocok: 100 peternak broiler Malang Raya; pengetahuan IoT paling berpengaruh, koefisien 0,400, p 0,036; kendala ekonomi tidak signifikan. |
 | 45 | [Marin dkk. 2024](https://doi.org/10.1016/j.psj.2024.103710) | 200 | 200 | Crossref judul cocok. Teks PMC11017054: robot 6,2 kg, hari 7 sampai 42, kepadatan maksimum 32 kg per m2, Cobb 500, Argentina. |
-| 46 | [AvianAlert](https://github.com/farhan-439/avian_alert) | 200 | 200 | README: juara 1 Data Science Cornell Digital Agriculture Hackathon 2025, suara dan feses. |
+| 46 | [AvianAlert](https://github.com/farhan-439/avian_alert) | 200 | 200 | README: juara 1 Data Science Cornell Digital Agriculture Project 2025, suara dan feses. |
 | 47 | [Talingan](https://github.com/FadhlanHawali/Talingan-Android) | 200 | 200 | API GitHub dan README: produk IoT dan AI suara untuk penyakit pernapasan ayam, tanpa lisensi. |
 | 48 | [Octopus XO](https://www.octopusbiosafety.com/en/faq/xo-en/) | 200 | 200 | Teks FAQ: 0,12 m/s, turun ke 0,04 m/s, hari 5 sampai sekitar 23, harga 20 sampai 34 ribu euro. |
 | 49 | [Wilcox dkk. 2025](https://doi.org/10.1017/awf.2025.10052) | 200 | 200 | Abstrak OpenAlex dan Tabel 2 serta 3 dari lampiran lokal. |

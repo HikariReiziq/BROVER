@@ -1,7 +1,7 @@
 # AUDIT TRANSPARAN & TRIANGULASI V3: TOP 5 MASALAH TEKNIS-OPERASIONAL PETERNAKAN UNGGAS & PRODUKSI TELUR DI INDONESIA
 
 > **Status Tahapan:** *Problem Discovery*, Audit Metodologi, dan Triangulasi Lapangan Daring (**V3**), Tim Asprak, Proyek BROVER, Jalur Pangan `Program Pangan` (Challenge #1: *Smart Poultry / Smart Egg Production*).  
-> **Batasan Ketat Dokumen:** Dokumen ini **berfokus sepenuhnya pada pemetaan masalah empiris, audit transparansi peran AI Agent, dan triangulasi literatur Tier-1 terhadap suara peternak lapangan Indonesia**. Dokumen ini **tidak mengusulkan solusi, konsep proyek, nama produk, maupun arsitektur aplikasi Hackathon**, serta mengecualikan seluruh topik pengolahan limbah/sampah (kotoran, kompos, biogas, maggot) dan jalur kesehatan (`D-MARC`). Dokumen V3 ini menggantikan draf awal V1 dan V2 yang telah dihapus dari repository.
+> **Batasan Ketat Dokumen:** Dokumen ini **berfokus sepenuhnya pada pemetaan masalah empiris, audit transparansi peran AI Agent, dan triangulasi literatur Tier-1 terhadap suara peternak lapangan Indonesia**. Dokumen ini **tidak mengusulkan solusi, konsep proyek, nama produk, maupun arsitektur aplikasi Project**, serta mengecualikan seluruh topik pengolahan limbah/sampah (kotoran, kompos, biogas, maggot) dan jalur kesehatan (`D-MARC`). Dokumen V3 ini menggantikan draf awal V1 dan V2 yang telah dihapus dari repository.
 
 ---
 
@@ -336,7 +336,7 @@ Pada V2, pembobotan rata 25% untuk jumlah artikel Tier-1 berpotensi memicu bias 
 59. **Kompasiana: `pujiaris4473` (Jun 2022).** *Populasi Ayam Layer di Blitar Turun Drastis, Peternak Lakukan Berbagai Upaya Alternatif untuk Tetap Bertahan*. [https://www.kompasiana.com/pujiaris4473/6296eeb4ce96e567fd5ba243/populasi-ayam-layer-di-blitar-turun-drastis-peternak-lakukan-berbagai-upaya-alternatif-untuk-tetap-bertahan](https://www.kompasiana.com/pujiaris4473/6296eeb4ce96e567fd5ba243/populasi-ayam-layer-di-blitar-turun-drastis-peternak-lakukan-berbagai-upaya-alternatif-untuk-tetap-bertahan)
 60. **Chickin.id Community Blog (Mar 2025).** *Manajemen Saat Lebaran, Bagaimana Nasib Kandang dan ABK?*. [https://chickin.id/blog/manajemen-saat-lebaran-bagaimana-nasib-kandang-dan-abk/](https://chickin.id/blog/manajemen-saat-lebaran-bagaimana-nasib-kandang-dan-abk/)
 61. **TROBOS Livestock (Sep 2025, Pembanding Gap AMR dari Peneliti BRIN).** *Bakteri Snot pada Ayam Tunjukkan Resistensi Antibiotik*. [https://troboslivestock.com/bakteri-snot-pada-ayam-tunjukkan-resistensi-antibiotik/](https://troboslivestock.com/bakteri-snot-pada-ayam-tunjukkan-resistensi-antibiotik/)
-62. **Referensi Internal Mitra Hackathon:** `01_Context_Memory/04_MITRA_PT_ZARA_PROPERTIFARM.md`: Konteks lapangan mitra lokal PT Zara Propertifarm Indonesia (KANOPIS).
+62. **Referensi Internal Mitra Project:** `01_Context_Memory/04_MITRA_PT_ZARA_PROPERTIFARM.md`: Konteks lapangan mitra lokal PT Zara Propertifarm Indonesia (KANOPIS).
 
 
 ---

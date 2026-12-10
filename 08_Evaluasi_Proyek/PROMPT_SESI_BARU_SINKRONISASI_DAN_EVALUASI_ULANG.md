@@ -1,7 +1,7 @@
 # Prompt Sesi Baru: Sinkronisasi Dokumen BROVER dan Evaluasi Ulang
 
 **Cara memakai:**
-1. Buka sesi agent baru di folder `/home/reiziqzip/Programmer/Hackathon-UNJ`.
+1. Buka sesi agent baru di folder `/home/reiziqzip/Programmer/Project-UNJ`.
 2. Salin seluruh isi mulai dari baris **PROMPT** di bawah sampai akhir berkas.
 3. Prompt ini disusun pada 28 November 2026, dari hasil diskusi dan evaluasi yang tercatat di folder `08_Evaluasi_Proyek/`.
 
@@ -150,7 +150,7 @@ Rekomendasi lain di evaluasi lama tetap berlaku bila tidak bertentangan dengan b
 | `README.md` | **Jangan diedit manual.** Setelah concept selesai, jalankan `06_Project_Concept_BROVER/scripts/sync_readme.py`. Skrip ini menyalin concept dan mengubah path relatif. |
 | `MEMORY.md` | Perbarui identitas, judul, empat fitur, arsitektur, *hard constraints*, status, dan langkah berikutnya. Rujuk PETA_FITUR dan evaluasi ulang. |
 | `HISTORY.md` | Tambah **satu entri baru paling atas** sesuai template di berkasnya. Jangan mengubah entri lama. |
-| `.agent/rules/hackathon-context.md` | Berkas ini selalu dibaca agen lain. Perbarui sorotan utama yang masih menulis *Deteksi Dini*, kapabilitas tim yang masih menulis *Audio AI*, dan tabel routing yang masih menulis *5 fitur*. |
+| `.agent/rules/Project-context.md` | Berkas ini selalu dibaca agen lain. Perbarui sorotan utama yang masih menulis *Deteksi Dini*, kapabilitas tim yang masih menulis *Audio AI*, dan tabel routing yang masih menulis *5 fitur*. |
 | `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md` | Kapabilitas *Multi-Modal AI* menjadi CV feses ditambah IoT. Perbarui sorotan utama dan baris WOAH agar memakai *skrining*. |
 | `01_Context_Memory/02_HACKATHON_DFARM_RULES.md`, `03_MITRA_PT_ECG_EDURA.md`, `04_MITRA_PT_ZARA_PROPERTIFARM.md` | Periksa saja. Ubah hanya bila ada fakta yang bertentangan. Pernyataan keselarasan mitra di concept harus cocok dengan isi berkas ini. |
 | `02_Problem_Research/TOP_5_MASALAH_PETERNAKAN_UNGGAS_INDONESIA_V3_TRANSPARAN.md` dan `.md.pdf` | Ini dokumen masalah, bukan solusi, jadi koreksinya minimal. Beri label petelur pada kasus Hari Farm. Verifikasi ulang angka Wilcox 62 persen *severe discomfort* dan skor Anwar Sani 0,28 ke sumber atau lampirannya. **Buat ulang PDF** dengan 37 gambar. |
@@ -329,7 +329,7 @@ Semua fakta ini sudah diverifikasi di evaluasi lama. Tautannya ada di PETA_FITUR
 2. Riset harga paket sesuai bagian 7A, lalu concept.
 3. Diagram: perbarui teks skrip, render, lalu periksa secara visual.
 4. `sync_readme.py` untuk README.
-5. MEMORY, `.agent/rules/hackathon-context.md`, dan 01_Context_Memory.
+5. MEMORY, `.agent/rules/Project-context.md`, dan 01_Context_Memory.
 6. Panduan IoT 01 sampai 03.
 7. TOP5 dan RCA, lalu buat ulang PDF-nya.
 8. Entri HISTORY.

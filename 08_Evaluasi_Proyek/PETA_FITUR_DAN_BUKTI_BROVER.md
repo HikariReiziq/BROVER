@@ -237,9 +237,9 @@
 | [Aworinde dkk. 2023](https://doi.org/10.1016/j.dib.2023.109517) | Deskripsi dataset Nigeria berisi broiler dan petelur | Terverifikasi |
 
 - **Contoh yang sudah ada:**
-  - [Henomaly](https://github.com/RishitRai/Henomaly) dengan dasbor [aremyhens.fit](https://aremyhens.fit/): pemenang hackathon dengan kamera kandang tetap. Akurasinya hampir sempurna di data asal, lalu turun ke 74,6 sampai 78,2 persen saat diuji pada data berlabel PCR.
+  - [Henomaly](https://github.com/RishitRai/Henomaly) dengan dasbor [aremyhens.fit](https://aremyhens.fit/): pemenang Project dengan kamera kandang tetap. Akurasinya hampir sempurna di data asal, lalu turun ke 74,6 sampai 78,2 persen saat diuji pada data berlabel PCR.
   - [mosiAfrica](https://huggingface.co/mosiAfrica/poultry-disease-mobilenetv2): model ponsel yang disebut sebagai alat bantu skrining.
-  - [AvianAlert](https://github.com/farhan-439/avian_alert): juara 1 Cornell Digital Agriculture Hackathon 2025, memakai suara dan foto feses.
+  - [AvianAlert](https://github.com/farhan-439/avian_alert): juara 1 Cornell Digital Agriculture Project 2025, memakai suara dan foto feses.
 - **Batasan:**
   - Data publik bukan broiler di atas sekam.
   - Akurasi turun di peternakan baru.
@@ -488,7 +488,7 @@ Setiap tautan diuji dua kali dengan permintaan HTTP nyata. Untuk DOI, judul juga
 | 41 | [Henomaly](https://github.com/RishitRai/Henomaly) | 200 | 200 | README: angka uji farm dan PCR, AGPL-3.0, kamera kandang tetap. |
 | 42 | [aremyhens.fit](https://aremyhens.fit/) | 200 | 200 | Teks dasbor: Barn health 0/100 dan tiga tombol tindakan. |
 | 43 | [mosiAfrica](https://huggingface.co/mosiAfrica/poultry-disease-mobilenetv2) | 200 | 200 | Model card: uji 1.022 citra, Newcastle 57 citra, MIT, screening aid. |
-| 44 | [AvianAlert](https://github.com/farhan-439/avian_alert) | 200 | 200 | README: juara 1 Data Science Cornell Digital Agriculture Hackathon 2025, suara dan feses. |
+| 44 | [AvianAlert](https://github.com/farhan-439/avian_alert) | 200 | 200 | README: juara 1 Data Science Cornell Digital Agriculture Project 2025, suara dan feses. |
 | 45 | [Sunandar dkk. 2024](https://journal.ipb.ac.id/index.php/actavetindones/article/download/42701/27932) | 200 | 200 | Teks PDF: Sunandar dkk. 2024, 19 farm Bogor, PPL 47,4, TS 36,8, pemilik 15,8 persen, 1 dokter hewan. |
 | 46 | [API BMKG adm4](https://api.bmkg.go.id/publik/prakiraan-cuaca?adm4=31.71.03.1001) | 200 | 200 | Respons JSON prakiraan cuaca tingkat desa. |
 | 47 | [Open-Meteo](https://open-meteo.com/) | 200 | 200 | Laman aktif; API ECMWF diuji berfungsi. |

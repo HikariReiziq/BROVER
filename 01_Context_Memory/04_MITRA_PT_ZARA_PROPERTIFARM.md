@@ -12,7 +12,7 @@
 | **Kontak / Pembicara** | **Bagus Widiatmoko** \| `bagus.widiatmoko@propertifarm.com` \| `+62 812 103 28283` \| `https://www.propertifarm.com` \| `@propertifarm_Indonesia` | `[PT Zara, Hal. 1 & 21]` |
 | **Produk Eksisting** | **KANOPIS** (*Inovasi untuk Peternakan Rakyat*) — kandang *closed house* bahan lokal hasil inovasi **Dr. Ahmad Yani, S.TP., M.Si.** | `[PT Zara, Hal. 2]` |
 | **Dukungan Inkubasi & Akselerasi** | **STP IPB** (*Science Techno Park IPB* — Inkubasi Bisnis), **Direktorat Inovasi & Riset Berdampak Tinggi UI** (Akselerasi Bisnis), serta jejaring **Royal Academy of Engineering / Newton Fund** (*Leaders in Innovation Fellowships*). | `[PT Zara, Hal. 1]` |
-| **Konteks Pemaparan** | *"Bedah Syarat dan Tuntas Proposal Hackathon 2026 — Case Study in Poultry Business Industry"*. | `[PT Zara, Hal. 3]` |
+| **Konteks Pemaparan** | *"Bedah Syarat dan Tuntas Proposal Project 2026 — Case Study in Poultry Business Industry"*. | `[PT Zara, Hal. 3]` |
 
 ---
 

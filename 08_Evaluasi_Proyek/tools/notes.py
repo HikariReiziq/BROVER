@@ -137,7 +137,7 @@ NOTES = {
     "https://jurnal.uns.ac.id/Sains-Peternakan/article/download/31636/26596": "Teks PDF: Saputra dkk. 2020, mikroklimatik amonia, korelasi positif kuat dengan RH dan kecepatan angin.",
     "https://journals.unpad.ac.id/jptt/article/download/48211/23878": "Teks PDF: Fajaryani dkk. 2024, CO2 dan amonia tinggi mengganggu pernapasan dan menaikkan deplesi.",
     "https://doi.org/10.7717/peerj-cs.1623": "Teks penuh Europe PMC: node T, RH, O2, CO2 MQ-135, CO ZE07, NH3 ME3 elektrokimia.",
-    "https://github.com/farhan-439/avian_alert": "README: juara 1 Data Science Cornell Digital Agriculture Hackathon 2025, suara dan feses.",
+    "https://github.com/farhan-439/avian_alert": "README: juara 1 Data Science Cornell Digital Agriculture Project 2025, suara dan feses.",
     "https://journal.ipb.ac.id/index.php/actavetindones/article/download/42701/27932": "Teks PDF: Sunandar dkk. 2024, 19 farm Bogor, PPL 47,4, TS 36,8, pemilik 15,8 persen, 1 dokter hewan.",
     "https://zenodo.org/records/10433023": "API Zenodo: suara stres ayam petelur, CC BY 4.0, sekitar 2,5 GB.",
     "https://doi.org/10.48084/etasr.17149": "Teks PDF ETASR: 1.140 segmen Cobb 500 umur 17 sampai 30 hari, Yogyakarta dan Blitar, data atas permintaan.",

@@ -32,7 +32,7 @@
 | **Dataset, Model & AI Space** | `huggingface.co` (Models, Datasets, Gradio/Docker Spaces) | **15** | `HTTP 200` + HF Hub API |
 | **Dataset & Kompetisi** | `kaggle.com/datasets` | **10** | `HTTP 200` (Kaggle Official Public API) |
 | **Dataset Ilmiah Terbuka** | `zenodo.org` (`5`) & `data.mendeley.com` (`4`) | **9** | `HTTP 200` |
-| **Hackathon Showcase** | `devpost.com` (`11`) & `dorahacks.io` (`1`) | **12** | `HTTP 200` |
+| **Project Showcase** | `devpost.com` (`11`) & `dorahacks.io` (`1`) | **12** | `HTTP 200` |
 | **Hardware & Maker Hub** | `hackster.io` (`9`), `instructables.com` (`5`), `hackaday.io` (`2`), `projecthub.arduino.cc` (`1`) | **17** | `HTTP 200` |
 | **Live Demo & Simulasi** | `vercel.app` (`5`), `netlify.app` (`1`), `onrender.com` (`1`), `wokwi.com` (`1`) | **8** | `HTTP 200` (bebas soft-404) |
 | **Pitch Deck / Dokumen** | `canva.com` (`1`), `drive.google.com` (`1`) | **2** | `HTTP 200` |
@@ -57,7 +57,7 @@
 ## 4. Catatan Transparansi Platform Minim / Terbatas
 
 - **`taikai.network` (`0` proyek) & `lablab.ai` (`0` proyek):** Tidak ditemukan proyek *open-source* peternakan ayam/unggas yang relevan.
-- **`hackathon.com` (`0` proyek individual):** Hanya ditemukan halaman pengumuman acara (*Wazihub IoT Hackathon* trek *Poultry*), tanpa repositori artefak proyek individual.
+- **`Project.com` (`0` proyek individual):** Hanya ditemukan halaman pengumuman acara (*Wazihub IoT Project* trek *Poultry*), tanpa repositori artefak proyek individual.
 - **`universe.roboflow.com` (`HTTP 403` Cloudflare):** Seluruh 6 kandidat URL Roboflow Universe yang ditemukan di indeks web mengembalikan `HTTP 403` proteksi bot Cloudflare saat diakses skrip, sedangkan koneksi Chrome DevTools lokal (`DevToolsActivePort`) sedang tidak aktif sehingga belum dapat diverifikasi via browser. Oleh karena itu, kandidat Roboflow Universe **tidak dihitung dalam 126 entri terverifikasi** dan dicatat terpisah pada Bagian E [04_DATASETS_MODELS_KAGGLE_HF_ROBOFLOW.md](./04_DATASETS_MODELS_KAGGLE_HF_ROBOFLOW.md) untuk pengecekan manual di browser Anda.
 - **Pembersihan Link Mati:** Repositori GitHub yang terbukti `404` atau kosong (tanpa kode/file selain `README.md`/`LICENSE`) telah dibuang dari daftar final.
 

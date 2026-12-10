@@ -36,8 +36,8 @@ Kombinasi 4 mahasiswa Teknologi Informasi **ITS** dan 1 Doktor Dokter Hewan **UN
 | No | Syarat Kritis | Status | Ketentuan Resmi & Sumber |
 | :-: | :--- | :---: | :--- |
 | 1 | **Slot Ke-5 Dosen Aktif UNJ** | **TERPENUHI** | Terisi oleh **Dr. drh. Atin Supiyani, M.Si.** (Dosen Biologi UNJ), memenuhi syarat 3–5 orang (min. 1 dosen aktif UNJ) sekaligus 5 anggota tahap pelaksanaan/bootcamp `[Pedoman, Hal. 3]`, `[Portal Web FAQ #5]`. |
-| 2 | **Akun Portal Hackathon untuk Semua Anggota** | *Wajib Cek* | Seluruh 5 anggota (Ketua + 3 mahasiswa + Dr. drh. Atin Supiyani, M.Si.) wajib memiliki akun aktif di `ditisip.unj.ac.id/subdirektorat-inovasi/hackathon` `[Portal Web]`. |
-| 3 | **Batas Pengajuan Ketua Tim** | *Wajib Patuh* | Ketua tim berstatus anggota aktif institusi terkait dan maksimal mengajukan **1 judul pada 1 program Hackathon** `[Pedoman, Hal. 3]`. |
+| 2 | **Akun Portal Project untuk Semua Anggota** | *Wajib Cek* | Seluruh 5 anggota (Ketua + 3 mahasiswa + Dr. drh. Atin Supiyani, M.Si.) wajib memiliki akun aktif di `ditisip.unj.ac.id/subdirektorat-inovasi/Project` `[Portal Web]`. |
+| 3 | **Batas Pengajuan Ketua Tim** | *Wajib Patuh* | Ketua tim berstatus anggota aktif institusi terkait dan maksimal mengajukan **1 judul pada 1 program Project** `[Pedoman, Hal. 3]`. |
 | 4 | **Komitmen Kehadiran Finalis** | *Wajib Patuh* | Jika lolos 10 finalis D-FARM, tim wajib mengikuti *Capacity Building*, *Bootcamp*, *Mentoring*, dan *Demo Day* dengan kehadiran **minimal 80%** `[Pedoman, Hal. 3 & 6]`. |
 
 ---

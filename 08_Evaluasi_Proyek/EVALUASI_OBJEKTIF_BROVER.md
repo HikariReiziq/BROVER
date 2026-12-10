@@ -1,6 +1,6 @@
 # Evaluasi Objektif Proyek BROVER
 
-- **Peran penelaah:** penelaah independen dengan sudut pandang juri Hackathon Deep Tech, insinyur sistem *embedded* dan AI, serta penelaah domain peternakan unggas.
+- **Peran penelaah:** penelaah independen dengan sudut pandang juri Project Deep Tech, insinyur sistem *embedded* dan AI, serta penelaah domain peternakan unggas.
 - **Tanggal pemeriksaan:** 28 November 2026.
 - **Ruang lingkup:** seluruh berkas proyek BROVER di repositori ini, ditambah berkas `Proposal TA/` yang dibaca hanya untuk perbandingan silang. Tidak ada berkas lain yang diubah. Laporan ini adalah satu-satunya berkas baru.
 - **Metode verifikasi:**
@@ -147,7 +147,7 @@
 | Mitra | Masalah atau Arah yang Tertulis di Materi Resmi | Kaitan dengan BROVER | Putusan |
 | :--- | :--- | :--- | :-: |
 | PT Zara Propertifarm, KANOPIS | Halaman 11 slide: *AI + IoT for Smarter Feed Conversion Ratio*, yaitu AI pengendali ADG lewat estimasi bobot per ekor dan IoT pemantau tempat pakan, dengan manfaat data bobot dan kesehatan *real-time*. Lapisan teks slide juga menyebut dua masalah tambahan, yaitu biaya listrik PLN dan gas LPG. Halaman 8 memvalidasi 6 farm dengan total 85.000 ekor. | BROVER menyentuh sisi pemantauan kesehatan dan kondisi lingkungan yang memengaruhi FCR. Estimasi bobot, pemantauan tempat pakan, listrik, dan LPG tidak disentuh. | **Parsial** |
-| PT Edura Cipta Gemilang | Masalah tertulis meliputi QC katering, pajak, pemesanan via WhatsApp, kontrak *franchise*, dan PIC MICE. Peran di hackathon adalah dukungan *in-kind* perangkat keras dan juri. | Tidak ada masalah unggas. Kaitan sah hanya sebagai mitra perakitan, pengadaan, dan komersialisasi PTNBH. | **Tidak terkait masalah, terkait peran** |
+| PT Edura Cipta Gemilang | Masalah tertulis meliputi QC katering, pajak, pemesanan via WhatsApp, kontrak *franchise*, dan PIC MICE. Peran di Project adalah dukungan *in-kind* perangkat keras dan juri. | Tidak ada masalah unggas. Kaitan sah hanya sebagai mitra perakitan, pengadaan, dan komersialisasi PTNBH. | **Tidak terkait masalah, terkait peran** |
 
 **Usulan pembingkaian ulang:** tulis bahwa BROVER mendukung visi pemantauan kesehatan dan lingkungan pada peta jalan AI plus IoT PT Zara untuk pelanggan KANOPIS. Jangan menulis bahwa BROVER menjawab *problem statement* utama PT Zara. Untuk Edura, tulis peran sebagai mitra perakitan dan *in-kind*, bukan pemilik masalah.
 
@@ -178,7 +178,7 @@ Bab ini memeriksa ulang klaim di empat berkas `Proposal TA/Dataset/01` sampai `0
 | [Kaggle allandclive](https://www.kaggle.com/datasets/allandclive/chicken-disease-1) | 8.067 citra gabungan F1 dan F2, lisensi mengikuti CC BY 4.0 | Metadata Croissant Kaggle menyatakan lisensi *Unknown* dan citra diubah ke 224 piksel. Jumlah 8.067 tidak dapat dihitung tanpa akun. | **Parsial** |
 | [Kaggle chandrashekarnatesh](https://www.kaggle.com/datasets/chandrashekarnatesh/poultry-diseases) | Ditaruh di jalur fisik dengan risiko foto nekropsi | Metadata Croissant menyatakan isinya citra feses dari ODK, yaitu turunan dataset Tanzania, diaugmentasi hingga 100.000 citra per kelas, 12,58 GB, lisensi MIT. | **Keliru klasifikasi** |
 | [mosiAfrica MobileNetV2](https://huggingface.co/mosiAfrica/poultry-disease-mobilenetv2) | Akurasi 97,9 persen, Macro F1 0,972 pada 57 citra uji | Metrik cocok. Set uji berjumlah 1.022 citra. Angka 57 hanya jumlah citra Newcastle di set uji. | **Keliru sebagian** |
-| [Henomaly](https://github.com/RishitRai/Henomaly) | 98,5 sampai 99,6 persen di farm, turun ke 74,6 sampai 78,2 persen di PCR; 49 duplikat; 19 pasang PCR berlabel ganda; recall 0,29 ke 0,80 | Semua angka cocok dengan README. Lisensi AGPL-3.0. Proyek hackathon ini bukan publikasi *peer-reviewed*. | **Terverifikasi** |
+| [Henomaly](https://github.com/RishitRai/Henomaly) | 98,5 sampai 99,6 persen di farm, turun ke 74,6 sampai 78,2 persen di PCR; 49 duplikat; 19 pasang PCR berlabel ganda; recall 0,29 ke 0,80 | Semua angka cocok dengan README. Lisensi AGPL-3.0. Proyek Project ini bukan publikasi *peer-reviewed*. | **Terverifikasi** |
 | [krishnaik06](https://github.com/krishnaik06/Chicken-Disease-Classification-Projects) | 90 bintang, 110 fork, VGG16, MIT | Cocok. Tambahan: `params.yaml` memakai 2 kelas dan 1 *epoch*, jadi repositori ini tutorial pipeline, bukan acuan model. | **Terverifikasi** |
 | Notebook Kaggle ajheshbasnet | Tautan contoh notebook | Tautan mengembalikan kode 404 saat diuji. | **Keliru, tautan mati** |
 
@@ -609,7 +609,7 @@ Estimasi biaya memakai harga eceran dari audit BOM BROVER sendiri: ESP32 Rp65.00
 
 | No | Tindakan | Berkas atau Area | Prioritas | Peran Penanggung Jawab | Dasar | Kriteria Selesai |
 | :-: | :--- | :--- | :-: | :--- | :--- | :--- |
-| 1 | Ganti judul dengan salah satu opsi di Bab 2.3, lalu hapus frasa *Deteksi Dini* dan *Multi-Modal AI* dari judul, ringkasan eksekutif, BMC, dan visual. | `PROJECT_CONCEPT_BROVER.md`, `README.md`, `MEMORY.md`, `.agent/rules/hackathon-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md` | P0 | Hustler, divalidasi Dr. drh. Atin Supiyani, M.Si. | Bab 2 | Tidak ada lagi klaim deteksi dini tanpa rencana uji waktu tunggu. |
+| 1 | Ganti judul dengan salah satu opsi di Bab 2.3, lalu hapus frasa *Deteksi Dini* dan *Multi-Modal AI* dari judul, ringkasan eksekutif, BMC, dan visual. | `PROJECT_CONCEPT_BROVER.md`, `README.md`, `MEMORY.md`, `.agent/rules/Project-context.md`, `01_Context_Memory/01_TEAM_AND_CONSTRAINTS.md` | P0 | Hustler, divalidasi Dr. drh. Atin Supiyani, M.Si. | Bab 2 | Tidak ada lagi klaim deteksi dini tanpa rencana uji waktu tunggu. |
 | 2 | Koreksi seluruh baris Bab 11A yang berstatus Keliru, Parsial, atau Tidak dapat diverifikasi di Bab 4.6, yaitu baris 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 13, 15, 21, 22, dan 23, termasuk rujukan dataset di panduan IoT Tahap 2 dan 3. | Bab 11A BROVER, bagian tautan panduan `07_IoT_Hardware_Guide/02` dan `03` | P0 | Hacker AI | Bab 4.6 | Setiap dataset tercatat dengan lisensi, spesies, label, dan peran yang benar. |
 | 3 | Ganti fungsi Model #2 menjadi kandidat bangkai untuk verifikasi manusia, atau hapus dari lingkup lomba. | Fitur 3, Bab 6.2, KPI Bab 4.4 | P0 | Hacker AI dan Dr. drh. Atin Supiyani, M.Si. | Bab 5.5 | Tidak ada klaim ayam lesu atau gejala fisik tanpa data sah. |
 | 4 | Turunkan fitur audio menjadi rekam, simpan, dan putar ulang. Hapus klaim radius 3 sampai 5 m. Tulis definisi kelas *None* sesuai SmartEars. | Fitur 4, Bab 6.2, risiko R04 | P0 | Hacker AI | Bab 6 | Klaim audio tidak melebihi bukti. |

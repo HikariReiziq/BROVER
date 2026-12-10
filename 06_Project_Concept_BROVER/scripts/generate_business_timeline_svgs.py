@@ -15,7 +15,7 @@ import re
 from html import escape
 from playwright.sync_api import sync_playwright
 
-BASE_DIR = "/home/reiziqzip/Programmer/Hackathon-UNJ/06_Project_Concept_BROVER"
+BASE_DIR = "/home/reiziqzip/Programmer/Project-UNJ/06_Project_Concept_BROVER"
 ASSETS_DIR = os.path.join(BASE_DIR, "assets")
 
 SVG_4C = os.path.join(ASSETS_DIR, "04c_user_flow_brover.svg")
@@ -875,7 +875,7 @@ def build_svg_08() -> str:
   {''.join(leg_svg)}
 
   <rect x="28" y="{foot_y}" width="1864" height="36" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="960" y="{foot_y + 22.5}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kolom 1-4 = Minggu ke-1 s.d. ke-4 Setiap Bulan  |  Rincian Bulan 1–3: Gambar 08b (Bab 9.7)  |  Acuan Durasi Tahap: Buku Pedoman Hackathon UNJ 2026, Hal. 4</text>
+  <text x="960" y="{foot_y + 22.5}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kolom 1-4 = Minggu ke-1 s.d. ke-4 Setiap Bulan  |  Rincian Bulan 1–3: Gambar 08b (Bab 9.7)  |  Acuan Durasi Tahap: Buku Pedoman Project UNJ 2026, Hal. 4</text>
 </svg>
 """
 
@@ -1009,7 +1009,7 @@ def build_svg_08b() -> str:
   {''.join(leg)}
 
   <rect x="{tx}" y="{foot_y}" width="{tw}" height="34" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
-  <text x="{w / 2}" y="{foot_y + 21.5}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kolom 1–12 = minggu ke-1 sampai ke-12 masa bootcamp (Bulan 1–3)  |  Tanggal modul mengikuti pengumuman panitia  |  Acuan durasi: Buku Pedoman Hackathon UNJ 2026 hal. 4</text>
+  <text x="{w / 2}" y="{foot_y + 21.5}" text-anchor="middle" font-family="'Open Sans', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Tim Asprak (ITS &amp; UNJ)  |  Kolom 1–12 = minggu ke-1 sampai ke-12 masa bootcamp (Bulan 1–3)  |  Tanggal modul mengikuti pengumuman panitia  |  Acuan durasi: Buku Pedoman Project UNJ 2026 hal. 4</text>
 </svg>
 """
 

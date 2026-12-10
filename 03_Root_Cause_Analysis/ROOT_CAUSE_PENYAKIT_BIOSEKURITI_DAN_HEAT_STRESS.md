@@ -1,7 +1,7 @@
 # DEEP ROOT CAUSE ANALYSIS (RCA): MASALAH #1 (WABAH PENYAKIT & BIOSEKURITI) DAN MASALAH #2 (HEAT STRESS & MIKROKLIMAT) DI PETERNAKAN UNGGAS INDONESIA
 
 > **Status Tahapan:** *Root Cause Analysis (RCA)* Mendalam, Tim Asprak, Proyek BROVER, Jalur Pangan `Program Pangan` (Challenge #1: *Smart Poultry / Smart Egg Production*).  
-> **Batasan Ketat Dokumen:** Dokumen ini **berfokus sepenuhnya pada penggalian akar penyebab permasalahan (*Root Cause Analysis*)** untuk **Masalah #1** dan **Masalah #2** hasil triangulasi V3 pada peternakan ayam pedaging (*broiler*) dan petelur (*layer*) di Indonesia. Dokumen ini **tidak mengusulkan solusi, konsep proyek, nama produk, fitur aplikasi, desain perangkat IoT/CV, maupun arsitektur Hackathon**, serta mengecualikan seluruh topik pengolahan limbah/sampah dan jalur kesehatan (`D-MARC`). Arsip `01_Context_Memory/` dan `02_Problem_Research/` dipertahankan utuh tanpa perubahan.
+> **Batasan Ketat Dokumen:** Dokumen ini **berfokus sepenuhnya pada penggalian akar penyebab permasalahan (*Root Cause Analysis*)** untuk **Masalah #1** dan **Masalah #2** hasil triangulasi V3 pada peternakan ayam pedaging (*broiler*) dan petelur (*layer*) di Indonesia. Dokumen ini **tidak mengusulkan solusi, konsep proyek, nama produk, fitur aplikasi, desain perangkat IoT/CV, maupun arsitektur Project**, serta mengecualikan seluruh topik pengolahan limbah/sampah dan jalur kesehatan (`D-MARC`). Arsip `01_Context_Memory/` dan `02_Problem_Research/` dipertahankan utuh tanpa perubahan.
 
 ---
 
@@ -290,4 +290,4 @@ Dari seluruh bedah Ishikawa 6 Dimensi, *5 Whys*, dan *Vicious Cycle* di atas, be
 50. **YouTube: Satwa Media Group (Mar 2025).** *(Baru RCA)* *Faktor Penyebab Tingginya Amoniak di Kandang Ayam*. [https://www.youtube.com/shorts/TG15IBA8ca0](https://www.youtube.com/shorts/TG15IBA8ca0)
 51. **YouTube: Edufarmers (Okt 2023 & Jan 2024).** *Kenali Penyakit Ayam Broiler (Pak Fatkul)* & *Anti Panik Atasi Heat Stress*: [Penyakit](https://www.youtube.com/watch?v=lvuE-meEgkE) \| [Heat Stress](https://www.youtube.com/watch?v=Qp8rexlhkSw)
 52. **YouTube: FARM SULUNG (Mei 2023), BaLe Saba (Agu 2022), & Ternak Mania (Apr 2022).** *Ayam Petelur Ngorok*, *Koksidiosis CH*, & *Heat Stress Broiler*: [FARM SULUNG](https://www.youtube.com/watch?v=jq6ERRpfYQc) \| [BaLe Saba](https://www.youtube.com/watch?v=bMMVM-WQkUs) \| [Ternak Mania](https://www.youtube.com/watch?v=rD-rVRYBwW8)
-53. **Referensi Internal Mitra Hackathon:** `01_Context_Memory/04_MITRA_PT_ZARA_PROPERTIFARM.md`: Konteks lapangan mitra lokal PT Zara Propertifarm Indonesia (KANOPIS).
+53. **Referensi Internal Mitra Project:** `01_Context_Memory/04_MITRA_PT_ZARA_PROPERTIFARM.md`: Konteks lapangan mitra lokal PT Zara Propertifarm Indonesia (KANOPIS).
